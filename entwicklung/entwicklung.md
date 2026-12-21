@@ -6,6 +6,8 @@ Der Spieltest zu „Die Spätentdeckten“ baut auf dem Magiesystem-Briefing 0.1
 
 - [Alltag an der Akademie](entwuerfe/spaetentdeckte.md) verbindet Beruf, Unterricht und ersten Auftrag.
 - [Zauberbaukasten](entwuerfe/zauberbaukasten.md) beschreibt Kenntnisse, Aufwand und die gemeinsame Probe.
+- [Magische Bevölkerung](entwuerfe/bevoelkerung.md) modelliert Wohnorte und Schuljahrgänge bei einer Quote von 1:1.000.
+- [Arbeit und Versorgung](entwuerfe/arbeitswelt.md) verteilt 42.000 Erwerbstätige und erklärt die wirtschaftliche Verflechtung.
 - [Abkommen zwischen den Gesellschaften](entwuerfe/abkommen.md) skizziert das politische Patt und den Preis der Geheimhaltung.
 - [Kampfrunde](entwuerfe/kampfrunde.md) erklärt 3 AP, vorgezogene Züge und vergleichende Proben.
 - [Mana und laufende Zauber](entwuerfe/mana.md) erprobt Regeneration und Projektilschutz als Alternative zur Belastungsreserve.
