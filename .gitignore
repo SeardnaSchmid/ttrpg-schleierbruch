@@ -1,1 +1,5 @@
-/graphify-out/
+# Graphify: lokale Ausgaben, Zwischendateien und Sicherungen
+graphify-out/
+.graphify/
+.graphify_*
+*.graphify-bak
