@@ -1,19 +1,27 @@
 # Entwicklung
 
+Der [Fahrplan](fahrplan.md) legt Ziele, Reihenfolge und offene Entscheidungen für das Magiesystem fest.
+
 ## Entwürfe
 
-Der Spieltest zu „Die Spätentdeckten“ baut auf dem Magiesystem-Briefing 0.1 auf. Die Entwürfe sind keine beschlossenen Regeln.
+Die Entwürfe sind keine beschlossenen Regeln.
+
+**Zum Spielen**
+
+- [Kernregeln](entwuerfe/kernregeln.md) enthalten alles, was der erste One-Shot braucht.
+- [Spielschleife](entwuerfe/spielschleife.md) zeigt, was die Gruppe im Moment, am Abend und über die Kampagne tut.
+
+**Zur Welt**
 
 - [Alltag an der Akademie](entwuerfe/spaetentdeckte.md) verbindet Beruf, Unterricht und ersten Auftrag.
-- [Zauberbaukasten](entwuerfe/zauberbaukasten.md) beschreibt Kenntnisse, Aufwand und die gemeinsame Probe.
 - [Magische Bevölkerung](entwuerfe/bevoelkerung.md) modelliert Wohnorte und Schuljahrgänge bei einer Quote von 1:1.000.
 - [Arbeit und Versorgung](entwuerfe/arbeitswelt.md) verteilt 42.000 Erwerbstätige und erklärt die wirtschaftliche Verflechtung.
 - [Abkommen zwischen den Gesellschaften](entwuerfe/abkommen.md) skizziert das politische Patt und den Preis der Geheimhaltung.
-- [Kampfrunde](entwuerfe/kampfrunde.md) erklärt 3 AP, vorgezogene Züge und vergleichende Proben.
-- [Mana und laufende Zauber](entwuerfe/mana.md) erprobt Regeneration und Projektilschutz als Alternative zur Belastungsreserve.
+
+**Zurückgestellt**
+
 - [Magischer Zugriff und Eigenfeld](entwuerfe/eigenfeld.md) unterscheidet Wahrnehmung, Präzision und Widerstand.
-- [Lebenspunkte und Schaden](entwuerfe/schaden.md) stellt die Folgen magischer und gewöhnlicher Treffer gegenüber.
-- [Kampf am Gepäcktor](entwuerfe/kampf.md) erprobt, wann Figuren in eine Gefahr eingreifen können.
+- Das [Archiv](archiv/archiv.md) sammelt überholte Entwürfe.
 
 Kopiere die [Regelvorlage](regelvorlage.md) oder die [Weltvorlage](weltvorlage.md) nach `entwuerfe/`. Verlinke den Entwurf hier. Beschreibe bei einer Variante, welche bestehende Regel sie ändern würde.
 

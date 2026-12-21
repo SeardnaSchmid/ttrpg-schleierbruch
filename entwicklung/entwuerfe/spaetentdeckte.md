@@ -4,7 +4,7 @@
 
 ## Warum ausgerechnet wir?
 
-Ihr seid zwischen 20 und 30, habt Berufe, Hobbys und Menschen, die sich auf euch verlassen. In unserer Gegenwart lebt eine verborgene magische Gesellschaft. Einige staatliche Stellen wissen davon. Der [Entwurf zum Abkommen](abkommen.md) erklärt, warum sie die Geheimhaltung mittragen. In dieser Welt steckt in den Harry-Potter-Geschichten zu etwa 60 bis 70 Prozent Wahrheit. Wer eine Geschichte kennt, hat eine Idee für ein Experiment. Ob sie funktioniert, ergibt sich aus dem [Zauberbaukasten](zauberbaukasten.md).
+Ihr seid zwischen 20 und 30, habt Berufe, Hobbys und Menschen, die sich auf euch verlassen. In unserer Gegenwart lebt eine verborgene magische Gesellschaft. Einige staatliche Stellen wissen davon. Der [Entwurf zum Abkommen](abkommen.md) erklärt, warum sie die Geheimhaltung mittragen. In dieser Welt steckt in den Harry-Potter-Geschichten zu etwa 60 bis 70 Prozent Wahrheit. Wer eine Geschichte kennt, hat eine Idee für ein Experiment. Ob sie funktioniert, ergibt sich aus dem [Zusammenspiel von Können und Umgebung](kernregeln.md).
 
 Ein gemeinsamer Vorfall weckt eure Begabung. Jede Figur darf unter Stress einmal spontan eine kleine passende Wirkung auslösen. Danach kann sie den Trick noch nicht wiederholen. Wer seine Erinnerungen an den Vorfall behalten will, bekommt einen Platz an der Übergangsakademie. Die Alternative ist eine gezielte Erinnerungsbereinigung.
 
@@ -26,4 +26,4 @@ Die letzte Tür braucht für den Betrieb über eine Szene hinaus ein Ritual. Die
 
 Ein Stromausfall legt den Lastenaufzug im Bahnhof lahm. Im Dunkeln fängt eine Figur unwillkürlich eine fallende Werkzeugkiste ab. Später im Unterricht schafft sie gerade einmal eine Münze. Als sie zur nächsten Schicht kommt, ist der Aufzug gesperrt. Eine Kollegin fragt, wie die Kiste mitten im Fall stehen bleiben konnte.
 
-Nach der zweiten Stunde führt ein Auftrag zurück an den Bahnhof. Im [Konflikt am Gepäcktor](kampf.md) hat die Gruppe nur Anheben und Richtung gelernt. Wer den Ort aus der Arbeit kennt, kann mit einem kleinen Handgriff mehr bewegen als mit roher Kraft.
+Nach der zweiten Stunde führt ein Auftrag zurück an den Bahnhof. Beim [Vorfall am Gepäcktor](kernregeln.md) hat die Gruppe nur Anheben und Richtung gelernt. Wer den Ort aus der Arbeit kennt, kann mit einem kleinen Handgriff mehr bewegen als mit roher Kraft.

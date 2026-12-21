@@ -1,6 +1,6 @@
 # Magischer Zugriff und Eigenfeld
 
-**Testvorschlag zum [Zauberbaukasten](zauberbaukasten.md).** Prüft vor der Probe drei Fragen. Ein hoher Wurf kann eine fehlende Voraussetzung nicht ersetzen.
+**Zurückgestellter Testvorschlag zu den [Kernregeln](kernregeln.md).** Die Zahlen der Probe stammen noch aus dem Archiv. Prüft vor der Probe drei Fragen. Ein hoher Wurf kann eine fehlende Voraussetzung nicht ersetzen.
 
 1. **Wo ist das Ziel?** Sicht, Berührung oder magische Wahrnehmung können es bestimmen. Mina kennt den typischen Aufbau eines Schlosses. Ob im konkreten Schloss ein Stift gebrochen ist, muss sie herausfinden.
 2. **Wie genau muss die Figur eingreifen?** Fachkenntnis hilft, das passende Teil zu erkennen. Die magische Auflösung setzt eine eigene Grenze. Selbst mit perfektem Fachwissen bleiben gezielte Kernumwandlungen ausgeschlossen.
@@ -11,7 +11,7 @@
 | Zugriff | Beispiel | Voraussetzung |
 | --- | --- | --- |
 | Äußerlich | Wind drängt jemanden zurück. | Die Kraft muss genügen. Ausweichen oder Gegenhalten bleibt möglich. |
-| Oberflächlich | Eine Figur beeinflusst einen fremden Arm direkt. | Das Eigenfeld leistet Widerstand. Im Test entscheidet eine [vergleichende Probe](kampfrunde.md) gegen Willenskraft. |
+| Oberflächlich | Eine Figur beeinflusst einen fremden Arm direkt. | Das Eigenfeld leistet Widerstand. Im Test entscheidet eine [vergleichende Probe](../archiv/kampfrunde.md) gegen Willenskraft. |
 | Abgestimmt | Eine Heilerin behandelt eine Wunde. | Sie stellt mit Einwilligung eine Verbindung her und kennt die Behandlung. |
 | Tiefgreifend | Ein Biomagier stört gezielt die Koordination. | Fachkenntnis und eine stabile Verbindung sind nötig. Ein spontaner Einzelwurf reicht nicht. |
 

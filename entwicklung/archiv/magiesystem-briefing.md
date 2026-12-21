@@ -6,7 +6,7 @@
 
 Du entwickelst ein deutschsprachiges Urban-Fantasy-TTRPG für Erwachsene weiter. Dein wichtigstes Ziel ist, dass Spieler selbst entdecken, was sie mit erlernten Bausteinen anstellen können. Ein guter Unterrichtsabend endet damit, dass die Gruppe etwas ausprobiert, das die Lehrkraft ihr nie gezeigt hat.
 
-Diese Übergabe ist eigenständig lesbar. Die Kapitel 1 bis 4 erläutern die Designabsicht und enthalten zusätzliche Testfälle. Kapitel 5 bis 12 übernehmen den maßgeblichen Regelentwurf aus Die-Spaetentdeckten.md mit dessen Kapitelnummern. Abschnitt 13 benennt offene Entscheidungen. Behandle sie als Fragen. Kennzeichne eigene Ergänzungen und weise auf Abweichungen hin.
+Diese Übergabe ist eigenständig lesbar. Die Kapitel 1 bis 4 erläutern die Designabsicht und enthalten zusätzliche Testfälle. Kapitel 5 bis 12 übernehmen den maßgeblichen Regelentwurf aus Die-Spaetentdeckten.md mit dessen Kapitelnummern. Geheime Teile stehen nicht hier, sondern unter `spielleitung/`. Abschnitt 13 benennt offene Entscheidungen. Behandle sie als Fragen. Kennzeichne eigene Ergänzungen und weise auf Abweichungen hin.
 
 ### Festgelegte Designziele
 
@@ -76,17 +76,17 @@ Zwei Figuren kennen die nötigen Techniken für Wärmeübertragung. Eine zieht W
 
 ### Letzter Punkt Reserve
 
-Eine Figur hat 1 Punkt übrig und plant den Riegelzauber aus Kapitel 8 für 2 Punkte. Hat sie in dieser Szene noch keine Überlastung genutzt und ist sie stabil, kann sie den fehlenden Punkt durch Überlastung ersetzen. Sie zahlt ihren letzten Punkt und erreicht sofort Phase 1. Selbst bei vollem Erfolg bleibt diese Folge bestehen. Bei einer Summe von 6 oder weniger erreicht sie Phase 2. Ein Zauber für 3 Punkte wäre in derselben Ausgangslage mit dieser Regel nicht finanzierbar.
+Eine Figur mit 1 Punkt Reserve plant einen Zauber für 2 Punkte und ersetzt den fehlenden Punkt durch Überlastung. Vertrauliche Inhalte liegen im Spielleitungsbereich unter `spielleitung/entgrenzung.md`.
 
 ## 5. Die Akademie für Spätentdeckte
 
-_SPIELLEITUNG / AUSBILDUNG_
+_AUSBILDUNG_
 
 Kinder aus magischen Familien besuchen eigene Schulen. Erwachsene mit bislang unerkannter Begabung kommen an eine Übergangsakademie. Hier lernen sie, ihre Kräfte zu kontrollieren, und erfahren, welche Verpflichtungen das Abkommen für sie mit sich bringt.
 
 ### Warum erst jetzt?
 
-**Vorschlag für die Spielwelt.** Die üblichen Tests erfassen aktive Magie. Manche Menschen bleiben unter der Nachweisgrenze, bis ein starkes äußeres Feld ihre Begabung erstmals weckt. Dasselbe Ereignis kann deshalb mehrere bisher unauffällige Erwachsene erfassen. Ob die Behörden alle Betroffenen finden, bleibt offen.
+Vertrauliche Inhalte liegen im Spielleitungsbereich unter `spielleitung/akademie.md`.
 
 ### Ein Rhythmus für den Spielabend
 
@@ -107,7 +107,7 @@ Kinder aus magischen Familien besuchen eigene Schulen. Erwachsene mit bislang un
 
 ### Was die Akademie verschweigen könnte
 
-Die Lehrkräfte helfen aufrichtig. Zugleich gehen Berichte über ungewöhnliche Begabungen an das Ministerium. Eine Dozentin bittet die Gruppe, einen Fehler in ihrer Akte selbst zu lesen, bevor sie ihn meldet.
+Vertrauliche Inhalte liegen im Spielleitungsbereich unter `spielleitung/akademie.md`.
 
 ## 6. Was eine Figur schon kann
 
@@ -263,59 +263,13 @@ Mina lernt, Strom zu erkennen und zu übertragen. Im zweiten Semester bindet sie
 
 _SPIELLEITUNG / GEFAHRENABWEHR_
 
-**Arkane Eingreifgruppe für Intervention und Sicherung.** Beide Regierungen haben der Einheit ein enges Mandat gegeben. Sie greift ein, wenn magische Gefahren die örtlichen Kräfte überfordern. Ihr Vorbild für die Kampagne ist MaxTac aus Cyberpunk.
-
-### Wer übernimmt den Einsatz?
-
-| Stufe | Lage | Zuständigkeit |
-| --- | --- | --- |
-| 0 | Unbeabsichtigte, harmlose Magie | Akademie und Betreuung |
-| 1 | Kleineres magisches Vergehen | Magische Polizei |
-| 2 | Gefährliche Straftat | Auroren als Ermittler |
-| 3 | Akute Gefahr durch eine hochgefährliche Person oder Kreatur | Ein AEGIS-Team |
-| 4 | Unkontrollierbares magisches Ereignis | Mehrere AEGIS-Teams |
-| 5 | Existenzielle Bedrohung | Internationaler Krisenstab |
-
-### Sechs Rollen im Einsatz
-
-| Rufname | Aufgabe und sichtbares Zeichen |
-| --- | --- |
-| Nullifier | Löst fremde Wirkungen auf. Die schwebenden Glassplitter fallen gleichzeitig zu Boden. |
-| Bastion | Schirmt Menschen ab. Im Schutzfeld ist der Regen plötzlich lautlos. |
-| Jäger | Spürt Signaturen auf und gleicht sie mit registrierten Mustern ab. Bei Unbekannten zeigt das Gerät nur eine Resonanz. |
-| Binder | Fixiert Personen oder Gegenstände. Ein taumelnder Mensch bleibt mitten im Schritt stehen. |
-| Mnemant | Erkennt mentale Einflüsse und bearbeitet Erinnerungen. Der Eingriff muss protokolliert werden. |
-| Brecher | Öffnet einen Weg durch Barrieren und übernimmt offensive Magie. |
-
-### Warum selbst Meister vorsichtig werden
-
-AEGIS verbindet spezialisierte Ausbildung mit moderner Technik, maßgefertigten Artefakten und dem Zugriff auf sonst verbotene Techniken. Die Einheit verfolgt auch gefährliche Experimente, schwere Geheimhaltungsverstöße und abtrünnige Mitglieder. Der Behördenbegriff „Abweichler“ ist umstritten. Politische Opposition allein rechtfertigt keinen Einsatz.
+Das öffentliche Mandat beschreibt `entwicklung/entwuerfe/abkommen.md`. Zuständigkeiten, Rollen und Hintergründe stehen in `spielleitung/aegis.md`.
 
 ## 12. Arkane Entgrenzung
 
 _SPIELLEITUNG / VERTRAULICH_
 
-Wer zu viel Magie durch den eigenen Körper leitet, kann die Kontrolle über den Fluss verlieren. Auch beschädigte Artefakte, misslungene Experimente und verbotene Magie können diesen Zustand auslösen. Eine betroffene Person kann Hilfe brauchen und trotzdem für die Umgebung gefährlich sein.
-
-### Eine sichtbare Eskalation
-
-| Phase | Was die Gruppe merkt | Wie sie helfen kann |
-| --- | --- | --- |
-| 1  Entladung | Kleine unwillkürliche Effekte, flackerndes Licht. | Zaubern unterbrechen, Reize reduzieren, Ruhe anbieten. |
-| 2  Resonanz | Gefühle prägen die Umgebung. Bei Angst rücken die Wände näher. | Kontakt aufnehmen und die Ursache der Angst klären. |
-| 3  Kontrollverlust | Begonnene Wirkungen laufen gegen den Willen der Person weiter. | Unbeteiligte schützen und eine geschulte Person hinzuziehen. |
-| 4  Dauerfluss | Der Körper leitet fortwährend Umgebungsmagie. | AEGIS anfordern und die Quelle durch Fachkräfte abschirmen lassen. |
-| 5  Kettenreaktion | Die Person droht an der eigenen Magie zugrunde zu gehen. | Das Gebiet räumen. Die Rettung erfordert ein koordiniertes Team. |
-
-### Die Regel für den ersten Test
-
-- Wer zu wenig Reserve hat, darf einmal pro Szene genau 1 fehlenden Punkt durch Überlastung ersetzen. Die Spielleitung nennt das Risiko vor der Entscheidung.
-- Die Figur steigt sofort um eine Phase. Bei einem Fehlschlag steigt sie um eine weitere. Ab Phase 3 kann sie keine Überlastung mehr wählen. Die Spielerin entscheidet weiterhin, was ihre Figur sagt und versucht.
-- In Phase 1 oder 2 senkt eine sichere Ruhepause ohne Magie die Belastung um eine Phase. Ab Phase 3 braucht es fachkundige Hilfe. Ein erfolgreicher Rettungsversuch senkt den Zustand jeweils um eine Phase.
-
-### Das Geheimnis der Einheit
-
-Einige der besten Einsatzkräfte waren selbst als Abweichler registriert. Darunter sind Überlebende, verurteilte Schwarzmagier, frühere Terroristen und Forschende, deren Experimente verboten wurden. Manche haben den Dienst gegen ihre Freiheit eingetauscht. Wer sich weigert, einen Befehl auszuführen, riskiert eine Rückkehr in Gewahrsam.
+Phasen, Überlastungsregel und Rettung stehen in `spielleitung/entgrenzung.md`.
 
 ## 13. Offene Designentscheidungen für die nächste Iteration
 
@@ -327,7 +281,7 @@ Die folgenden Punkte haben sich aus dem Abgleich von Spielzielen und Regeltext e
 4. **Wann ist eine erste Anwendung riskant?** Kläre, wie anfängliche Unsicherheit zur allgemeinen Routineregel und zu Stufe 2 passt. Lege fest, wann Intelligenz oder Willenskraft zählt und ob eine magische Fertigkeit denselben Platz wie eine berufliche einnimmt.
 5. **Welche Grenzen gelten für Dauerwirkung und Rituale?** Definiere Vorbereitungszeit, Gruppenbeiträge, maximale Leistung, Materialien, Speicherverluste, Aktivierung und Abbruch. Prüfe die Ergebnisse an einer Runentür, einem Werkzeugwagen und einem Schutzfeld.
 6. **Was schützt andere Personen?** Definiere Widerstand, Einwilligung, Gegenzauber und verbleibende Spuren für Heilung, Illusion, Mentalmagie und Erinnerungen. Der Unterschied zwischen einer kollektiven Bereinigung bei ungeschützten Zeugen und einem gezielten Eingriff bei aktiven Begabten muss erklärbar bleiben.
-7. **Wie bleibt Entgrenzung spielbar?** Der aktuelle freiwillige Weg endet spätestens nach einem Versuch aus Phase 2 bei Phase 4. Kläre, welche äußeren Ereignisse Phase 5 auslösen können. Prüfe auch, ob häufige Ruhepausen den Ressourcendruck vollständig aufheben.
+7. **Wie bleibt Entgrenzung spielbar?** Die Frage steht im Spielleitungsbereich unter `spielleitung/entgrenzung.md`.
 8. **Wie schnell wächst der Baukasten?** Lege fest, wann eine notierte Anwendung zur Verbesserung führt. Vergleiche zwei Figuren nach fünf Unterrichtseinheiten. Beide sollen eigene Lösungen entwickeln können, ohne dass eine früh gewählte Technik alle späteren Entscheidungen dominiert.
 
 ### Erwartetes Ergebnis einer Regeländerung

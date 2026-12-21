@@ -6,7 +6,7 @@
 
 Figuren beginnen ohne Klasse und ohne gelernte Magie. Verteile zweimal +1 und fünfmal 0 auf Körperkraft, Geschicklichkeit, Konstitution, Intelligenz, Wahrnehmung, Willenskraft und Charisma. Notiere zwei berufliche Fertigkeiten, ein Hobby und persönliche Bindungen. Die Spielleitung gibt bei passendem Fachwissen einen konkreten Hinweis, auch wenn du selbst den Beruf nicht kennst.
 
-An der [Akademie](spaetentdeckte.md) lernst du in Fächern wie Zauberkunst oder Alte Runen. Forschungsdisziplinen beschreiben, womit sich Fachleute beschäftigen. Was du selbst kannst, steht als erlernter Baustein im Zauberbuch. Ob jede Form und jede Anwendung eine eigene Meisterschaft erhält, bleibt offen.
+An der [Akademie](../entwuerfe/spaetentdeckte.md) lernst du in Fächern wie Zauberkunst oder Alte Runen. Forschungsdisziplinen beschreiben, womit sich Fachleute beschäftigen. Was du selbst kannst, steht als erlernter Baustein im Zauberbuch. Ob jede Form und jede Anwendung eine eigene Meisterschaft erhält, bleibt offen.
 
 ## Vor dem Wurf
 
@@ -46,6 +46,6 @@ Würfle **2W6 + passendes Attribut + höchstens eine passende Fertigkeit (+1)**.
 
 Energiequelle, Durchsatz, Komplexität, Präzision, Reichweite, Stabilität und Interferenz begrenzen jede Kombination. Ein großer Speicher erhöht den Durchsatz nicht. Gleichzeitige Zauber können einander stören und bei Sättigung zerfallen. Fortlaufende Wirkungen brauchen Nachschub, gebundene Effekte pro Aktivierung erneut Energie. Ein geöffneter Riegel bleibt offen.
 
-Anfänger bewegen etwa so viel wie ein Mensch. Für den ersten Test erfordern größere Kräfte, Ziele jenseits des Raums und Wirkungen über die Szene hinaus ein vorbereitetes Ritual und Zustimmung der Spielleitung. Auch Rituale ändern keine Vergangenheit, erwecken keine Toten und erlauben keine gezielten Kernumwandlungen. Lebewesen haben ein [Eigenfeld](eigenfeld.md). Heilung braucht Abstimmung, fremde Eingriffe treffen auf Widerstand.
+Anfänger bewegen etwa so viel wie ein Mensch. Für den ersten Test erfordern größere Kräfte, Ziele jenseits des Raums und Wirkungen über die Szene hinaus ein vorbereitetes Ritual und Zustimmung der Spielleitung. Auch Rituale ändern keine Vergangenheit, erwecken keine Toten und erlauben keine gezielten Kernumwandlungen. Lebewesen haben ein [Eigenfeld](../entwuerfe/eigenfeld.md). Heilung braucht Abstimmung, fremde Eingriffe treffen auf Widerstand.
 
 Notiere ungewöhnliche gelungene Anwendungen fürs nächste Training. Die vorgeschlagenen Stufen reichen von unbekannt (0) über einfache Anwendungen (1), sichere vertraute Abläufe in Ruhe (2) und komplexe Kombinationen (3) bis zu einer eingeübten Kombination mit 1 Punkt Rabatt, mindestens 1 (4), und eigener Forschung und Lehre (5). Wann Training zum Aufstieg führt, bleibt offen.

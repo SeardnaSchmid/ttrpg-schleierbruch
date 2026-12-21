@@ -1,6 +1,6 @@
 # Schleierbruch
 
-Schleierbruch ist ein Pen-&-Paper-Rollenspiel in Entwicklung. Hier findest du die Struktur für das Regelwerk und die Spielwelt sowie Vorlagen für die ersten Texte. Die Spielregeln und die Weltbeschreibung stehen noch aus.
+Schleierbruch ist ein Pen-&-Paper-Rollenspiel in Entwicklung. Hier findest du die Struktur für das Regelwerk und die Spielwelt sowie Vorlagen für die ersten Texte. Beschlossene Regeln und die Weltbeschreibung stehen noch aus. Den spielbaren Stand zeigen die [Kernregeln](entwicklung/entwuerfe/kernregeln.md) und die [Spielschleife](entwicklung/entwuerfe/spielschleife.md).
 
 ## Für die ganze Runde
 

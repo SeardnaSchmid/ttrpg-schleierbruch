@@ -10,8 +10,8 @@ Magische Familien unterhalten eigene Schulen, Kliniken, Gerichte und Berufsverb�
 
 | Maßstab | Vorteil | Grenze |
 | --- | --- | --- |
-| Einzelner Konflikt | Ein vorbereitetes [Schutzfeld](mana.md) kann gewöhnliche Pistolenschüsse ablenken. Eine kleine Gruppe kann vor Ort die Lage bestimmen. | Der Schutz gilt für bestimmte Gefahren. Gleichzeitig laufende Wirkungen beanspruchen die Regeneration. |
-| Alltag | Kleine Zauber sind bei rascher Regeneration ständig verfügbar. In magischen Vierteln gehören verzauberte Werkzeuge und spezialisierte Handwerksbetriebe zum Alltag. | Durchsatz und Interferenz begrenzen die Leistung am selben Ort. Ausbildung braucht Zeit. |
+| Einzelner Konflikt | Ein vorbereitetes [Schutzfeld](kernregeln.md) kann gewöhnliche Pistolenschüsse ablenken. Eine kleine Gruppe kann vor Ort die Lage bestimmen. | Der Schutz gilt für bestimmte Gefahren. Gleichzeitig laufende Wirkungen belegen Belastbarkeit. |
+| Alltag | Kleine Zauber sind ständig verfügbar. In magischen Vierteln gehören verzauberte Werkzeuge und spezialisierte Handwerksbetriebe zum Alltag. | Durchsatz und Interferenz begrenzen die Leistung am selben Ort. Ausbildung braucht Zeit. |
 | Langer Konflikt | Die mundane Seite kann Personal, Versorgung und technische Mittel in weit größerer Zahl bereitstellen. | Selbst eine besiegte Regierung kann nicht für alle verstreuten magischen Gemeinschaften kapitulieren. |
 | Nach einem Erstschlag | Auch überlebende kleine Gruppen könnten örtlich schweren Schaden anrichten. Schon der begründete Verdacht auf manipulierte Erinnerungen könnte das Vertrauen in staatliche Entscheidungen erschüttern. | Das [Eigenfeld](eigenfeld.md) und die Grenzen von Reichweite und Kontrolle verhindern eine einfache Übernahme der Bevölkerung. |
 

@@ -24,7 +24,7 @@ Mina kauft ihr Telefon im Elektronikmarkt und lässt eine Schutzrune in einer ma
 
 Löhne der 15.000 mundan Beschäftigten, Unternehmensgewinne und vergütete staatliche Aufträge bringen Geld in die Gemeinschaft. Welche magischen Leistungen Betriebe offen abrechnen dürfen, wäre eine Streitfrage im [Abkommen](abkommen.md). Wenn eine Werkstatt mit verzauberten Werkzeugen jede Ausschreibung gewinnt, wie kann die Konkurrenz Beschwerde einlegen, ohne die Geheimhaltung zu verletzen?
 
-Bei regelmäßiger [Manaregeneration](mana.md) könnten kleine Betriebe täglich Lasten bewegen, Waren sortieren und Teile reparieren. Gebundene Abläufe brauchen eine Quelle und Wartung. Durchsatz und Interferenz begrenzen die gleichzeitige Arbeit. Wie viel Personal sich tatsächlich einsparen lässt, ist offen.
+Da Magie [fast unbegrenzt](kernregeln.md) verfügbar ist, könnten kleine Betriebe täglich Lasten bewegen, Waren sortieren und Teile reparieren. Gebundene Abläufe brauchen eine Quelle und Wartung. Durchsatz und Interferenz begrenzen die gleichzeitige Arbeit. Wie viel Personal sich tatsächlich einsparen lässt, ist offen.
 
 ## Wie viele Einsatzkräfte bleiben?
 

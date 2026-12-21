@@ -10,7 +10,7 @@ Wartet Mina, bis die Angreiferin läuft, kann sie bei genügend Zeit noch den He
 
 ## Drei Wege durch dieselbe Runde
 
-Nach der zweiten Stunde an der [Akademie](spaetentdeckte.md) kennt Mina Anheben und Richtung. Für diesen Test hat sie im Unterricht auch die Anwendung auf ein kleines Ziel quer durch den Raum geübt. Sie hat Intelligenz +1 und die berufliche Fertigkeit Fördertechnik +1. Die Spielleitung verrät ihr, dass der kleine Sperrstift eines seitlich laufenden Gepäcktors unter Federspannung steht. Die Feder zieht den Stift zurück, sobald Mina ihn anhebt. Ein Gegengewicht schließt dann das Tor. Das Tor trennt Angreiferin und Kurier, sobald es zufällt. Der Kurier steht auf der sicheren Seite. Die drei Beispiele sind Alternativen.
+Nach der zweiten Stunde an der [Akademie](../entwuerfe/spaetentdeckte.md) kennt Mina Anheben und Richtung. Für diesen Test hat sie im Unterricht auch die Anwendung auf ein kleines Ziel quer durch den Raum geübt. Sie hat Intelligenz +1 und die berufliche Fertigkeit Fördertechnik +1. Die Spielleitung verrät ihr, dass der kleine Sperrstift eines seitlich laufenden Gepäcktors unter Federspannung steht. Die Feder zieht den Stift zurück, sobald Mina ihn anhebt. Ein Gegengewicht schließt dann das Tor. Das Tor trennt Angreiferin und Kurier, sobald es zufällt. Der Kurier steht auf der sicheren Seite. Die drei Beispiele sind Alternativen.
 
 | Plan | Aufwand | Probe und Folge |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Die folgenden Situationen setzen passende Kenntnisse voraus. Sie testen das Eing
 | Zeit und arkane Magie | Eine noch gebundene Verzögerung lösen. Vor dem Wurf festlegen, ob der gespeicherte Effekt dann verpufft oder sofort eintritt. | Ein bereits erfolgter Treffer wird nie rückgängig. |
 | Biomantie und Mentalismus | Eine verletzte Person beruhigen und mit ihrer Zustimmung die Heilung abstimmen. Beruhigung ersetzt keine Einwilligung. | Ein gelöster Beruhigungszauber öffnet keine bereits verheilte Wunde. |
 
-**Offene Probe aufs System:** Was passiert, wenn zwei Figuren gleichzeitig auf denselben Auslöser warten? Wie lässt sich der [Zugriff auf das Eigenfeld](eigenfeld.md) auf geistige Eingriffe übertragen? Wie viel Interferenz entsteht bei mehreren Feldern? Diese Fälle brauchen eigene Tests. Die Tabelle belegt keine vollständige Balance.
+**Offene Probe aufs System:** Was passiert, wenn zwei Figuren gleichzeitig auf denselben Auslöser warten? Wie lässt sich der [Zugriff auf das Eigenfeld](../entwuerfe/eigenfeld.md) auf geistige Eingriffe übertragen? Wie viel Interferenz entsteht bei mehreren Feldern? Diese Fälle brauchen eigene Tests. Die Tabelle belegt keine vollständige Balance.
 
 ## Am Tisch beobachten
 
