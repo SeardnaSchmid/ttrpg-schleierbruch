@@ -28,7 +28,7 @@
 | 2026-12-21 | Zauber haben drei Anforderungen, die niedrigste Differenz zählt. Werte gleichen einander nicht aus. | Jede freie Idee lässt sich schnell bewerten. Leichter wird es nur durch einen besseren Weg. |
 | 2026-12-21 | Figuren müssen sich auch ohne Magie deutlich unterscheiden. | Sonst zählt nur, wer welche Magie kann. |
 | 2026-12-21 | Attributnamen bleiben. „Wissen“ meint nur das Attribut, magisches Können heißt Fachkenntnis. | Eindeutige Begriffe. |
-| 2026-12-22 | Alle Proben, auch Zauber, nutzen die „Handvoll“: Fertigkeit gibt die Würfel, Attribut die Schwelle, Schwierigkeit ist die Zahl der Treffer. Das ersetzt 3W20 und den Vergleich dreier Differenzen. | Kein Kopfrechnen, eine Regel für Alltag, Magie und Konflikt. Wer den Weg klug wählt, braucht weniger Treffer. |
+| 2026-12-22 | Alle Proben, auch Zauber, nutzen den „Bruchwurf“: Fertigkeit gibt die Würfel, Attribut die Schwelle, Schwierigkeit ist die Zahl der Treffer. Das ersetzt 3W20 und den Vergleich dreier Differenzen. | Kein Kopfrechnen, eine Regel für Alltag, Magie und Konflikt. Wer den Weg klug wählt, braucht weniger Treffer. |
 | 2026-12-22 | Die zwölf Attribute bleiben. | Sie decken den ganzen Menschen ab und tragen eine lange Kampagne. |
 | 2026-12-22 | Belastbarkeit ist der Durchschnitt aus Stärke, Autorität und Willenskraft, Kontrolle der aus Fingerfertigkeit, Manipulation und Wissen. | Magie wächst aus dem Menschen. Beim mittleren statt durchschnittlichen Wert ließe sich ein einzelnes Attribut gezielt hochziehen. |
 | 2026-12-22 | Fachkenntnis hängt an den Disziplinen. Im One-Shot gibt es nur Kinetik und Energetik. | Erst sehen, wie die Runde damit umgeht, dann Bäume ausarbeiten. |

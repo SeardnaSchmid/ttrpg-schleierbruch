@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Chancen der Handvoll ausrechnen: 1 + Fertigkeit W10, jeder bis zum Attribut ist ein Treffer.
+"""Chancen des Bruchwurfs ausrechnen: 1 + Fertigkeit W10, jeder bis zum Attribut ist ein Treffer.
 
-  python3 werkzeuge/handvoll.py            alle Tabellen
-  python3 werkzeuge/handvoll.py --csv      Situationen als CSV für Excel oder LibreOffice
-  python3 werkzeuge/handvoll.py --pruefen  Formel gegen alle möglichen Würfe bis 5 W10 prüfen
+  python3 werkzeuge/chancen.py            alle Tabellen
+  python3 werkzeuge/chancen.py --csv      Situationen als CSV für Excel oder LibreOffice
+  python3 werkzeuge/chancen.py --pruefen  Formel gegen alle möglichen Würfe bis 5 W10 prüfen
 
 FIGUREN und SITUATIONEN unten sind zum Ändern da.
 """
@@ -38,7 +38,7 @@ def chance(attribut, wuerfel, treffer):
 
 
 def prozent(attribut, fertigkeit, treffer, umstaende=0):
-    wuerfel = max(0, 1 + fertigkeit + umstaende)
+    wuerfel = max(1, 1 + fertigkeit + umstaende)  # ein Würfel bleibt immer
     return "–" if wuerfel < treffer else f"{100 * chance(attribut, wuerfel, treffer):.0f}"
 
 

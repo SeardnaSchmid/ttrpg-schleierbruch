@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Handvoll</title>
+<title>Bruchwurf</title>
 <style>
 :root { color-scheme: light dark;
   --bg: light-dark(#f3f5f4, #14191a); --flaeche: light-dark(#fff, #1d2425); --text: light-dark(#1a2324, #e4eaea);
@@ -40,7 +40,7 @@ th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--li
 </head>
 <body>
 <main>
-<h1>Handvoll</h1>
+<h1>Bruchwurf</h1>
 <p class="leise">Ein W10 plus einer je Fertigkeitsstufe. Jeder Würfel bis zum Attribut ist ein Treffer.</p>
 <div class="regler">
   <div><label for="a">Attribut <output id="aO"></output></label><input id="a" type="range" min="1" max="10" value="4"></div>
@@ -72,7 +72,8 @@ th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--li
 const binom = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
 const genau = (n, p, k) => k > n ? 0 : binom(n, k) * p ** k * (1 - p) ** (n - k);
 const mindestens = (n, p, t) => { let s = 0; for (let k = t; k <= n; k++) s += genau(n, p, k); return s; };
-const hand = z => Math.max(0, 1 + z.f + z.u - z.n);
+const vorher = z => Math.max(1, 1 + z.f + z.u); // Umstände lassen immer einen Würfel übrig
+const hand = z => Math.max(0, vorher(z) - z.n);
 const wirf = z => Array.from({ length: hand(z) }, () => 1 + Math.floor(Math.random() * 10));
 
 if (typeof document !== "undefined") {
@@ -82,7 +83,7 @@ if (typeof document !== "undefined") {
   let versuche = 0, geschafft = 0;
   const vorlagen = [["Laie", 4, 0], ["Hobby", 4, 2], ["Beruf", 4, 4], ["Profi", 6, 6], ["Naturtalent", 8, 1], ["Fleißig", 2, 7]];
   for (const [name, a, f] of vorlagen) { const b = document.createElement("button"); b.textContent = `${name} ${a} / ${f}`; b.onclick = () => { $("a").value = a; $("f").value = f; neu(); }; $("vorlagen").append(b); }
-  const weg = z => `<span class="w weg">weg</span>`.repeat(Math.min(z.n, Math.max(0, 1 + z.f + z.u)));
+  const weg = z => `<span class="w weg">weg</span>`.repeat(Math.min(z.n, vorher(z)));
   function neu() {
     const z = stand(), n = hand(z), p = z.a / 10; versuche = geschafft = 0;
     $("aO").value = z.a; $("fO").value = z.f; $("tO").value = z.t; $("uO").value = z.u ? vz(z.u) + " Würfel" : "normal"; $("nO").value = z.n ? "−" + wuerfel(z.n) : "nichts";

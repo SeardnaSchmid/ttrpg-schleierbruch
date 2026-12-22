@@ -22,14 +22,14 @@ Wer magisch begabt ist, hat zwei weitere Attribute. Sie ergeben sich aus den and
 
 Magische Disziplinen sind gewöhnliche Fertigkeiten. Im One-Shot gibt es Kinetik (Kräfte, Bewegung) und Energetik (Wärme, Licht, Strom).
 
-## Die Handvoll
+## Der Bruchwurf
 
 Eine Regel gilt für alles: Schlösser, Streit, Zauber und Kampf. Gewürfelt wird nur, wenn der Ausgang ungewiss ist und etwas auf dem Spiel steht.
 
 1. **Die Spielleitung beschreibt die Lage.** „Die Werkzeugkiste fällt.“
 2. **Du sagst, was du tust und wie.** „Ich fange sie“ oder „Ich drücke mit Kinetik von unten dagegen.“ Bei Magie gehört dazu, was genau sie bewirkt.
 3. **Die Spielleitung nennt Attribut, Fertigkeit und Treffer** und was sonst passiert. Du darfst noch umplanen.
-4. **Du nimmst deine Handvoll:** einen W10 und einen weiteren je Stufe der Fertigkeit.
+4. **Du nimmst deine Würfel:** einen W10 und einen weiteren je Stufe der Fertigkeit.
 5. **Jeder Würfel bis zu deinem Attribut ist ein Treffer.** Hast du genug, gelingt es.
 
 Einen Würfel hat jeder, auch ohne Fertigkeit. Das Attribut macht die Würfel verlässlich, die Fertigkeit entscheidet, wie Schweres du überhaupt schaffen kannst.
@@ -54,11 +54,11 @@ Bewertet wird immer **der gewählte Weg**, nicht nur das Ziel. Zwei Wege zum sel
 | 4 Sehr schwer | Stürzendes Klavier bremsen | Zehn Gläser einzeln durch die Luft führen | Gegner zum Überlaufen bringen | Tathergang aus wenigen Spuren lesen |
 | 5 Meisterhaft | Kleinwagen anheben | Am schlagenden Herzen nähen | Wütende Menge beruhigen | Unbekannte Magie auf Anhieb verstehen |
 
-**Mehr als 5** schafft kaum jemand allein. **Testvorschlag:** Können mehrere sinnvoll mit anpacken, würfelt jede Figur ihre eigene Handvoll, und die Treffer zählen zusammen.
+**Mehr als 5** schafft kaum jemand allein. **Testvorschlag:** Können mehrere sinnvoll mit anpacken, würfelt jede Figur für sich, und die Treffer zählen zusammen.
 
-**Umstände** ändern die Zahl der Würfel. Werkzeug, Hilfe oder Ruhe geben einen oder zwei dazu, Hektik, Schmerz oder Dunkelheit nehmen einen oder zwei weg. Ohne Würfel geht es nicht.
+**Umstände** ändern die Zahl der Würfel. Werkzeug, Hilfe oder Ruhe geben einen oder zwei dazu, Hektik, Schmerz oder Dunkelheit nehmen einen oder zwei weg. Ein Würfel bleibt dir dabei immer.
 
-**Etwas nebenher festhalten:** Lege bei jedem Wurf so viele Würfel weg, wie das Festhalten Treffer gebraucht hat. Das gilt für den Koffer in der Luft, das Schutzschild und die Schulter gegen die Tür. Lässt du los, hast du sie sofort zurück.
+**Etwas nebenher festhalten:** Lege bei jedem Wurf so viele Würfel weg, wie das Festhalten Treffer gebraucht hat. Das gilt für den Koffer in der Luft, das Schutzschild und die Schulter gegen die Tür. Hast du keinen Würfel mehr, musst du erst loslassen. Dann hast du alle sofort zurück.
 
 ## Was Magie besonders macht
 
@@ -115,4 +115,4 @@ Jede Figur verteilt 120 XP frei auf Fertigkeiten. Attribute müssen deutlich meh
 - Was passiert, wenn jemand getroffen wird, während ein Zauber läuft?
 - Bleiben sieben und mehr Würfel schnell genug lesbar?
 
-Zum Ausprobieren dient der [Würfeltest](../../werkzeuge/wuerfeltest.html). Alle Chancen berechnet das Skript [handvoll.py](../../werkzeuge/handvoll.py).
+Zum Ausprobieren dient der [Würfeltest](../../werkzeuge/wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](../../werkzeuge/chancen.py).
