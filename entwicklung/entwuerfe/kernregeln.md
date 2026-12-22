@@ -13,59 +13,63 @@
 | Fingerfertigkeit | Manipulation | Wissen |
 | Sinnesschärfe | Menschenkenntnis | Untersuchen |
 
-Attribute reichen von 1 bis 10, 4 ist Durchschnitt. Fertigkeiten reichen von 0 bis 10. Dazu zählen Beruf, Hobby und Milieu. Für Magie kommen drei Werte hinzu:
+Attribute reichen von 1 bis 10, 4 ist Durchschnitt. Fertigkeiten reichen von 0 bis 10 und sind frei wählbar: Beruf, Hobby, Milieu.
 
-- **Fachkenntnis:** eine Fertigkeit je Disziplin. Im One-Shot gibt es Kinetik (Kräfte, Bewegung) und Energetik (Wärme, Licht, Strom).
-- **Belastbarkeit:** Mittel aus Stärke, Autorität und Willenskraft, kaufmännisch gerundet.
-- **Kontrolle:** eine eigene Fertigkeit.
+Wer magisch begabt ist, hat zwei weitere Attribute. Sie ergeben sich aus den anderen und werden kaufmännisch gerundet:
 
-## Gewöhnliche Probe
+- **Belastbarkeit:** Durchschnitt aus Stärke, Autorität und Willenskraft. So setzt du dich gegen Widerstand durch.
+- **Kontrolle:** Durchschnitt aus Fingerfertigkeit, Manipulation und Wissen. So veränderst du etwas feinfühlig.
 
-Gewürfelt wird nur, wenn der Ausgang ungewiss ist und etwas auf dem Spiel steht. **Schwelle = Attribut + Fertigkeit + 3.** Wirf 3W20 und nimm den mittleren Würfel.
+Magische Disziplinen sind gewöhnliche Fertigkeiten. Im One-Shot gibt es Kinetik (Kräfte, Bewegung) und Energetik (Wärme, Licht, Strom).
 
-| Mittlerer Würfel | Ergebnis |
-| --- | --- |
-| Bis zur Schwelle | Es gelingt. |
-| 1 bis 3 darüber | Es gelingt, aber der angekündigte Preis wird fällig. |
-| Mehr als 3 darüber | Es misslingt, die Gefahr tritt ein. |
+## Die Handvoll
 
-## Zaubern
+Eine Regel gilt für alles: Schlösser, Streit, Zauber und Kampf. Gewürfelt wird nur, wenn der Ausgang ungewiss ist und etwas auf dem Spiel steht.
 
-1. **Sagt, was ihr erreichen wollt und wie.** Welchen Teil muss die Magie übernehmen, was erledigen Hebel, Feder oder Freunde?
-2. **Die Spielleitung nennt drei Anforderungen,** dazu Gefahr und Preis.
-3. **Vergleicht jede Anforderung mit eurem Wert.** Die niedrigste Differenz zählt. Ein hoher Wert gleicht einen niedrigen nie aus.
-4. **Plant um, wenn ihr wollt.** Ein anderer Weg hat andere Anforderungen.
-5. **Würfelt.** Schwelle = 12 + 3 × niedrigste Differenz.
+1. **Die Spielleitung beschreibt die Lage.** „Die Werkzeugkiste fällt.“
+2. **Du sagst, was du tust und wie.** „Ich fange sie“ oder „Ich drücke mit Kinetik von unten dagegen.“ Bei Magie gehört dazu, was genau sie bewirkt.
+3. **Die Spielleitung nennt Attribut, Fertigkeit und Treffer** und was sonst passiert. Du darfst noch umplanen.
+4. **Du nimmst deine Handvoll:** einen W10 und einen weiteren je Stufe der Fertigkeit.
+5. **Jeder Würfel bis zu deinem Attribut ist ein Treffer.** Hast du genug, gelingt es.
 
-| Niedrigste Differenz | Schwelle | Gelingt | Mit Preis | Misslingt |
+Einen Würfel hat jeder, auch ohne Fertigkeit. Das Attribut macht die Würfel verlässlich, die Fertigkeit entscheidet, wie Schweres du überhaupt schaffen kannst.
+
+| Treffer | Laie 4 / 0 | Hobby 4 / 2 | Beruf 4 / 4 | Profi 6 / 6 |
 | ---: | ---: | ---: | ---: | ---: |
-| ab +2 | – | ohne Wurf | – | – |
-| +1 | 15 | 84,4 % | 12,8 % | 2,8 % |
-| 0 | 12 | 64,8 % | 19,6 % | 15,6 % |
-| −1 | 9 | 42,5 % | 22,3 % | 35,2 % |
-| −2 | 6 | 21,6 % | 20,9 % | 57,5 % |
-| −3 | 3 | 6,1 % | 15,5 % | 78,4 % |
-| ab −4 | – | So nicht möglich | – | – |
+| 1 | 40 % | 78 % | 92 % | 100 % |
+| 2 | – | 35 % | 66 % | 98 % |
+| 3 | – | 6 % | 32 % | 90 % |
+| 4 | – | – | 9 % | 71 % |
+| 5 | – | – | 1 % | 42 % |
 
-Fachkenntnis 0 heißt: Diese Disziplin geht nicht, auch nicht mit Glück. Braucht ein Zauber zwei Disziplinen, zählt die schwächere.
+## Wie viele Treffer?
 
-### Die drei Anforderungen einschätzen
+Bewertet wird immer **der gewählte Weg**, nicht nur das Ziel. Zwei Wege zum selben Ergebnis können verschieden schwer sein.
 
-| Stufe | Fachanforderung | Leistungsbedarf | Komplexität |
-| ---: | --- | --- | --- |
-| 1 | Grundwirkung aus dem Unterricht | Ein Finger: Münze, Stift, Schalter | Ein einfacher Schub |
-| 2 | Einen bekannten Mechanismus nutzen | Eine Hand: Werkzeug, Stuhl | Geführte Bewegung auf fester Bahn |
-| 3 | Zwei Wirkungen verbinden | Beide Arme: volle Werkzeugkiste | Frei lenken oder ruhig halten |
-| 4 | Spezialverfahren | Alles, was ein Mensch hergibt | Präzise auf engem Raum |
-| 5 | Neuland | Mehrere Menschen zugleich | Mehrere Dinge unabhängig steuern |
+| Treffer | Kraft | Feinarbeit | Reden | Erkennen |
+| ---: | --- | --- | --- | --- |
+| 1 Einfach | Klemmende Tür aufdrücken | Kleinen Stift oder Münze anheben | Jemanden zum Zuhören bringen | Offensichtlichen Defekt finden |
+| 2 Anspruchsvoll | Fallende Werkzeugkiste abfangen | Gutes Schloss öffnen, Splitter mit der Pinzette ziehen | Fremdem ein Geheimnis entlocken | Verletzung richtig einschätzen |
+| 3 Schwer | Tor gegen den Motor zudrücken | Splitter ohne Werkzeug aus dem Auge holen | Misstrauische Wache überzeugen | Gute Fälschung entlarven |
+| 4 Sehr schwer | Stürzendes Klavier bremsen | Zehn Gläser einzeln durch die Luft führen | Gegner zum Überlaufen bringen | Tathergang aus wenigen Spuren lesen |
+| 5 Meisterhaft | Kleinwagen anheben | Am schlagenden Herzen nähen | Wütende Menge beruhigen | Unbekannte Magie auf Anhieb verstehen |
 
-Leistungsbedarf über 5 ist vorerst Sache von Maschinen, Gruppen und Ritualen. Wärme kostet mehr, als man denkt. Einen Löffel aus heißem Tee zu wärmen ist Stufe 1. Dieselbe Wärme ohne Quelle zu erzeugen ist mindestens Stufe 2. Wer sich Zeit lassen kann, senkt den Leistungsbedarf um 1, sofern der Zauber auch langsam funktioniert.
+**Mehr als 5** schafft kaum jemand allein. **Testvorschlag:** Können mehrere sinnvoll mit anpacken, würfelt jede Figur ihre eigene Handvoll, und die Treffer zählen zusammen.
 
-Ihr müsst das Ziel wahrnehmen. Bis quer durch den Raum macht die Entfernung keinen Unterschied.
+**Umstände** ändern die Zahl der Würfel. Werkzeug, Hilfe oder Ruhe geben einen oder zwei dazu, Hektik, Schmerz oder Dunkelheit nehmen einen oder zwei weg. Ohne Würfel geht es nicht.
 
-### Laufende Zauber
+**Etwas nebenher festhalten:** Lege bei jedem Wurf so viele Würfel weg, wie das Festhalten Treffer gebraucht hat. Das gilt für den Koffer in der Luft, das Schutzschild und die Schulter gegen die Tür. Lässt du los, hast du sie sofort zurück.
 
-Ein laufender Zauber **belegt so viel Belastbarkeit, wie sein Leistungsbedarf beträgt.** Mit dem Rest wirkst du alles Weitere. Du kannst ihn jederzeit beenden, dann ist die Belastbarkeit sofort frei. Was er verändert hat, bleibt: Eine offene Tür bleibt offen, ein schwebender Koffer fällt.
+## Was Magie besonders macht
+
+Der Wurf ist derselbe. Rohe Kraft geht auf Belastbarkeit, Feinarbeit auf Kontrolle, die Disziplin gibt die Würfel. Braucht ein Zauber zwei Disziplinen, zählt die niedrigere.
+
+- **Vorteil:** Sie wirkt auf Abstand und ohne Werkzeug. Du musst das Ziel nur wahrnehmen.
+- **Nachteil:** Niemand Uneingeweihtes darf sie sehen.
+- **Ungeschult:** Auch wer eine Disziplin nie gelernt hat, hat einen Würfel. So geschieht der erste, spontane Zauber.
+- **Ende:** Was ein Zauber verändert hat, bleibt. Eine offene Tür bleibt offen, ein schwebender Koffer fällt.
+
+Wärme kostet mehr, als man denkt. Einen Löffel aus heißem Tee zu wärmen braucht 1 Treffer, dieselbe Wärme ohne Quelle 2.
 
 ## Was dein Beruf bringt
 
@@ -77,19 +81,38 @@ Tote bleiben tot, Vergangenes bleibt geschehen, Atomkerne bleiben unberührt. Le
 
 ## Beispiel am Gepäcktor
 
-Ein Gepäckwagen rollt auf einen eingeklemmten Mann zu. Mina hat Kinetik 3, Belastbarkeit 4 und Kontrolle 3.
+Ein Gepäckwagen rollt auf einen eingeklemmten Mann zu. Mina hat Belastbarkeit 4, Kontrolle 4 und Kinetik 3, also vier Würfel. Das sind Beispielwerte.
 
-| Weg | Fach | Leistung | Komplexität | Niedrigste Differenz | Gelingt |
-| --- | ---: | ---: | ---: | --- | ---: |
-| Tor gegen den Antrieb zudrücken | 1 | 5 | 2 | −1 Belastbarkeit | 42,5 % |
-| Jackenschlaufe des Mannes lösen | 2 | 1 | 4 | −1 Kontrolle | 42,5 % |
-| Sperrstift anheben, die Feder schließt das Tor | 2 | 1 | 2 | +1 Fach und Kontrolle | 84,4 % |
-| Handhebel ziehen | – | – | – | ohne Magie | nach Lage |
+| Weg | Wurf | Treffer | Chance |
+| --- | --- | ---: | ---: |
+| Tor magisch gegen den Motor zudrücken | Belastbarkeit + Kinetik | 3 | 18 % |
+| Jackenschlaufe des Mannes magisch lösen | Kontrolle + Kinetik | 2 | 52 % |
+| Sperrstift magisch anheben, die Feder schließt das Tor | Kontrolle + Kinetik | 1 | 87 % |
 
-Hält Mina gleichzeitig eine Werkzeugkiste in der Luft (Leistung 3), bleibt ihr Belastbarkeit 1. Der Sperrstift fällt damit auf Differenz 0, also 64,8 %. Das Tor zuzudrücken wäre mit −4 unmöglich.
+Hält Mina dabei die Werkzeugkiste in der Luft, legt sie zwei Würfel weg. Der Sperrstift gelingt dann noch zu 64 %, das Tor zuzudrücken ist unmöglich.
+
+## Konflikt
+
+Ein Kampf ist eine Folge gewöhnlicher Würfe unter Druck, ohne Initiative und Aktionspunkte.
+
+1. Die Spielleitung sagt an, was die Gegenseite gleich tut: „Viktor zieht die Pistole.“
+2. Jede Figur macht eine Sache, mit oder ohne Magie. Die Reihenfolge wählt die Gruppe.
+3. Nur die Spielenden würfeln. Ein Schläger verlangt mindestens 1 Treffer, ein Profi 2, ein Meister 3. Ist der Weg selbst schwerer, gilt dessen Zahl.
+4. Gelingt es, tritt ein, was die Figur wollte. Was niemand verhindert hat, geschieht wie angesagt.
+
+Schaden ist fest: leicht 1, mittel 2, schwer 4. Bei 6 bist du raus. Treten zwei Figuren der Runde gegeneinander an, gewinnen die meisten Treffer.
+
+**Beispiel.** Viktor ist Profi, also braucht es 2 Treffer. Mina reißt ihm die Pistole magisch weg: Kontrolle 4 + Kinetik 3, 52 %. Ben redet auf ihn ein: Autorität 5 + Deeskalation 3, 69 %.
+
+## Figuren bauen
+
+Jede Figur verteilt 120 XP frei auf Fertigkeiten. Attribute müssen deutlich mehr kosten, weil sie bei vielen Fertigkeiten helfen. Die Kosten je Stufe stehen in den Grundregeln, die noch ins Repository müssen.
 
 ## Noch offen
 
-- **Magie steigert sich zu stark.** Ein Punkt in einem magischen Engpass verschiebt die Schwelle um 3, ein Punkt in einer gewöhnlichen Fertigkeit um 1. Vor der ersten Kampagne lösen.
-- Belegen laufende Zauber auch Kontrolle? Was passiert, wenn jemand dabei getroffen wird?
-- Ist „mit Preis“ zu großzügig?
+- **Kinetik ist breiter als Schlösser.** Ein Punkt bringt überall einen Würfel, hilft bei Kinetik aber in viel mehr Lagen. Reichen höhere XP-Kosten als Ausgleich?
+- Wie sind die Disziplinen aufgebaut, und was öffnet die nächste Stufe? Nach dem One-Shot ausarbeiten.
+- Was passiert, wenn jemand getroffen wird, während ein Zauber läuft?
+- Bleiben sieben und mehr Würfel schnell genug lesbar?
+
+Zum Ausprobieren dient der [Würfeltest](../../werkzeuge/wuerfeltest.html). Alle Chancen berechnet das Skript [handvoll.py](../../werkzeuge/handvoll.py).
