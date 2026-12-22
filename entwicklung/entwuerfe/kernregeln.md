@@ -54,11 +54,38 @@ Bewertet wird immer **der gewählte Weg**, nicht nur das Ziel. Zwei Wege zum sel
 | 4 Sehr schwer | Stürzendes Klavier bremsen | Zehn Gläser einzeln durch die Luft führen | Gegner zum Überlaufen bringen | Tathergang aus wenigen Spuren lesen |
 | 5 Meisterhaft | Kleinwagen anheben | Am schlagenden Herzen nähen | Wütende Menge beruhigen | Unbekannte Magie auf Anhieb verstehen |
 
-**Mehr als 5** schafft kaum jemand allein. **Testvorschlag:** Können mehrere sinnvoll mit anpacken, würfelt jede Figur für sich, und die Treffer zählen zusammen.
+**Mehr als 5** ist Arbeit für ein Team, siehe [Unterstützen](#unterstützen).
 
-**Umstände** ändern die Zahl der Würfel. Werkzeug, Hilfe oder Ruhe geben einen oder zwei dazu, Hektik, Schmerz oder Dunkelheit nehmen einen oder zwei weg. Ein Würfel bleibt dir dabei immer.
+**Umstände** ändern die Zahl der Würfel. Werkzeug oder Ruhe geben einen oder zwei dazu, Hektik, Schmerz oder Dunkelheit nehmen einen oder zwei weg. Ein Würfel bleibt dir dabei immer.
 
 **Etwas nebenher festhalten:** Lege bei jedem Wurf so viele Würfel weg, wie das Festhalten Treffer gebraucht hat. Das gilt für den Koffer in der Luft, das Schutzschild und die Schulter gegen die Tür. Hast du keinen Würfel mehr, musst du erst loslassen. Dann hast du alle sofort zurück.
+
+## Unterstützen
+
+**Testvorschlag.** Eine Figur führt an, höchstens zwei unterstützen sie.
+
+1. **Wer unterstützt, sagt wie.** Die Spielleitung nennt Attribut und Fertigkeit dafür. Beides darf anders sein als bei der Figur, die anführt. Passt die Hilfe nicht zum Weg, geht sie nicht.
+2. **Wer unterstützt, würfelt zuerst.** Jeder Treffer gibt der anführenden Figur einen Würfel für diesen Wurf.
+3. **Die anführende Figur würfelt.** Nur ihre Treffer zählen für die Aufgabe.
+
+Wer unterstützt, verbraucht dafür seine Handlung und trägt die Folgen mit. Unterstützung lässt sich nicht weiterreichen: Alle helfen direkt der Figur, die anführt.
+
+Zwei Stufen sind für Teams gedacht:
+
+| Treffer | Beispiel |
+| ---: | --- |
+| 6 Zu zweit | Kleinwagen anheben und zur Seite setzen |
+| 8 Zu dritt | Einstürzende Decke halten, bis alle draußen sind |
+
+| Treffer | Beruf allein | Beruf + Beruf | Profi allein | Profi + Beruf | Profi + 2 × Beruf |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 3 | 32 % | 57 % | 90 % | 97 % | 99 % |
+| 4 | 9 % | 29 % | 71 % | 88 % | 96 % |
+| 5 | 1 % | 11 % | 42 % | 71 % | 87 % |
+| 6 | – | 3 % | 16 % | 47 % | 72 % |
+| 8 | – | 0 % | – | 9 % | 31 % |
+
+Die erste Figur führt an. Es lohnt sich, die fähigste vorzulassen: Unterstützt der Profi den Beruf, gelingen 5 Treffer nur zu 29 %.
 
 ## Was Magie besonders macht
 
@@ -108,11 +135,14 @@ Schaden ist fest: leicht 1, mittel 2, schwer 4. Bei 6 bist du raus. Treten zwei 
 
 Jede Figur verteilt 120 XP frei auf Fertigkeiten. Attribute müssen deutlich mehr kosten, weil sie bei vielen Fertigkeiten helfen. Die Kosten je Stufe stehen in den Grundregeln, die noch ins Repository müssen.
 
+**Testvorschlag:** Im One-Shot liegen Attribute und Fertigkeiten der Spielfiguren bei höchstens 6. So bleiben 5 Treffer allein riskant (6 / 6: 42 %), 6 sind fast immer Teamsache und 8 allein unmöglich. Höhere Werte sind besonderen Nichtspielerfiguren und späterer Entwicklung vorbehalten.
+
 ## Noch offen
 
 - **Kinetik ist breiter als Schlösser.** Ein Punkt bringt überall einen Würfel, hilft bei Kinetik aber in viel mehr Lagen. Reichen höhere XP-Kosten als Ausgleich?
 - Wie sind die Disziplinen aufgebaut, und was öffnet die nächste Stufe? Nach dem One-Shot ausarbeiten.
 - Was passiert, wenn jemand getroffen wird, während ein Zauber läuft?
+- Dauert Unterstützen am Tisch zu lange? Dann gibt Hilfe bei Kleinigkeiten ohne Wurf einen Würfel.
 - Bleiben sieben und mehr Würfel schnell genug lesbar?
 
 Zum Ausprobieren dient der [Würfeltest](../../werkzeuge/wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](../../werkzeuge/chancen.py).

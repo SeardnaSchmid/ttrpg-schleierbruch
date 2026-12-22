@@ -33,7 +33,7 @@
 | 2026-12-22 | Belastbarkeit ist der Durchschnitt aus Stärke, Autorität und Willenskraft, Kontrolle der aus Fingerfertigkeit, Manipulation und Wissen. | Magie wächst aus dem Menschen. Beim mittleren statt durchschnittlichen Wert ließe sich ein einzelnes Attribut gezielt hochziehen. |
 | 2026-12-22 | Fachkenntnis hängt an den Disziplinen. Im One-Shot gibt es nur Kinetik und Energetik. | Erst sehen, wie die Runde damit umgeht, dann Bäume ausarbeiten. |
 
-**Nur zum Test gesetzt:** Beispieltabelle für 1 bis 5 Treffer, weggelegte Würfel für alles, was man nebenher festhält, gemeinsame Treffer bei Zusammenarbeit, Konflikt ohne Initiative.
+**Nur zum Test gesetzt:** Beispieltabelle für 1 bis 5 Treffer, weggelegte Würfel für alles, was man nebenher festhält, Unterstützen mit Würfeln aus Treffern, Teamstufen 6 und 8, Konflikt ohne Initiative.
 
 **Später:** ein Figurengenerator, gern angelehnt an vorhandenen Quellcode.
 

@@ -5,7 +5,7 @@
   python3 werkzeuge/chancen.py --csv      Situationen als CSV für Excel oder LibreOffice
   python3 werkzeuge/chancen.py --pruefen  Formel gegen alle möglichen Würfe bis 5 W10 prüfen
 
-FIGUREN und SITUATIONEN unten sind zum Ändern da.
+FIGUREN, TEAMS und SITUATIONEN unten sind zum Ändern da.
 """
 import sys
 from itertools import product
@@ -13,6 +13,14 @@ from math import comb
 
 # Name: (Attribut, Fertigkeit)
 FIGUREN = {"Laie": (4, 0), "Hobby": (4, 2), "Beruf": (4, 4), "Profi": (6, 6)}
+
+# Name: (wer anführt, wer unterstützt)
+TEAMS = {
+    "Beruf + Beruf": ("Beruf", ["Beruf"]),
+    "Beruf + Profi": ("Beruf", ["Profi"]),
+    "Profi + Beruf": ("Profi", ["Beruf"]),
+    "Profi + 2 Beruf": ("Profi", ["Beruf", "Beruf"]),
+}
 
 # (Situation, nötige Treffer, Würfel durch Umstände)
 SITUATIONEN = [
@@ -35,6 +43,17 @@ def chance(attribut, wuerfel, treffer):
     """Wahrscheinlichkeit für mindestens so viele Treffer (Binomialverteilung)."""
     p = attribut / 10
     return sum(comb(wuerfel, k) * p**k * (1 - p) ** (wuerfel - k) for k in range(treffer, wuerfel + 1))
+
+
+def chance_team(anfuehrer, helfer, treffer):
+    """Jeder Treffer der Helfer gibt der anführenden Figur einen Würfel."""
+    extra = [1.0]  # extra[k]: Wahrscheinlichkeit für genau k zusätzliche Würfel
+    for a, f in helfer:
+        genau = [chance(a, 1 + f, k) - chance(a, 1 + f, k + 1) for k in range(f + 2)]
+        extra = [sum(extra[i] * genau[k - i] for i in range(len(extra)) if 0 <= k - i < len(genau))
+                 for k in range(len(extra) + len(genau) - 1)]
+    a, f = anfuehrer
+    return sum(p * chance(a, 1 + f + k, treffer) for k, p in enumerate(extra))
 
 
 def prozent(attribut, fertigkeit, treffer, umstaende=0):
@@ -75,5 +94,7 @@ if __name__ == "__main__":
         tabelle("Situationen, Chance in %", kopf, situationen())
         tabelle("Umstände: Beruf (4 / 4), Chance in %", ("Treffer", *(f"{u:+d}" if u else "0" for u in range(-2, 3))),
                 [(t, *(prozent(4, 4, t, u) for u in range(-2, 3))) for t in range(1, 6)])
+        tabelle("Unterstützen, wer zuerst steht, führt an, Chance in %", ("Team", *(f"{t} Tr." for t in (3, 4, 5, 6, 8))),
+                [(n, *(f"{100 * chance_team(FIGUREN[a], [FIGUREN[h] for h in hs], t):.0f}" for t in (3, 4, 5, 6, 8))) for n, (a, hs) in TEAMS.items()])
         tabelle("Ab welcher Fertigkeit klappt es in mindestens der Hälfte der Fälle?", ("Attribut", *(f"{t} Tr." for t in range(1, 6))),
                 [(a, *(next((f for f in range(11) if chance(a, 1 + f, t) >= 0.5), ">10") for t in range(1, 6))) for a in range(2, 9)])
