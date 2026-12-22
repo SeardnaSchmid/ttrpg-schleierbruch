@@ -27,6 +27,7 @@ Umgekehrt kann die magische Seite keine dauerhafte Herrschaft über Millionen Me
 | Schutz der Geheimhaltung und zivile Deckung für Ausbildung und Einsätze | Meldung grenzüberschreitender Gefahren und Hilfe für mundane Betroffene |
 | Verzicht auf pauschale Erfassung aller Begabten | Untersuchung konkreter Übergriffe und überprüfbare Grenzen für Eingriffe in Erinnerungen |
 | Keine einseitigen Einsätze in geschützten Einrichtungen | Gemeinsames Mandat für AEGIS bei akuter Überforderung der örtlichen Kräfte |
+| Zugang zu den Tresoren großer Banken | Eingeweihte Goldprüfer, die [verwandeltes Gold](transmutation.md) erkennen |
 
 **Der teuerste Verzicht für beide Seiten:** Die mundane Regierung kennt nicht alle Personen, von denen Gefahr ausgehen könnte. Die magische Regierung muss sich bei Eingriffen in das Leben Außenstehender einer gemeinsamen Untersuchung stellen. Wer eine Erinnerung verändert hat, darf nicht allein darüber entscheiden, welche Darstellung anschließend als Beweis gilt.
 

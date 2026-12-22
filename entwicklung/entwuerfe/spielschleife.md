@@ -13,7 +13,7 @@ Um diesen Satz dreht sich das Spiel. Drei Schleifen greifen ineinander.
 | 1. Lage | Die Spielleitung zeigt ein Problem, eine Gefahr und Dinge, die man benutzen kann. |
 | 2. Blick | Jede Figur sieht durch ihren Beruf etwas anderes. |
 | 3. Idee | Die Gruppe sagt, was sie wie erreichen will. |
-| 4. Engpass | Die Spielleitung nennt die nötigen Treffer und den Engpass. Alle sehen, woran es hakt. |
+| 4. Engpass | Die Spielleitung nennt die nötigen Erfolge und den Engpass. Alle sehen, woran es hakt. |
 | 5. Umplanen | Hilft ein Hebel, ein Freund, mehr Zeit oder ein ganz anderer Weg? |
 | 6. Wurf | Es gelingt, oder die angesagte Gefahr tritt ein. |
 | 7. Neue Lage | Die Welt hat sich verändert. Zurück zu 1. |
@@ -44,7 +44,7 @@ Der nächste Abend beginnt damit. Der Unterricht baut auf einer Entdeckung auf, 
 
 1. **Unterricht:** Mina lernt, eine Münze anzuheben.
 2. **Alltag:** Ihre Kollegin fragt, warum die Werkzeugkiste neulich in der Luft stehen blieb. Mina weicht aus.
-3. **Auftrag:** Der Gepäckwagen rollt. Mina will das Tor zudrücken. Engpass Kraft, 3 Treffer. Sie fragt sich, was das Tor sonst bewegt, und erinnert sich an die Feder hinter dem Sperrstift. Neuer Weg, 1 Treffer. Sie wirft vier Würfel: 8, 3, 6, 10. Die 3 reicht. Das Tor schließt, aber die Überwachungskamera hat alles aufgenommen.
+3. **Auftrag:** Der Gepäckwagen rollt. Mina will das Tor zudrücken. Engpass Kraft, 3 Erfolge. Sie fragt sich, was das Tor sonst bewegt, und erinnert sich an die Feder hinter dem Sperrstift. Neuer Weg, 1 Erfolg. Sie wirft vier Würfel: 8, 3, 6, 10. Die 3 reicht. Das Tor schließt, aber die Überwachungskamera hat alles aufgenommen.
 4. **Nachspiel:** Entdeckung: „Ich muss nur lösen, was schon unter Spannung steht.“ Offene Rechnung: die Kollegin, die noch immer keine Antwort hat.
 5. **Nächster Unterricht:** Kräfte speichern und freigeben. **Nächster Alltag:** Die Kollegin hat die Aufnahme gesehen.
 

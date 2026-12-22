@@ -9,6 +9,9 @@ Die Entwürfe sind keine beschlossenen Regeln.
 **Zum Spielen**
 
 - [Kernregeln](entwuerfe/kernregeln.md) enthalten alles, was der erste One-Shot braucht.
+- [Fertigkeiten](entwuerfe/fertigkeiten.md) listen alltägliches und magisches Können auf.
+- [Magische Fertigkeiten im Detail](entwuerfe/magiefertigkeiten.md) grenzen die Disziplinen voneinander ab.
+- [Transmutation](entwuerfe/transmutation.md): Form und Stoff ändern, Grenzen und Grenzfälle.
 - [Spielschleife](entwuerfe/spielschleife.md) zeigt, was die Gruppe im Moment, am Abend und über die Kampagne tut.
 
 **Zur Welt**
