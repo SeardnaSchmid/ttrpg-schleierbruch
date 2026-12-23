@@ -2,7 +2,7 @@
 
 ## Warum ausgerechnet wir?
 
-Ihr seid zwischen 20 und 30, habt Berufe, Hobbys und Menschen, die sich auf euch verlassen. In unserer Gegenwart lebt eine verborgene magische Gesellschaft. Einige staatliche Stellen wissen davon. Das [Abkommen](abkommen.md) erklärt, warum sie die Geheimhaltung mittragen. In dieser Welt steckt in den Harry-Potter-Geschichten zu etwa 60 bis 70 Prozent Wahrheit. Wer eine Geschichte kennt, hat eine Idee für ein Experiment. Ob sie funktioniert, ergibt sich aus dem [Zusammenspiel von Können und Umgebung](../regeln/kernregeln.md).
+Ihr seid zwischen 20 und 30, habt Berufe, Hobbys und Menschen, die sich auf euch verlassen. In unserer Gegenwart lebt eine verborgene magische Gesellschaft. Einige staatliche Stellen wissen davon. Das [Abkommen](abkommen.md) erklärt, warum sie die Geheimhaltung mittragen. In dieser Welt steckt in den Harry-Potter-Geschichten zu etwa 60 bis 70 Prozent Wahrheit. Wer eine Geschichte kennt, hat eine Idee für ein Experiment. Ob sie funktioniert, ergibt sich aus dem [Zusammenspiel von Können und Umgebung](../regeln/core-rules.md).
 
 Ein gemeinsamer Vorfall weckt eure Begabung. Unter Stress löst jede Figur einmal spontan eine kleine Wirkung aus und kann sie danach noch nicht wiederholen. Wer seine Erinnerungen an den Vorfall behalten will, bekommt einen Platz an der Übergangsakademie. Die Alternative ist eine gezielte Erinnerungsbereinigung.
 

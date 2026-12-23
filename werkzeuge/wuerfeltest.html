@@ -41,7 +41,7 @@ th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--li
 <body>
 <main>
 <h1>Schwellwurf</h1>
-<p class="leise">Ein W10 plus einer je Fertigkeitsstufe. Jeder Würfel bis zum Attribut ist ein Erfolg.</p>
+<p class="leise">Ein W10 plus einer je Fertigkeitsstufe. Jeder Würfel bis zum Attribut ist ein Erfolg. Bei Fertigkeit 0 zählt nur das halbe Attribut.</p>
 <div class="regler">
   <div><label for="a">Attribut <output id="aO"></output></label><input id="a" type="range" min="1" max="10" value="4"></div>
   <div><label for="f">Fertigkeit <output id="fO"></output></label><input id="f" type="range" min="0" max="10" value="4"></div>
@@ -73,6 +73,7 @@ const binom = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k
 const genau = (n, p, k) => k > n ? 0 : binom(n, k) * p ** k * (1 - p) ** (n - k);
 const mindestens = (n, p, t) => { let s = 0; for (let k = t; k <= n; k++) s += genau(n, p, k); return s; };
 const vorher = z => Math.max(1, 1 + z.f + z.u); // Umstände lassen immer einen Würfel übrig
+const schwelle = (a, f) => f ? a : Math.round(a / 2); // ungelernt: halbes Attribut
 const hand = z => Math.max(0, vorher(z) - z.n);
 const wirf = z => Array.from({ length: hand(z) }, () => 1 + Math.floor(Math.random() * 10));
 
@@ -85,23 +86,23 @@ if (typeof document !== "undefined") {
   for (const [name, a, f] of vorlagen) { const b = document.createElement("button"); b.textContent = `${name} ${a} / ${f}`; b.onclick = () => { $("a").value = a; $("f").value = f; neu(); }; $("vorlagen").append(b); }
   const weg = z => `<span class="w weg">weg</span>`.repeat(Math.min(z.n, vorher(z)));
   function neu() {
-    const z = stand(), n = hand(z), p = z.a / 10; versuche = geschafft = 0;
+    const z = stand(), n = hand(z), s = schwelle(z.a, z.f), p = s / 10; versuche = geschafft = 0;
     $("aO").value = z.a; $("fO").value = z.f; $("tO").value = z.t; $("uO").value = z.u ? vz(z.u) + " Würfel" : "normal"; $("nO").value = z.n ? "−" + wuerfel(z.n) : "nichts";
-    $("ansage").innerHTML = n ? `${wuerfel(n)}, Erfolg bei <b>1 bis ${z.a}</b>, nötig: <b>${z.t}</b>. Chance <b>${(100 * mindestens(n, p, z.t)).toFixed(0)} %</b>` : "Kein Würfel übrig, so geht es nicht.";
+    $("ansage").innerHTML = n ? `${wuerfel(n)}, Erfolg bei <b>1 bis ${s}</b>, nötig: <b>${z.t}</b>. Chance <b>${(100 * mindestens(n, p, z.t)).toFixed(0)} %</b>` : "Kein Würfel übrig, so geht es nicht.";
     $("wurf").innerHTML = '<span class="w leer"></span>'.repeat(n) + weg(z); $("urteil").textContent = ""; $("zaehler").textContent = "";
     $("eins").disabled = $("hundert").disabled = !n;
     const v = [...Array(Math.max(n, z.t) + 1).keys()].map(k => genau(n, p, k)), max = Math.max(...v);
     $("saeulen").innerHTML = v.map((c, k) => `<div class="${k >= z.t ? "ok" : ""}"><span>${(100 * c).toFixed(0)}</span><i style="height:${140 * c / max}px"></i><b>${k}</b></div>`).join("");
     const sp = [1, 2, 3, 4, 5, 6, 7, 8].slice(0, Math.max(5, z.t)), kl = t => t === z.t ? ' class="ziel"' : "";
-    const zeile = (name, a, f) => { const m = hand({ ...z, f }); return `<tr><th>${name}: ${a} / ${f}</th>${sp.map(t => { const c = mindestens(m, a / 10, t); return `<td${kl(t)}>${m < t ? "–" : (100 * c).toFixed(0)}</td>`; }).join("")}</tr>`; };
+    const zeile = (name, a, f) => { const m = hand({ ...z, f }); return `<tr><th>${name}: ${a} / ${f}</th>${sp.map(t => { const c = mindestens(m, schwelle(a, f) / 10, t); return `<td${kl(t)}>${m < t ? "–" : (100 * c).toFixed(0)}</td>`; }).join("")}</tr>`; };
     $("kopf").innerHTML = `<tr><th>Nötige Erfolge</th>${sp.map(t => `<th${kl(t)}>${t}</th>`).join("")}</tr>`;
     const grenze = (id, lo, hi) => Math.min(hi, Math.max(lo, Math.round(+$(id).value) || lo));
     $("rumpf").innerHTML = zeile("Jetzt", z.a, z.f) + (z.a < 10 ? zeile("Attribut +1", z.a + 1, z.f) : "") + (z.f < 10 ? zeile("Fertigkeit +1", z.a, z.f + 1) : "") + zeile("Vergleichsfigur", grenze("va", 1, 10), grenze("vf", 0, 10));
   }
   function wuerfle(mal) {
-    const z = stand(); if (!hand(z)) return; let d, h;
-    for (let i = 0; i < mal; i++) { d = wirf(z); h = d.filter(x => x <= z.a).length; versuche++; geschafft += h >= z.t; }
-    $("wurf").innerHTML = d.map(x => `<span class="w ${x <= z.a ? "treffer" : "fehl"}">${x}</span>`).join("") + weg(z);
+    const z = stand(); if (!hand(z)) return; const s = schwelle(z.a, z.f); let d, h;
+    for (let i = 0; i < mal; i++) { d = wirf(z); h = d.filter(x => x <= s).length; versuche++; geschafft += h >= z.t; }
+    $("wurf").innerHTML = d.map(x => `<span class="w ${x <= s ? "treffer" : "fehl"}">${x}</span>`).join("") + weg(z);
     $("urteil").className = "urteil " + (h >= z.t ? "ja" : "nein"); $("urteil").textContent = `${h} ${h === 1 ? "Erfolg" : "Erfolge"}, die Probe ${h >= z.t ? "gelingt" : "misslingt"}`;
     $("zaehler").textContent = `${geschafft} von ${versuche} geschafft (${(100 * geschafft / versuche).toFixed(0)} %)`;
   }

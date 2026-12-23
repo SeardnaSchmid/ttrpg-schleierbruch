@@ -10,10 +10,10 @@ Magische Familien unterhalten eigene Schulen, Kliniken, Gerichte und Berufsverb�
 
 | Maßstab | Vorteil | Grenze |
 | --- | --- | --- |
-| Einzelner Konflikt | Ein vorbereitetes [Schutzfeld](../regeln/kernregeln.md) kann gewöhnliche Pistolenschüsse ablenken. Eine kleine Gruppe kann vor Ort die Lage bestimmen. | Der Schutz gilt für bestimmte Gefahren. Gleichzeitig laufende Wirkungen binden [Fäden](../regeln/kernregeln.md#fäden). |
+| Einzelner Konflikt | Ein vorbereitetes [Schutzfeld](../regeln/core-rules.md) kann gewöhnliche Pistolenschüsse ablenken. Eine kleine Gruppe kann vor Ort die Lage bestimmen. | Der Schutz gilt für bestimmte Gefahren. Gleichzeitig laufende Wirkungen binden [Fäden](../regeln/zaubern.md#fäden). |
 | Alltag | Kleine Zauber sind ständig verfügbar. In magischen Vierteln gehören verzauberte Werkzeuge und spezialisierte Handwerksbetriebe zum Alltag. | Durchsatz und Interferenz begrenzen die Leistung am selben Ort. Ausbildung braucht Zeit. |
 | Langer Konflikt | Die mundane Seite kann Personal, Versorgung und technische Mittel in weit größerer Zahl bereitstellen. | Selbst eine besiegte Regierung kann nicht für alle verstreuten magischen Gemeinschaften kapitulieren. |
-| Nach einem Erstschlag | Auch überlebende kleine Gruppen könnten örtlich schweren Schaden anrichten. Schon der begründete Verdacht auf manipulierte Erinnerungen könnte das Vertrauen in staatliche Entscheidungen erschüttern. | Das [Eigenfeld](../regeln/kernregeln.md#eigenfeld) und die Grenzen von Reichweite und Kontrolle verhindern eine einfache Übernahme der Bevölkerung. |
+| Nach einem Erstschlag | Auch überlebende kleine Gruppen könnten örtlich schweren Schaden anrichten. Schon der begründete Verdacht auf manipulierte Erinnerungen könnte das Vertrauen in staatliche Entscheidungen erschüttern. | Das [Eigenfeld](../regeln/zaubern.md#eigenfeld) und die Grenzen von Reichweite und Kontrolle verhindern eine einfache Übernahme der Bevölkerung. |
 
 Die mundane Seite könnte die magische Zivilisation als organisierte Gesellschaft zerschlagen. Dass sie damit jede Begabung auslöscht, hält keine der beiden Regierungen für gesichert. Schließlich erwachen selbst in Familien ohne bekannte magische Herkunft neue Kräfte. Wer die Akademien vernichtet, muss danach mit den nächsten Spätentdeckten allein fertigwerden.
 

@@ -1,12 +1,12 @@
 # Wahrscheinlichkeiten
 
-Zahlen zu den [Kernregeln](kernregeln.md). Zum Spielen brauchst du sie nicht. Werte stehen als Attribut / Fertigkeit.
+Zahlen zu den [Core Rules](core-rules.md). Zum Spielen brauchst du sie nicht. Werte stehen als Attribut / Fertigkeit.
 
 ## Allein
 
 | Erfolge | Laie 4 / 0 | Hobby 4 / 2 | Profi 4 / 4 | Experte 6 / 6 | Olympia 8 / 8 |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 40 % | 78 % | 92 % | >99 % | >99 % |
+| 1 | 20 % | 78 % | 92 % | >99 % | >99 % |
 | 2 | – | 35 % | 66 % | 98 % | >99 % |
 | 3 | – | 6 % | 32 % | 90 % | >99 % |
 | 4 | – | – | 9 % | 71 % | >99 % |
@@ -15,7 +15,7 @@ Zahlen zu den [Kernregeln](kernregeln.md). Zum Spielen brauchst du sie nicht. We
 | 7 | – | – | – | 3 % | 74 % |
 | 8 | – | – | – | – | 44 % |
 
-„–“ heißt: zu wenige Würfel, unmöglich.
+„–“ heißt: zu wenige Würfel, unmöglich. Der Laie hat die Fertigkeit nie gelernt, deshalb zählt sein Attribut nur halb.
 
 **Faustformel:** Würfel mal Attribut, geteilt durch 10, so viele Erfolge fallen im Schnitt. Ein Profi 4 / 4 kommt auf 5 · 4 / 10 = 2. Deshalb sind 2 Erfolge eine gute Aufgabe für Profis.
 
@@ -35,7 +35,7 @@ Es lohnt sich, die fähigste Figur vorzulassen: Unterstützt der Experte den Pro
 
 ## Ein klügerer Weg
 
-Der [rollende Lieferwagen](kernregeln.md#beispiel-der-rollende-lieferwagen) mit Macht 4, Kontrolle 4 und Telekinese 3, also vier Würfeln:
+Der [rollende Lieferwagen](zaubern.md#beispiel-der-rollende-lieferwagen) mit Macht 4, Kontrolle 4 und Telekinese 3, also vier Würfeln:
 
 | Weg | Erfolge | Chance |
 | --- | ---: | ---: |

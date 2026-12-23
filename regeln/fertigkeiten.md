@@ -1,6 +1,6 @@
 # Fertigkeiten
 
-Ergänzt die [Kernregeln](kernregeln.md). Hier steht jede Fertigkeit, was sie kann und wo sie aufhört.
+Ergänzt die [Core Rules](core-rules.md). Hier steht jede Fertigkeit, was sie kann und wo sie aufhört.
 
 ## Alltägliche Fertigkeiten
 
@@ -268,12 +268,12 @@ Scientia ist keine Disziplin und steht auch Unbegabten offen.
 
 - **Grundhandlungen:** Magie spüren, deuten
 - **Daraus folgt:** Artefakte bestimmen, Zauber zuordnen
-- **Regeln und Grenzen:** Findet heraus, was ein Zauber ist, siehe [Gespür](kernregeln.md#gespür).
+- **Regeln und Grenzen:** Findet heraus, was ein Zauber ist, siehe [Gespür](zaubern.md#gespür).
 - **Abgrenzung:** Was der Zauber am Ziel angerichtet hat, zeigt die passende Disziplin. Bannkunst bricht ihn.
 
 ### Magie binden
 
-**Runenkunst bindet Magie an Dinge, Auramantie bindet Magie an Lebende.** Ein Ding ist träge und hält still, deshalb hält eine Rune darauf. Das [Eigenfeld](kernregeln.md#eigenfeld) eines Lebewesens wehrt sich und stößt sie ab. Nur in der Aura hält der Zauber.
+**Runenkunst bindet Magie an Dinge, Auramantie bindet Magie an Lebende.** Ein Ding ist träge und hält still, deshalb hält eine Rune darauf. Das [Eigenfeld](zaubern.md#eigenfeld) eines Lebewesens wehrt sich und stößt sie ab. Nur in der Aura hält der Zauber.
 
 | | Runenkunst | Auramantie |
 | --- | --- | --- |
@@ -297,7 +297,7 @@ Scientia ist keine Disziplin und steht auch Unbegabten offen.
 
 ### Transmutation im Detail
 
-Warum sich Dinge sträuben, steht unter [Eigenfeld](kernregeln.md#eigenfeld). Die Form zu ändern ist ein kleiner Eingriff. Ein neuer Stoff verlangt ein ganz neues Eigenfeld. Ist es fertig, ist es der neue Ruhezustand.
+Warum sich Dinge sträuben, steht unter [Eigenfeld](zaubern.md#eigenfeld). Die Form zu ändern ist ein kleiner Eingriff. Ein neuer Stoff verlangt ein ganz neues Eigenfeld. Ist es fertig, ist es der neue Ruhezustand.
 
 | | Form ändern | Stoff wechseln |
 | --- | --- | --- |
@@ -334,7 +334,7 @@ Die Menge entscheidet, bei Form und Stoff.
 
 #### Nachhall
 
-Nach jeder Transmutation bleibt ein Nachhall des alten Zustands. Mit [Gespür](kernregeln.md#gespür) + Magiekunde lässt er sich noch Jahre später wahrnehmen.
+Nach jeder Transmutation bleibt ein Nachhall des alten Zustands. Mit [Gespür](zaubern.md#gespür) + Magiekunde lässt er sich noch Jahre später wahrnehmen.
 
 #### Strahlung
 

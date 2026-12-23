@@ -2,7 +2,7 @@
 
 Schleierbruch ist ein Urban-Fantasy-Rollenspiel für Pen & Paper.
 
-- [Regelwerk](regeln/regelwerk.md): Beginne mit den [Kernregeln](regeln/kernregeln.md).
+- [Regelwerk](regeln/regelwerk.md): Beginne mit den [Core Rules](regeln/core-rules.md).
 - [Spielwelt](welt/spielwelt.md): Akademie, Gesellschaft und Abkommen.
 - [Spielleitung](spielleitung/spielleitung.md): Geheimnisse und Abenteuer, nicht für Spielende.
 

@@ -1,6 +1,6 @@
 # Spielschleife
 
-Beschreibt, was ihr immer wieder tut und warum ihr weiterspielen wollt. Die Zahlen dazu stehen in den [Kernregeln](kernregeln.md).
+Beschreibt, was ihr immer wieder tut und warum ihr weiterspielen wollt. Die Zahlen dazu stehen in den [Core Rules](core-rules.md).
 
 > „Warte mal. Wenn ich das mit der Münze kann, müsste ich doch auch …“
 
@@ -23,7 +23,7 @@ Um diesen Satz dreht sich das Spiel. Drei Schleifen greifen ineinander.
 - Fehlt **Macht**, sucht ihr fremde Kraft: Federn, Gefälle, Hebel, Zeit.
 - Fehlt **Kontrolle**, sucht ihr Führung: Schienen, Anschläge, eine ruhige Hand, die mithilft.
 - Fehlt **Gespür**, sucht ihr gewöhnliche Spuren: Zeugen, Aufnahmen, Dinge am falschen Platz.
-- Fehlen **[Fäden](kernregeln.md#fäden)**, lasst ihr etwas los oder wirkt den Zauber zu mehreren.
+- Fehlen **[Fäden](zaubern.md#fäden)**, lasst ihr etwas los oder wirkt den Zauber zu mehreren.
 - Fehlt die **Fertigkeit**, sucht ihr ein einfacheres Prinzip oder jemanden, der es kann.
 
 ## Am Abend: zwei Leben führen
