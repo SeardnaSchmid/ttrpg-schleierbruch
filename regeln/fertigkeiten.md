@@ -310,9 +310,10 @@ Warum sich Dinge sträuben, steht unter [Eigenfeld](zaubern.md#eigenfeld). Die F
 
 - **Probe:** Der alte Stoff lernt das neue Eigenfeld von der Probe. Wer eine Wand zu Wasser machen will, braucht etwas Wasser, für Gold ein Stück Gold. Was niemand besitzt, etwa Antimaterie, lässt sich nicht herstellen.
 - **Loslassen:** Wer vorher loslässt, bekommt den alten Stoff zurück. Ist die Verwandlung fertig, bleibt der neue Stoff ohne weitere Magie bestehen.
-- **Gewicht und Temperatur** bleiben gleich. 100 kg Wand werden 100 kg Wasser. Flüssiger Stahl oder Eis entstehen so nicht nebenbei.
+- **Volumen und Temperatur** bleiben gleich, das Gewicht passt sich dem neuen Stoff an. 1 Liter Wasser wiegt 1 kg, als Gold sind es rund 19 kg. Flüssiger Stahl oder Eis entstehen so nicht nebenbei.
 - **Komplizierte Stoffe** wie Medikamente, Drogen, Gift oder Sprengstoff brauchen auch Chemie. Es zählt die niedrigere Fertigkeit.
-- **Gas** lässt sich nur in einem geschlossenen Behälter verwandeln.
+- **Legierungen** gehen auch mit verwandelten Stoffen. Mit einem Stück Bronze als Vorlage wird Kupfer direkt zu Bronze. Ohne Vorlage verwandelst du einen Teil des Kupfers, etwa in Gold, und schmilzt beides zusammen, mit [Thermik](#thermik) oder im Ofen. Das Ergebnis taugt danach selbst als Vorlage.
+- **Gas** ist zu flüchtig. Du kannst nur verwandeln, was du anfassen kannst.
 
 #### Wie viele Erfolge?
 

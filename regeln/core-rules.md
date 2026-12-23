@@ -29,12 +29,16 @@ Gewürfelt wird nur, wenn der Ausgang ungewiss ist und etwas auf dem Spiel steht
 
 ### Feste Grenzen
 
-Magie kann fast alles. Vier Grenzen gelten immer, egal wie viele Erfolge du würfelst:
+Magie kann fast alles. Drei Grenzen gelten immer, egal wie viele Erfolge du würfelst:
 
-- **Tote bleiben tot, Vergangenes bleibt geschehen.**
-- **Materie entsteht nicht aus dem Nichts.** Magie kann sie nur umwandeln, und das Gewicht bleibt gleich. Für einen neuen Stoff brauchst du eine Probe davon als [Vorlage](fertigkeiten.md#stoff-wechseln), für ein Gegengift etwa einen Tropfen davon.
-- **Atome sind zu klein.** Magie verändert nur, was du mit bloßem Auge sehen könntest, nicht die Bausteine darunter. Deshalb lässt sich kein Auto kleinschrumpfen, und was [strahlt](fertigkeiten.md#strahlung), strahlt weiter.
+- **Tote bleiben tot, Vergangenes bleibt geschehen.**  
+
 - **Du zauberst nur auf das, was du mit eigenen Sinnen wahrnimmst.** Dazu zählt auch dein [Gespür](zaubern.md#gespür). Ein Kamerabild reicht nicht.
+
+- **Materie entsteht nicht aus dem Nichts.** Magie kann sie nur umwandeln.
+  - **Du brauchst eine [Vorlage](fertigkeiten.md#stoff-wechseln):** eine Probe des neuen Stoffs, für ein Gegengift etwa einen Tropfen davon.
+  - **Das Volumen bleibt gleich,** das Gewicht nicht. Aus 1 Kubikmeter Stahl wird 1 Kubikmeter Federn. Ein Auto lässt sich also nicht kleinschrumpfen.
+  - **Atome sind zu klein.** Du wandelst einen Stoff als Ganzes um. Einzelne Atome kannst du nicht anfassen.
 
 Verbotene Magie ist etwas anderes: Sie kann funktionieren, hat aber Folgen.
 
