@@ -1,6 +1,10 @@
-# Arbeit und Versorgung der magischen Gesellschaft
+# Arbeit und Versorgung
 
-Von [84.000 Begabten](bevoelkerung.md) arbeiten im Modell 42.000. Jede Person zählt einmal nach ihrer Hauptbeschäftigung. Die Zahlen sind ein Personalbudget. Ob die Einnahmen für alle Dienste reichen, bleibt offen.
+Von den [84.000 Begabten](bevoelkerung.md) in Deutschland sind 42.000 erwerbstätig. Mehr als ein Drittel davon arbeitet in der mundanen Wirtschaft.
+
+## Berufe
+
+Jede Person zählt einmal nach ihrer Hauptbeschäftigung.
 
 | Bereich | Erwerbstätige |
 | --- | ---: |
@@ -18,16 +22,29 @@ Von [84.000 Begabten](bevoelkerung.md) arbeiten im Modell 42.000. Jede Person z�
 | Mundane Wirtschaft | 15.000 |
 | **Gesamt** | **42.000** |
 
-## Wer bezahlt den Alltag?
+## Geld und Waren
 
 Mina kauft ihr Telefon im Elektronikmarkt und lässt eine Schutzrune in einer magischen Werkstatt binden. Auch Lebensmittel, Maschinen und Medikamente kommen überwiegend aus mundanen Betrieben. Für seltene Erkrankungen teilen sich mehrere Länder eine Spezialklinik.
 
-Löhne der 15.000 mundan Beschäftigten, Unternehmensgewinne und vergütete staatliche Aufträge bringen Geld in die Gemeinschaft. Welche magischen Leistungen Betriebe offen abrechnen dürfen, wäre eine Streitfrage im [Abkommen](abkommen.md). Wenn eine Werkstatt mit verzauberten Werkzeugen jede Ausschreibung gewinnt, wie kann die Konkurrenz Beschwerde einlegen, ohne die Geheimhaltung zu verletzen?
+Geld kommt durch die Löhne der 15.000 mundan Beschäftigten, durch Unternehmensgewinne und durch bezahlte staatliche Aufträge in die Gemeinschaft.
 
-Da Magie [fast unbegrenzt](../regeln/core-rules.md) verfügbar ist, könnten kleine Betriebe täglich Lasten bewegen, Waren sortieren und Teile reparieren. Gebundene Abläufe brauchen eine Quelle und Wartung. Durchsatz und Interferenz begrenzen die gleichzeitige Arbeit. Wie viel Personal sich tatsächlich einsparen lässt, ist offen.
+**Ein ständiger Streit:** Welche magischen Leistungen dürfen Betriebe nach dem [Abkommen](abkommen.md) offen abrechnen? Gewinnt eine Werkstatt mit verzauberten Werkzeugen jede Ausschreibung, kann die Konkurrenz kaum Beschwerde einlegen, ohne die Geheimhaltung zu verletzen.
 
-## Wie viele Einsatzkräfte bleiben?
+## Magie bei der Arbeit
 
-Von den 1.500 Stellen für Sicherheit und Justiz entfallen beispielhaft 500 auf die magische Polizei, 180 auf Ermittler und Auroren, 150 auf Geheimhaltung und Aufklärung, 150 auf Artefakt- und Gefahrenabwehr, 250 auf Justiz und Vollzug, 150 auf Ausbildung und Verwaltung und 120 auf AEGIS.
+Kleine Betriebe bewegen mit Magie Lasten, sortieren Waren und reparieren Teile. Menschen ersetzt sie trotzdem nicht: Jede Person kann nur wenige Zauber zugleich halten, und verzauberte Geräte müssen gewartet werden.
 
-AEGIS könnte zehn Teams mit je sechs Einsatzkräften und 60 Personen für Technik, Forschung, Medizin, Ausbildung und Verwaltung unterhalten. Schichtdienst und Anreise begrenzen die gleichzeitige Verfügbarkeit. Bei einer größeren Evakuierung braucht die Einheit mundane Rettungsdienste. Das gibt beiden Regierungen einen praktischen Grund, auch in einer politischen Krise zusammenzuarbeiten.
+## Sicherheit und Justiz
+
+| Aufgabe | Stellen |
+| --- | ---: |
+| Magische Polizei | 500 |
+| Justiz und Vollzug | 250 |
+| Ermittler und Auroren | 180 |
+| Geheimhaltung und Aufklärung | 150 |
+| Artefakt- und Gefahrenabwehr | 150 |
+| Ausbildung und Verwaltung | 150 |
+| [AEGIS](aegis.md) | 120 |
+| **Gesamt** | **1.500** |
+
+Für große Einsätze reicht das nicht. Beide Regierungen haben deshalb auch in einer politischen Krise einen praktischen Grund, zusammenzuarbeiten.

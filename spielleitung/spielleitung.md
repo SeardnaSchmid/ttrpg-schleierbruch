@@ -1,13 +1,17 @@
 # Spielleitung
 
-Dieser Bereich kann Geheimnisse enthalten. Verlinke die öffentliche Beschreibung aus der [Spielwelt](../welt/spielwelt.md) und ergänze hier, was die Gruppe erst herausfinden kann.
-
-## Hintergründe
-
-- [AEGIS und die Grenzen ihres Mandats](aegis.md) beschreibt Zuständigkeiten, Einsatzrollen und die Herkunft der Einsatzkräfte.
-- [Was die Akademie verschweigt](akademie.md) erklärt die späte Entdeckung und die Berichte an das Ministerium.
+**Achtung, Spoiler.** Dieser Bereich enthält Geheimnisse und Abenteuer. Was alle wissen dürfen, steht in der [Spielwelt](../welt/spielwelt.md).
 
 ## Abenteuer
 
-- [Der Vorfall in der Bahnhofshalle](abenteuer/bahnhofshalle.md): der erste Abend.
-- [Arkane Entgrenzung](entgrenzung.md) beschreibt fünf Phasen des Kontrollverlusts und die Rettung.
+1. [Der Vorfall in der Bahnhofshalle](abenteuer/bahnhofshalle.md): der erste Abend.
+2. [Die ersten Unterrichtsstunden](abenteuer/unterrichtsstunden.md): Techniken und was die Gruppe daraus entdecken kann.
+
+## Geheimnisse
+
+- [Das Geheimnis von AEGIS](aegis.md): woher die Einsatzkräfte wirklich kommen.
+- [Was die Akademie verschweigt](akademie.md): die späte Entdeckung und die Berichte an das Ministerium.
+
+## Gefahren
+
+- [Arkane Entgrenzung](entgrenzung.md): fünf Phasen des Kontrollverlusts und die Rettung.

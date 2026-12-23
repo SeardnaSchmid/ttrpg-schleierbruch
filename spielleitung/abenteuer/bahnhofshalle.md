@@ -1,13 +1,15 @@
 # Der Vorfall in der Bahnhofshalle
 
-Erster Abend für die [Spätentdeckten](../../welt/spaetentdeckte.md).
+Der erste Abend für die [Spätentdeckten](../../welt/spaetentdeckte.md). Die Gruppe sieht zum ersten Mal, was Magie anrichtet und wer sie aufhält.
 
-In einer vollen Bahnhofshalle dreht ein Magier durch. Er wirkt offen Magie, mitten unter Uneingeweihten: Koffer fliegen, Scheiben bersten, Menschen rennen. Die Figuren sind zufällig dort. Unter Stress löst jede von ihnen einmal spontan eine kleine Wirkung aus. Eine hält etwa eine fallende Werkzeugkiste mitten in der Luft an.
+## Ablauf
 
-Dann greift ein Team von [AEGIS](../aegis.md) ein und schaltet den Magier mit aller Härte aus. Die Gruppe sieht zum ersten Mal, was Magie anrichtet und wer sie aufhält.
+1. **Der Magier dreht durch.** In einer vollen Bahnhofshalle wirkt er offen Magie, mitten unter Uneingeweihten: Koffer fliegen, Scheiben bersten, Menschen rennen. Die Figuren sind zufällig dort.
+2. **Die Begabung erwacht.** Unter Stress löst jede Figur einmal spontan eine kleine Wirkung aus. Eine hält etwa eine fallende Werkzeugkiste mitten in der Luft an.
+3. **AEGIS greift ein.** Ein Team von [AEGIS](../../welt/aegis.md) schaltet den Magier mit aller Härte aus.
+4. **Die Wahl.** Akademie oder Erinnerungsbereinigung.
 
-Danach stehen die Figuren vor der Wahl zwischen Akademie und Erinnerungsbereinigung. Im ersten Unterricht schafft die Figur mit der Kiste gerade einmal eine Münze. Bei der Arbeit fragt eine Kollegin, wie die Kiste mitten im Fall stehen bleiben konnte.
+## Danach
 
-## Idee für später
-
-Bei einem magischen Sportturnier trifft die Gruppe auf Rivalen aus einer anderen Zaubertradition. Eine magische Krankheit zwingt beide Teams zur Zusammenarbeit.
+- **Im Unterricht:** Die Figur mit der Kiste schafft gerade einmal eine Münze. Weiter geht es mit den [ersten Unterrichtsstunden](unterrichtsstunden.md).
+- **Bei der Arbeit:** Eine Kollegin fragt, wie die Kiste mitten im Fall stehen bleiben konnte.

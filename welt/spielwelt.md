@@ -1,9 +1,25 @@
 # Spielwelt
 
-Was alle am Tisch über die Welt wissen dürfen, ohne Regeln. Geheimnisse gehören zur Spielleitung, Würfe und Zahlen ins [Regelwerk](../regeln/regelwerk.md).
+Was alle am Tisch über die Welt wissen dürfen. Würfe und Zahlen stehen im [Regelwerk](../regeln/regelwerk.md).
 
-- [Die Spätentdeckten](spaetentdeckte.md): Alltag, Unterricht und Fächer an der Akademie.
-- [Magie in der Welt](magie.md): Namen, Spezialisten und verbotene Forschung.
-- [Abkommen](abkommen.md): das politische Patt und der Preis der Geheimhaltung.
+## Die Welt in Kürze
+
+In unserer Gegenwart lebt eine verborgene magische Gesellschaft. Allein in Deutschland ist jeder tausendste Mensch begabt. Diese 84.000 Menschen haben eigene Schulen, Kliniken und Gerichte. Nur einige staatliche Stellen wissen davon, und ein Abkommen hält beide Seiten im Frieden.
+
+Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Tagsüber führt ihr euer altes Leben weiter, daneben lernt ihr an der Übergangsakademie zaubern.
+
+## Eure Figuren
+
+- [Die Spätentdeckten](spaetentdeckte.md): wer ihr seid und wie alles anfängt.
+- [Die Übergangsakademie](uebergangsakademie.md): Fächer und Alltag eurer Ausbildung.
+
+## Magie
+
+- [Magie in der Welt](magie.md): Namen, Spezialisten, Verwandeltes und verbotene Forschung.
+
+## Gesellschaft
+
+- [Das Abkommen](abkommen.md): warum beide Seiten Frieden halten und was er kostet.
+- [AEGIS](aegis.md): wer kommt, wenn Magie außer Kontrolle gerät.
 - [Magische Bevölkerung](bevoelkerung.md): wie viele Begabte es gibt und wo sie leben.
-- [Arbeit und Versorgung](arbeitswelt.md): Berufe, Wirtschaft und Einsatzkräfte.
+- [Arbeit und Versorgung](arbeitswelt.md): Berufe, Geld und Einsatzkräfte.

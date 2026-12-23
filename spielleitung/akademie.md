@@ -1,10 +1,10 @@
 # Was die Akademie verschweigt
 
-Den Alltag, den die Gruppe erlebt, beschreibt der [Text zu den Spätentdeckten](../welt/spaetentdeckte.md).
+Was alle wissen dürfen, steht unter [Die Übergangsakademie](../welt/uebergangsakademie.md).
 
 ## Warum erst jetzt?
 
-Die üblichen Tests erfassen aktive Magie. Manche Menschen bleiben unter der Nachweisgrenze, bis ein starkes äußeres Feld ihre Begabung erstmals weckt. Dasselbe Ereignis kann deshalb mehrere bisher unauffällige Erwachsene erfassen. Ob die Behörden alle Betroffenen finden, bleibt offen.
+Die üblichen Tests erfassen nur aktive Magie. Manche Menschen bleiben unter der Nachweisgrenze, bis ein starkes äußeres Feld ihre Begabung erstmals weckt. Dasselbe Ereignis kann deshalb mehrere bisher unauffällige Erwachsene erfassen.
 
 ## Berichte an das Ministerium
 

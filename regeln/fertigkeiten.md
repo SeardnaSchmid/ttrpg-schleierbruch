@@ -1,128 +1,183 @@
 # Fertigkeiten
 
-Ergänzt die [Core Rules](core-rules.md). Hier steht jede Fertigkeit, was sie kann und wo sie aufhört.
+Ergänzt die [Core Rules](core-rules.md). Hier steht jede Fertigkeit, was sie kann und wo sie aufhört. Die Liste beruht auf dem TNO-System.
+
+- **[Alltägliche Fertigkeiten](#alltägliche-fertigkeiten):** [Körper und Kampf](#körper-und-kampf), [Technik und Praxis](#technik-und-praxis), [Wissenschaft](#wissenschaft), [Umfeld](#umfeld)
+- **[Magische Fertigkeiten](#magische-fertigkeiten):** [Impetus](#impetus-kräfte), [Materia](#materia-dinge-und-stoffe), [Mens](#mens-geist), [Anima](#anima-leben-und-seele), [Textura](#textura-raum-zeit-und-magie), [Scientia](#scientia-wissen)
+- **[Transmutation im Detail](#transmutation-im-detail):** Stoffe wechseln, Grenzen und Grenzfälle
 
 ## Alltägliche Fertigkeiten
 
-Die Liste stammt aus dem TNO-System. Milieus, Biome und Fahrzeuge sind an diese Welt angepasst.
-
 ### Körper und Kampf
 
-| Gruppe | Fertigkeit | Stichworte |
-| --- | --- | --- |
-| Allgemein | Athletik | laufen, springen, heben |
-|  | Akrobatik | klettern, balancieren, abrollen |
-|  | Selbstbeherrschung | Verhör, Versuchung, Schmerz |
-|  | Contortionist | Fesseln lösen, enge Lücken |
-|  | Sleight of Hand | Taschendiebstahl, Zaubertricks |
-| Kampf | Raufen | schlagen, treten, Messer |
-|  | Schwerter | Klingen, Fechten, Parade |
-|  | Schwere Nahkampfwaffen | Axt, Hammer, Kettensäge |
-|  | Flexible Waffen | Kette, Peitsche, Garotte |
-|  | Schießen | Pistole, Gewehr |
-|  | Scharfschütze | große Distanz, Wind, Geduld |
-|  | Schwere Fernkampfwaffen | Maschinengewehr, Flammenwerfer |
-|  | Werfer | Granatwerfer, RPG, Armbrust |
-|  | Elektronische Waffen | Lenkraketen, Zielsysteme |
-|  | Exotische Waffen | Bola, Dreigliederstab, Bogen |
-|  | Wurfwaffen | Messer, Granaten, Steine |
-| Manöver | Gezielte Angriffe | Schwachstelle, entwaffnen |
-|  | Geschickte Angriffe | Finte, Ausweichen vorhersehen |
-|  | Beinarbeit | Abstand, Position, Rücken |
-|  | Fiese Tricks | Tiefschlag, Sand, Ablenkung |
-|  | Starke Angriffe | Wucht, Hebelkraft, Reichweite |
-|  | Defensiver Kampf | blocken, parieren, hinhalten |
-|  | Gezielte Schüsse | Schwachstelle, Hand, Reifen |
-|  | Automatikfeuer | Sperrfeuer, Fläche, niederhalten |
-|  | Gun-Kata | Pistole im Nahkampf |
-|  | Deckung nutzen | Ecken, Blindfeuer, vorrücken |
-|  | Haken schlagen | Zickzack, schwer zu treffen |
-|  | Einzelkampftaktik | allein gegen viele, Gelände |
-|  | Gruppenkampftaktik | Überzahl, Flanke, Absprache |
-|  | Psychologische Kriegsführung | einschüchtern, täuschen, zermürben |
-|  | Teamführung | anfeuern, Befehle, Moral |
+#### Allgemein
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Athletik | laufen, springen, heben |
+| Akrobatik | klettern, balancieren, abrollen |
+| Selbstbeherrschung | Verhör, Versuchung, Schmerz |
+| Contortionist | Fesseln lösen, enge Lücken |
+| Sleight of Hand | Taschendiebstahl, Zaubertricks |
+
+#### Kampf
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Raufen | schlagen, treten, Messer |
+| Schwerter | Klingen, Fechten, Parade |
+| Schwere Nahkampfwaffen | Axt, Hammer, Kettensäge |
+| Flexible Waffen | Kette, Peitsche, Garotte |
+| Schießen | Pistole, Gewehr |
+| Scharfschütze | große Distanz, Wind, Geduld |
+| Schwere Fernkampfwaffen | Maschinengewehr, Flammenwerfer |
+| Werfer | Granatwerfer, RPG, Armbrust |
+| Elektronische Waffen | Lenkraketen, Zielsysteme |
+| Exotische Waffen | Bola, Dreigliederstab, Bogen |
+| Wurfwaffen | Messer, Granaten, Steine |
+
+#### Manöver
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Gezielte Angriffe | Schwachstelle, entwaffnen |
+| Geschickte Angriffe | Finte, Ausweichen vorhersehen |
+| Beinarbeit | Abstand, Position, Rücken |
+| Fiese Tricks | Tiefschlag, Sand, Ablenkung |
+| Starke Angriffe | Wucht, Hebelkraft, Reichweite |
+| Defensiver Kampf | blocken, parieren, hinhalten |
+| Gezielte Schüsse | Schwachstelle, Hand, Reifen |
+| Automatikfeuer | Sperrfeuer, Fläche, niederhalten |
+| Gun-Kata | Pistole im Nahkampf |
+| Deckung nutzen | Ecken, Blindfeuer, vorrücken |
+| Haken schlagen | Zickzack, schwer zu treffen |
+| Einzelkampftaktik | allein gegen viele, Gelände |
+| Gruppenkampftaktik | Überzahl, Flanke, Absprache |
+| Psychologische Kriegsführung | einschüchtern, täuschen, zermürben |
+| Teamführung | anfeuern, Befehle, Moral |
 
 ### Technik und Praxis
 
-| Gruppe | Fertigkeit | Stichworte |
-| --- | --- | --- |
-| Technik | Bergbau & Hüttentechnik | Stollen, Erz, Schmelze |
-|  | Mechanik & Metalltechnik | Maschinen, Werkzeug, schweißen |
-|  | Elektrik & Elektronik | Leitungen, Schaltungen, Geräte |
-|  | Motoren & Antriebe | Motor, Getriebe, Turbine |
-|  | Agrar- & Umwelttechnik | Gewächshaus, Wasser, Klärwerk |
-|  | Software- & Steuerungstechnik | Programme, Anlagen, Roboter |
-|  | Sensortechnik | Kameras, Melder, Messgeräte |
-|  | Sicherheitstechnik | Schlösser, Alarme, Tresore |
-|  | Kommunikationstechnik | Funk, Handy, abhören |
-|  | Hacken | Passwörter, Netze, Daten |
-|  | Rüstungen, Kleidung & Gewebetechnik | Schutzwesten, Stoffe, nähen |
-|  | Medizintechnik | Prothesen, Implantate, Beatmung |
-|  | Waffentechnik | warten, reparieren, umbauen |
-|  | Sprengstoffe | bauen, legen, entschärfen |
-| Medizin | Erste Hilfe | Blutung, Atmung, Schock |
-|  | Chirurgie | operieren, nähen, Kugeln entfernen |
-|  | Gifte & Drogen | erkennen, dosieren, Gegenmittel |
-|  | Krankheiten | Diagnose, Ansteckung, Therapie |
-| Pilot | Bodenfahrzeuge | Auto, Motorrad, Lkw |
-|  | Luftfahrzeuge | Flugzeug, Drohne, Besen |
-|  | Wasserfahrzeuge | Motorboot, Segelboot, U-Boot |
+#### Technik
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Bergbau & Hüttentechnik | Stollen, Erz, Schmelze |
+| Mechanik & Metalltechnik | Maschinen, Werkzeug, schweißen |
+| Elektrik & Elektronik | Leitungen, Schaltungen, Geräte |
+| Motoren & Antriebe | Motor, Getriebe, Turbine |
+| Agrar- & Umwelttechnik | Gewächshaus, Wasser, Klärwerk |
+| Software- & Steuerungstechnik | Programme, Anlagen, Roboter |
+| Sensortechnik | Kameras, Melder, Messgeräte |
+| Sicherheitstechnik | Schlösser, Alarme, Tresore |
+| Kommunikationstechnik | Funk, Handy, abhören |
+| Hacken | Passwörter, Netze, Daten |
+| Rüstungen, Kleidung & Gewebetechnik | Schutzwesten, Stoffe, nähen |
+| Medizintechnik | Prothesen, Implantate, Beatmung |
+| Waffentechnik | warten, reparieren, umbauen |
+| Sprengstoffe | bauen, legen, entschärfen |
+
+#### Medizin
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Erste Hilfe | Blutung, Atmung, Schock |
+| Chirurgie | operieren, nähen, Kugeln entfernen |
+| Gifte & Drogen | erkennen, dosieren, Gegenmittel |
+| Krankheiten | Diagnose, Ansteckung, Therapie |
+
+#### Pilot
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Bodenfahrzeuge | Auto, Motorrad, Lkw |
+| Luftfahrzeuge | Flugzeug, Drohne, Besen |
+| Wasserfahrzeuge | Motorboot, Segelboot, U-Boot |
 
 ### Wissenschaft
 
-| Gruppe | Fertigkeit | Stichworte |
-| --- | --- | --- |
-| Natur | Astronomie | Sterne, Planeten, Navigation |
-|  | Physik | Kräfte, Energie, Strahlung |
-|  | Chemie | Stoffe, Reaktionen, Analyse |
-|  | Biologie | Tiere, Pflanzen, Gene |
-| Geist | Politikwissenschaften | Parteien, Staaten, Verträge |
-|  | Ökonomie | Geld, Märkte, Bilanzen |
-|  | Rechtswissenschaften | Gesetze, Verträge, Prozesse |
-|  | Strategie & Militärwissenschaften | Planung, Truppen, Nachschub |
-|  | Psychologie & Sozialwissenschaften | Verhalten, Motive, Gruppen |
-| Kultur | Kunst & Musik | malen, spielen, Stile erkennen |
-|  | Schreiben & Literatur | Texte, Reden, Stil |
-|  | Kochen & Genussmittel | Gerichte, Wein, Aromen |
-|  | Spiel & Sport | Karten, Schach, Regeln |
-|  | Religion | Glaube, Riten, Symbole |
-|  | Geschichte | Epochen, Quellen, Legenden |
+#### Natur
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Astronomie | Sterne, Planeten, Navigation |
+| Physik | Kräfte, Energie, Strahlung |
+| Chemie | Stoffe, Reaktionen, Analyse |
+| Biologie | Tiere, Pflanzen, Gene |
+
+#### Geist
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Politikwissenschaften | Parteien, Staaten, Verträge |
+| Ökonomie | Geld, Märkte, Bilanzen |
+| Rechtswissenschaften | Gesetze, Verträge, Prozesse |
+| Strategie & Militärwissenschaften | Planung, Truppen, Nachschub |
+| Psychologie & Sozialwissenschaften | Verhalten, Motive, Gruppen |
+
+#### Kultur
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Kunst & Musik | malen, spielen, Stile erkennen |
+| Schreiben & Literatur | Texte, Reden, Stil |
+| Kochen & Genussmittel | Gerichte, Wein, Aromen |
+| Spiel & Sport | Karten, Schach, Regeln |
+| Religion | Glaube, Riten, Symbole |
+| Geschichte | Epochen, Quellen, Legenden |
 
 ### Umfeld
 
-| Gruppe | Fertigkeit | Stichworte |
-| --- | --- | --- |
-| Milieus, Alltag | Oberschicht | Geld, Etikette, Beziehungen |
-|  | Mittelschicht | Büro, Verein, Nachbarschaft |
-|  | Unterschicht | Geldnot, Ämter, Zusammenhalt |
-|  | Unterwelt | Hehler, Banden, Schulden |
-|  | Behörden & Polizei | Dienstwege, Akten, Einsätze |
-| Milieus, magisch | Alte Zauberfamilien | Stammbaum, Tradition, Fehden |
-|  | Akademie | Unterricht, Lehrkräfte, Gerüchte |
-|  | Magisches Handwerk | Werkstätten, Zünfte, Preise |
-|  | Magische Behörden | Geheimhaltung, Ermittler, Erlaubnisse |
-|  | Spätentdeckte | Neulinge, Doppelleben, Zweifel |
-|  | Magischer Untergrund | Schwarzmarkt, verbotene Zauber |
-| Biome, Alltag | Großstadt | Verkehr, Verstecke, Menschenmengen |
-|  | Dorf & Land | Höfe, Felder, Dorfgerede |
-|  | Wald | Spuren, Nahrung, Lagerplatz |
-|  | Gebirge | klettern, Wetter, Höhlen |
-|  | Gewässer | Strömung, Ufer, tauchen |
-|  | Tunnel & Kanäle | U-Bahn, Schächte, Orientierung |
-|  | Industrieanlagen | Hallen, Maschinen, Gefahrstoffe |
-| Biome, magisch | Verzauberte Gebäude | wandernde Räume, Fallen, Siegel |
-|  | Wilde Magie | instabile Orte, Vorzeichen, Schutz |
+#### Milieus, Alltag
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Oberschicht | Geld, Etikette, Beziehungen |
+| Mittelschicht | Büro, Verein, Nachbarschaft |
+| Unterschicht | Geldnot, Ämter, Zusammenhalt |
+| Unterwelt | Hehler, Banden, Schulden |
+| Behörden & Polizei | Dienstwege, Akten, Einsätze |
+
+#### Milieus, magisch
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Alte Zauberfamilien | Stammbaum, Tradition, Fehden |
+| Akademie | Unterricht, Lehrkräfte, Gerüchte |
+| Magisches Handwerk | Werkstätten, Zünfte, Preise |
+| Magische Behörden | Geheimhaltung, Ermittler, Erlaubnisse |
+| Spätentdeckte | Neulinge, Doppelleben, Zweifel |
+| Magischer Untergrund | Schwarzmarkt, verbotene Zauber |
+
+#### Biome, Alltag
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Großstadt | Verkehr, Verstecke, Menschenmengen |
+| Dorf & Land | Höfe, Felder, Dorfgerede |
+| Wald | Spuren, Nahrung, Lagerplatz |
+| Gebirge | klettern, Wetter, Höhlen |
+| Gewässer | Strömung, Ufer, tauchen |
+| Tunnel & Kanäle | U-Bahn, Schächte, Orientierung |
+| Industrieanlagen | Hallen, Maschinen, Gefahrstoffe |
+
+#### Biome, magisch
+
+| Fertigkeit | Stichworte |
+| --- | --- |
+| Verzauberte Gebäude | wandernde Räume, Fallen, Siegel |
+| Wilde Magie | instabile Orte, Vorzeichen, Schutz |
 
 ## Magische Fertigkeiten
 
 | Gruppe | Worum es geht | Fertigkeiten |
 | --- | --- | --- |
-| Impetus | Kräfte | Telekinese, Thermik, Galvanik, Illusion |
-| Materia | Dinge und Stoffe | Transmutation, Alchemie, Runenkunst |
-| Mens | Geist | Telepathie, Technomantie |
-| Anima | Leben und Seele | Vitalurgie, Auramantie, Spiriturgie |
-| Textura | Raum, Zeit und Magie | Raumfaltung, Chronomantie, Bannkunst |
-| Scientia | Wissen | Wesenkunde, Pflanzenkunde, Magiekunde |
+| Impetus | Kräfte | [Telekinese](#telekinese), [Thermik](#thermik), [Galvanik](#galvanik), [Illusion](#illusion) |
+| Materia | Dinge und Stoffe | [Transmutation](#transmutation), [Alchemie](#alchemie), [Runenkunst](#runenkunst) |
+| Mens | Geist | [Telepathie](#telepathie), [Technomantie](#technomantie) |
+| Anima | Leben und Seele | [Vitalurgie](#vitalurgie), [Auramantie](#auramantie), [Spiriturgie](#spiriturgie) |
+| Textura | Raum, Zeit und Magie | [Raumfaltung](#raumfaltung), [Chronomantie](#chronomantie), [Bannkunst](#bannkunst) |
+| Scientia | Wissen | [Wesenkunde](#wesenkunde), [Pflanzenkunde](#pflanzenkunde), [Magiekunde](#magiekunde) |
 
 ### Für alle gilt
 
@@ -181,7 +236,7 @@ Die Liste stammt aus dem TNO-System. Milieus, Biome und Fahrzeuge sind an diese 
 - **Grundhandlungen:** Zauber binden, auslösen, speichern
 - **Daraus folgt:** Artefakte, Fallen, Siegel, Akku
 - **Regeln und Grenzen:** Bindet einen Zauber an einen Gegenstand, auch als Siegel, und speichert Magie.
-- **Abgrenzung:** An Lebende bindet Auramantie, siehe [Magie binden](#magie-binden).
+- **Abgrenzung:** An Lebende bindet Auramantie, siehe [Magie binden](zaubern.md#magie-binden).
 
 ### Mens: Geist
 
@@ -215,7 +270,7 @@ Vitalurgie wirkt auf den Körper, Spiriturgie auf die Seele, Auramantie auf die 
 - **Grundhandlungen:** Aura verändern, Zauber an Lebende binden
 - **Daraus folgt:** magische Präsenz verbergen oder fälschen, Fluch, Segen, magisches Tattoo
 - **Regeln und Grenzen:** Verändert die Aura, also die magische Präsenz, die Körper und Seele wie ein Kleber zusammenhält. Verflucht und segnet Lebende.
-- **Abgrenzung:** An Dinge bindet Runenkunst, siehe [Magie binden](#magie-binden).
+- **Abgrenzung:** An Dinge bindet Runenkunst, siehe [Magie binden](zaubern.md#magie-binden).
 
 #### Spiriturgie
 
@@ -271,31 +326,7 @@ Scientia ist keine Disziplin und steht auch Unbegabten offen.
 - **Regeln und Grenzen:** Findet heraus, was ein Zauber ist, siehe [Gespür](zaubern.md#gespür).
 - **Abgrenzung:** Was der Zauber am Ziel angerichtet hat, zeigt die passende Disziplin. Bannkunst bricht ihn.
 
-### Magie binden
-
-**Runenkunst bindet Magie an Dinge, Auramantie bindet Magie an Lebende.** Ein Ding ist träge und hält still, deshalb hält eine Rune darauf. Das [Eigenfeld](zaubern.md#eigenfeld) eines Lebewesens wehrt sich und stößt sie ab. Nur in der Aura hält der Zauber.
-
-| | Runenkunst | Auramantie |
-| --- | --- | --- |
-| Träger | Schwert, Tür, Besen | Mensch, Tier, Pflanze |
-| Ergebnis | Artefakt | Segen mit Zustimmung, Fluch ohne |
-| Wirkung | aus einer zweiten Disziplin | aus einer zweiten Disziplin |
-| Lösen | Bannkunst | Bannkunst |
-
-| Verbindung | Beispiel |
-| --- | --- |
-| Runenkunst und Telekinese | Ein Besen fliegt. |
-| Auramantie und Telepathie | Eine Person vergisst jeden Abend den Tag. |
-| Auramantie und Telekinese | Ein magisches Tattoo fängt jeden Sturz ab. |
-| Auramantie und Vitalurgie | Der Werwolf-Fluch. |
-
-- **Wesen binden:** Spiriturgie bindet keinen Zauber, sondern ein Wesen. Was bei der Rune die Gravur ist, ist hier der ausgehandelte Vertrag.
-- **Ein Zauber pro Aura:** Eine Aura trägt nur einen gebundenen Zauber. Ein Fluch blockiert damit den Platz für einen Segen.
-- **Segen** haben immer eine klare Wirkung. Allgemeines Glück, das nur Würfel verändert, gibt es nicht.
-- **Tattoos** sehen aus wie Runen, entstehen aber durch Auramantie. Auf Leder oder totem Holz reichen Runen.
-- **Pflanzen** haben auch Seele und Aura, sie sind nur einfacher gestrickt. Ein Wächterbaum ist deshalb gesegnet und trägt keine Runen.
-
-### Transmutation im Detail
+## Transmutation im Detail
 
 Warum sich Dinge sträuben, steht unter [Eigenfeld](zaubern.md#eigenfeld). Die Form zu ändern ist ein kleiner Eingriff. Ein neuer Stoff verlangt ein ganz neues Eigenfeld. Ist es fertig, ist es der neue Ruhezustand.
 
@@ -306,7 +337,7 @@ Warum sich Dinge sträuben, steht unter [Eigenfeld](zaubern.md#eigenfeld). Die F
 | Reichweite | auf Abstand, das Ziel muss wahrnehmbar sein | eine Hand liegt die ganze Zeit darauf |
 | Probe des Zielstoffs | nicht nötig | in der anderen Hand |
 
-#### Stoff wechseln
+### Stoff wechseln
 
 - **Probe:** Der alte Stoff lernt das neue Eigenfeld von der Probe. Wer eine Wand zu Wasser machen will, braucht etwas Wasser, für Gold ein Stück Gold. Was niemand besitzt, etwa Antimaterie, lässt sich nicht herstellen.
 - **Loslassen:** Wer vorher loslässt, bekommt den alten Stoff zurück. Ist die Verwandlung fertig, bleibt der neue Stoff ohne weitere Magie bestehen.
@@ -315,7 +346,7 @@ Warum sich Dinge sträuben, steht unter [Eigenfeld](zaubern.md#eigenfeld). Die F
 - **Legierungen** gehen auch mit verwandelten Stoffen. Mit einem Stück Bronze als Vorlage wird Kupfer direkt zu Bronze. Ohne Vorlage verwandelst du einen Teil des Kupfers, etwa in Gold, und schmilzt beides zusammen, mit [Thermik](#thermik) oder im Ofen. Das Ergebnis taugt danach selbst als Vorlage.
 - **Gas** ist zu flüchtig. Du kannst nur verwandeln, was du anfassen kannst.
 
-#### Wie viele Erfolge?
+### Wie viele Erfolge?
 
 Die Menge entscheidet, bei Form und Stoff.
 
@@ -326,18 +357,18 @@ Die Menge entscheidet, bei Form und Stoff.
 | 3 | Loch in einer dünnen Innenwand |
 | 5 | Loch in einer dicken Betonwand |
 
-#### Was geht nicht?
+### Was geht nicht?
 
 - **Strahlung bleibt, wie sie ist.** Mehr dazu steht unter [Strahlung](#strahlung).
 - **Lebewesen und alles in ihrem Körper** sind geschützt. Eine Kugel in einer Wunde lässt sich nicht verwandeln.
 - **Artefakte** sind durch ihren Zauber geschützt. Erst muss Bannkunst ihn brechen.
 - **Getragenes** ist angreifbar, aber wer es trägt, darf sich wehren. Eine Halskette zuzuziehen ist ein Angriff.
 
-#### Nachhall
+### Nachhall
 
 Nach jeder Transmutation bleibt ein Nachhall des alten Zustands. Mit [Gespür](zaubern.md#gespür) + Magiekunde lässt er sich noch Jahre später wahrnehmen.
 
-#### Strahlung
+### Strahlung
 
 **Was strahlt, strahlt nach jeder Verwandlung weiter. Was nicht strahlt, fängt nie damit an.** Der Zerfall steckt im Nachhall des alten Stoffs, und der bleibt.
 
@@ -348,7 +379,7 @@ Nach jeder Transmutation bleibt ein Nachhall des alten Zustands. Mit [Gespür](z
 
 **Rühr nie an, was zerfällt.** Wer den Zerfall selbst anfasst, stirbt, bevor etwas geschieht, ausnahmslos. Das gilt für jede Disziplin, auch wenn Chronomantie ihn beschleunigen oder anhalten soll. Die Spielleitung warnt vorher.
 
-#### Grenzfälle am Tisch
+### Grenzfälle am Tisch
 
 | Vorhaben | Ergebnis |
 | --- | --- |

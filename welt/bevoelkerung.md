@@ -1,10 +1,10 @@
-# Die magische Bevölkerung Deutschlands
+# Magische Bevölkerung
 
-Für das Modell ist jeder tausendste Mensch magisch begabt. Bei angenommenen 84 Millionen Einwohnern sind das **84.000 Begabte**. Alle weiteren Zahlen sind Szenarien. Die Gesellschaft kann eigene Schulen, Kliniken und Gerichte tragen, wenn sie Infrastruktur mit der mundanen Welt teilt und seltene Fachrichtungen international organisiert.
+Jeder tausendste Mensch ist magisch begabt. In Deutschland sind das **84.000 Begabte**. Sie tragen eigene Schulen, Kliniken und Gerichte, teilen sich die Infrastruktur aber mit der mundanen Welt. Seltene Fachrichtungen sind international organisiert.
 
-## Wer gehört dazu?
+## Alter
 
-Die Quote zählt auch Kinder und noch unentdeckte Begabte. Eine Behörde kennt also nicht automatisch alle 84.000 Namen. Offen bleibt, ob nichtmagische Kinder, Partner und eingeweihte Beschäftigte volle Bürgerrechte besitzen. Eine Gemeinschaft von 150.000 bis 250.000 Menschen wäre denkbar, setzt aber 66.000 bis 166.000 weitere Angehörige voraus.
+Mitgezählt sind auch Kinder und noch unentdeckte Begabte. Keine Behörde kennt alle 84.000 Namen.
 
 | Alter | Anteil | Begabte |
 | --- | ---: | ---: |
@@ -15,18 +15,31 @@ Die Quote zählt auch Kinder und noch unentdeckte Begabte. Eine Behörde kennt a
 | 65–79 | 16 % | 13.440 |
 | Ab 80 | 6 % | 5.040 |
 
-## Wo die Gruppe anderen Begabten begegnet
+## Wohnorte
 
-Bei gleichmäßiger Verteilung hätte eine Stadt mit 100.000 Einwohnern nur 100 Begabte. Eine eigene Einkaufsstraße braucht ein größeres Einzugsgebiet. Im Modell leben 15.000 Begabte in der magischen Hauptstadt, 21.000 in drei Städten zu je 7.000, 15.000 in zehn Gemeinden zu je 1.500 und 33.000 verstreut. Die Hauptstadt bündelt Ministerium, Universität, Spezialklinik und Handel. Für verstreute Familien entscheiden Verkehrswege darüber, ob sie am Gemeinschaftsleben teilnehmen können.
+| Ort | Begabte |
+| --- | ---: |
+| Magische Hauptstadt | 15.000 |
+| Drei Städte zu je 7.000 | 21.000 |
+| Zehn Gemeinden zu je 1.500 | 15.000 |
+| Verstreut im ganzen Land | 33.000 |
 
-## Schulen und Spätentdeckte
+Die Hauptstadt bündelt Ministerium, Universität, Spezialklinik und Handel. Wer verstreut lebt, trifft selten andere Begabte: Auf eine gewöhnliche Stadt mit 100.000 Einwohnern kommen nur etwa 100. Für diese Familien entscheiden Verkehrswege darüber, ob sie am Gemeinschaftsleben teilnehmen können.
 
-Bei stabiler Bevölkerung und 84 Jahren mittlerer Lebensdauer rechnen wir grob mit 1.000 Begabten pro Jahrgang. Wenn 10 % erst als Erwachsene entdeckt werden, besuchen 900 pro Jahrgang die regulären Schulen. Sieben Schuljahre ergeben 6.300 Plätze, verteilt auf fünf bis sieben Schulen mit je 900 bis 1.260 Kindern.
+## Schulen und Akademie
 
-Die [Übergangsakademie](spaetentdeckte.md) nimmt dann im langjährigen Mittel 100 Erwachsene pro Jahr auf. Bei drei Jahren Ausbildung sind das 300 Studierende in fünf Klassen zu je 20 pro Jahrgang. Bei 5 % wären es insgesamt 150, bei 20 % schon 600. Ein gemeinsamer Vorfall mit zehn Neulingen füllt im mittleren Modell eine halbe Klasse.
+Jeder Jahrgang zählt rund 1.000 Begabte.
 
-## Seltene Begabungen
+- **Schulen:** 900 von ihnen werden als Kinder entdeckt und besuchen sieben Jahre lang eine magische Schule. Die 6.300 Plätze verteilen sich auf sechs Schulen.
+- **[Übergangsakademie](uebergangsakademie.md):** 100 werden erst als Erwachsene entdeckt. In drei Jahren Ausbildung sind das 300 Studierende, je Jahrgang fünf Klassen zu 20.
 
-Bei gleicher Quote ergeben sich aus gerundeten Modellbevölkerungen 102.000 Begabte in Deutschland, Österreich und der Schweiz zusammen, 450.000 in der EU, 740.000 in Europa und acht Millionen weltweit. Diese Räume überschneiden sich. Hat nur einer von tausend Begabten das Talent für Chronomantie, kommen in Deutschland 84 Menschen infrage, einschließlich Kindern und Ruheständlern. Eine gemeinsame europäische Fakultät liegt nahe.
+## Andere Länder
 
-Wie die Gesellschaft ihren Alltag finanziert, beschreibt die [Arbeitswelt](arbeitswelt.md).
+| Region | Begabte |
+| --- | ---: |
+| Deutschland, Österreich und Schweiz | 102.000 |
+| Europäische Union | 450.000 |
+| Europa | 740.000 |
+| Welt | 8.000.000 |
+
+Manche Begabungen sind so selten, dass ein Land allein keine Fakultät füllt. Chronomantie beherrscht nur einer von tausend Begabten, in Deutschland also 84 Menschen.

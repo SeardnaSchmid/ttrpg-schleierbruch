@@ -2,6 +2,13 @@
 
 Ergänzt die [Core Rules](core-rules.md). Was die einzelnen Disziplinen können, steht unter [Magische Fertigkeiten](fertigkeiten.md#magische-fertigkeiten). Was Magie nie kann, steht unter [Feste Grenzen](core-rules.md#feste-grenzen).
 
+- [Einen Zauber wirken](#einen-zauber-wirken): welcher Wert, welche Disziplin
+- [Fäden](#fäden): wie viel zugleich geht, mit [Beispiel](#beispiel-der-rollende-lieferwagen)
+- [Gespür](#gespür): Magie und Verborgenes wahrnehmen
+- [Eigenfeld](#eigenfeld): warum sich Dinge und Lebewesen sträuben
+- [Magischer Widerstand](#magischer-widerstand): Lebewesen verändern
+- [Magie binden](#magie-binden): Runen, Segen und Flüche
+
 ## Einen Zauber wirken
 
 Du [würfelst](core-rules.md#basics) wie immer, mit einem [magischen Wert](core-rules.md#attribute) und einer [Disziplin](fertigkeiten.md#magische-fertigkeiten). Sag dazu, was genau der Zauber bewirkt.
@@ -86,3 +93,27 @@ Seine Natur ist, wie es sich selbst wahrnimmt: sein Körper, seine Gedanken, sei
 Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen ist leichter, als ihn zu töten.
 
 **Beispiel.** Ein Experte mit Telekinese 6 will einem Mann eine Ader im Kopf zudrücken. Zuerst muss er die Ader finden, mit Gespür + [Vitalurgie](fertigkeiten.md#vitalurgie). Dann würfelt er Kontrolle + [Telekinese](fertigkeiten.md#telekinese). Der Mann hat Willenskraft 4, also bleiben von 7 Würfeln 3. Die Spielleitung verlangt 3 Erfolge, also müssen alle drei gelingen. Dann kann der Mann sterben.
+
+## Magie binden
+
+**[Runenkunst](fertigkeiten.md#runenkunst) bindet Magie an Dinge, [Auramantie](fertigkeiten.md#auramantie) an Lebende.** Ein Ding ist träge und hält still, deshalb hält eine Rune darauf. Das [Eigenfeld](#eigenfeld) eines Lebewesens wehrt sich und stößt sie ab. Nur in der Aura hält der Zauber.
+
+| | Runenkunst | Auramantie |
+| --- | --- | --- |
+| Träger | Schwert, Tür, Besen | Mensch, Tier, Pflanze |
+| Ergebnis | Artefakt | Segen mit Zustimmung, Fluch ohne |
+| Wirkung | aus einer zweiten Disziplin | aus einer zweiten Disziplin |
+| Lösen | Bannkunst | Bannkunst |
+
+| Verbindung | Beispiel |
+| --- | --- |
+| Runenkunst und Telekinese | Ein Besen fliegt. |
+| Auramantie und Telepathie | Eine Person vergisst jeden Abend den Tag. |
+| Auramantie und Telekinese | Ein magisches Tattoo fängt jeden Sturz ab. |
+| Auramantie und Vitalurgie | Der Werwolf-Fluch. |
+
+- **Wesen binden:** Spiriturgie bindet keinen Zauber, sondern ein Wesen. Was bei der Rune die Gravur ist, ist hier der ausgehandelte Vertrag.
+- **Ein Zauber pro Aura:** Eine Aura trägt nur einen gebundenen Zauber. Ein Fluch blockiert damit den Platz für einen Segen.
+- **Segen** haben immer eine klare Wirkung. Allgemeines Glück, das nur Würfel verändert, gibt es nicht.
+- **Tattoos** sehen aus wie Runen, entstehen aber durch Auramantie. Auf Leder oder totem Holz reichen Runen.
+- **Pflanzen** haben auch Seele und Aura, sie sind nur einfacher gestrickt. Ein Wächterbaum ist deshalb gesegnet und trägt keine Runen.

@@ -29,9 +29,21 @@ Die erste Figur führt an.
 | 4 | 9 % | 29 % | 71 % | 88 % | 96 % |
 | 5 | 1 % | 11 % | 42 % | 71 % | 87 % |
 | 6 | – | 3 % | 16 % | 47 % | 72 % |
-| 8 | – | 0 % | – | 9 % | 31 % |
+| 8 | – | <1 % | – | 9 % | 31 % |
 
 Es lohnt sich, die fähigste Figur vorzulassen: Unterstützt der Experte den Profi, gelingen 5 Erfolge nur zu 29 %.
+
+## Gegen magischen Widerstand
+
+Das Ziel hat Willenskraft 4, der [magische Widerstand](zaubern.md#magischer-widerstand) nimmt also vier Würfel weg.
+
+| Erfolge | Profi 4 / 4 | Beste Startfigur 6 / 4 | Experte 6 / 6 | Olympia 8 / 8 |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 40 % | 60 % | 94 % | >99 % |
+| 2 | – | – | 65 % | 99 % |
+| 3 | – | – | 22 % | 94 % |
+| 4 | – | – | – | 74 % |
+| 5 | – | – | – | 33 % |
 
 ## Ein klügerer Weg
 
