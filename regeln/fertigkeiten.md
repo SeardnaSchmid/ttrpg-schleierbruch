@@ -144,6 +144,7 @@ Die Liste stammt aus dem TNO-System. Milieus, Biome und Fahrzeuge sind an diese 
 
 - **Grundhandlungen:** erhitzen, abkühlen
 - **Daraus folgt:** Feuer, löschen, schmelzen, Nebel, einfrieren
+- **Regeln und Grenzen:** Wärme kostet mehr, als man denkt. Einen Löffel aus heißem Tee zu wärmen braucht 1 Erfolg, dieselbe Wärme ohne Quelle 2.
 - **Abgrenzung:** Ein Feuerball ist Thermik, auch wenn er fliegt.
 
 #### Galvanik
@@ -296,7 +297,7 @@ Scientia ist keine Disziplin und steht auch Unbegabten offen.
 
 ### Transmutation im Detail
 
-Warum sich Dinge sträuben, steht unter [Eigenfeld](kernregeln.md#eigenfeld).
+Warum sich Dinge sträuben, steht unter [Eigenfeld](kernregeln.md#eigenfeld). Die Form zu ändern ist ein kleiner Eingriff. Ein neuer Stoff verlangt ein ganz neues Eigenfeld. Ist es fertig, ist es der neue Ruhezustand.
 
 | | Form ändern | Stoff wechseln |
 | --- | --- | --- |

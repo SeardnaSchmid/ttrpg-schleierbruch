@@ -46,6 +46,6 @@ Der nächste Abend beginnt damit. Der Unterricht baut auf einer Entdeckung auf, 
 
 1. **Unterricht:** Mina lernt, eine Münze anzuheben.
 2. **Alltag:** Ihre Kollegin fragt, warum die Werkzeugkiste neulich in der Luft stehen blieb. Mina weicht aus.
-3. **Auftrag:** Der Gepäckwagen rollt. Mina will das Tor zudrücken. Engpass Macht, 3 Erfolge. Sie fragt sich, was das Tor sonst bewegt, und erinnert sich an die Feder hinter dem Sperrstift. Neuer Weg, 1 Erfolg. Sie wirft vier Würfel: 8, 3, 6, 10. Die 3 reicht. Das Tor schließt, aber die Überwachungskamera hat alles aufgenommen.
-4. **Nachspiel:** Entdeckung: „Ich muss nur lösen, was schon unter Spannung steht.“ Offene Rechnung: die Kollegin, die noch immer keine Antwort hat.
+3. **Auftrag:** Ein leerer Lieferwagen rollt auf einen eingeklemmten Mann zu. Mina will ihn aufhalten. Engpass Macht, 3 Erfolge. Sie fragt sich, was den Wagen sonst bremst, und sieht durch die Scheibe die gelöste Handbremse. Neuer Weg, 1 Erfolg. Sie wirft vier Würfel: 8, 3, 6, 10. Die 3 reicht. Der Wagen steht, aber die Überwachungskamera hat alles aufgenommen.
+4. **Nachspiel:** Entdeckung: „Ich muss nur auslösen, was schon eingebaut ist.“ Offene Rechnung: die Kollegin, die noch immer keine Antwort hat.
 5. **Nächster Unterricht:** Kräfte speichern und freigeben. **Nächster Alltag:** Die Kollegin hat die Aufnahme gesehen.

@@ -9,5 +9,5 @@ Dieser Bereich kann Geheimnisse enthalten. Verlinke die öffentliche Beschreibun
 
 ## Abenteuer
 
-- [Der Vorfall am Gepäcktor](abenteuer/gepaecktor.md): der erste Abend.
+- [Der Vorfall in der Bahnhofshalle](abenteuer/bahnhofshalle.md): der erste Abend.
 - [Arkane Entgrenzung](entgrenzung.md) beschreibt fünf Phasen des Kontrollverlusts und die Rettung.
