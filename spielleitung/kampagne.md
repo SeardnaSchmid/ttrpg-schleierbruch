@@ -1,6 +1,6 @@
 # Die Kampagne an der Akademie
 
-Wie aus dem [Studium](../welt/studium.md) eine Kampagne wird. Die Kosten der Stufen stehen unter [Steigern](../regeln/core-rules.md#steigern).
+Wie aus dem [Studium](../welt/studium.md) eine Kampagne wird. Die Kosten der Stufen stehen unter [Steigern](../regeln/figuren.md#steigern).
 
 ## Der Abend
 
@@ -23,9 +23,10 @@ Ein Semester besteht aus etwa drei Abenteuern. Ein Abenteuer dauert so lange, wi
 
 ## Kurse
 
-- **Start:** Die Figuren verteilen ihre XP nur auf alltägliche Fertigkeiten. Alle magischen Fertigkeiten stehen auf 0.
+- **Start:** Die Figuren verteilen ihre [Start-XP](../regeln/figuren.md#3-startfertigkeiten) nur auf alltägliche Fertigkeiten. Alle magischen Fertigkeiten stehen auf 0.
 - **Freischalten:** Eine magische Fertigkeit steigt erst über 0, wenn die Figur einen Kurs darin besucht. Ein Mentor oder ein altes Buch kann den Kurs ersetzen und ist eine gute Belohnung.
 - **Probieren** darf jede Figur alles, auch ohne Kurs. Sie würfelt dann als [Ungelernte](../regeln/core-rules.md#fertigkeiten).
+- **Misslungene Zauber** geben auch ohne Kurs XP. Sie werden angespart und zählen, sobald die Fertigkeit freigeschaltet ist.
 - **XP:** Ein bestandener Kurs gibt 9 XP auf seine Fertigkeit. Das hebt sie von 0 auf 2. Wer durchfällt, bekommt 4 XP und die übrigen 5 nach der Wiederholung.
 
 ## Die ersten Unterrichtsstunden

@@ -4,8 +4,9 @@ Nur Regeln, keine Hintergründe. Wie die Welt aussieht, steht unter [Spielwelt](
 
 ## Zuerst lesen
 
-- [Core Rules](core-rules.md): Basics, Attribute, Fertigkeiten, Schwierigkeit, Magie, Kampf, Figurenbau und Steigern.
+- [Core Rules](core-rules.md): Basics, Attribute, Fertigkeiten, Schwierigkeit, Magie und Kampf.
 - [Zaubern](zaubern.md): Fäden, Gespür, Eigenfeld, magischer Widerstand und gebundene Magie.
+- [Figuren](figuren.md): Startwerte, Steigern und XP.
 
 ## Am Tisch nachschlagen
 

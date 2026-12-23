@@ -55,9 +55,9 @@ Der [rollende Lieferwagen](../regeln/zaubern.md#beispiel-der-rollende-lieferwage
 | Jackenschlaufe lösen | 2 | 52 % |
 | Handbremse anziehen | 1 | 87 % |
 
-## Warum höchstens 6 im One-Shot?
+## Was schafft eine Startfigur?
 
-Mit 6 / 6 bleiben 5 Erfolge allein riskant (42 %). 6 Erfolge sind fast immer Teamsache, und 8 gelingen allein nur mit günstigen Umständen.
+[Startfiguren](../regeln/figuren.md#figur-bauen) haben höchstens Attribut 6 und Fertigkeit 4. Damit gelingen 3 Erfolge zu 68 %, 4 zu 34 % und 5 nur zu 8 %. Mehr ist allein nur mit günstigen Umständen oder Unterstützung möglich.
 
 ## Werkzeuge
 

@@ -157,35 +157,9 @@ Ihr sagt, was ihr tut, und die Spielleitung beschreibt, was geschieht. Gewürfel
 
 **Beispiel.** Viktor zieht die Pistole. Er ist Profi, also braucht es 2 Erfolge. Minas Schild bindet 2 von 4 Fäden. Mit den beiden anderen reißt sie ihm die Waffe weg: Kontrolle + Telekinese. Ist Mina schneller als Viktor und war noch nicht dran, zieht sie dafür ihren Zug vor. Sonst bleibt ihr nur die Reaktion.
 
-## Figuren bauen
-
-Jede Figur verteilt 120 XP frei auf [Fertigkeiten](#fertigkeiten). Was eine Stufe kostet, steht unter [Steigern](#steigern).
-
-Im One-Shot liegen Attribute und Fertigkeiten der Spielfiguren bei höchstens 6. Höhere Werte sind besonderen Nichtspielerfiguren und späterer Entwicklung vorbehalten.
-
-## Steigern
-
-XP gehören immer zu genau einer Fertigkeit oder einem Attribut. Reichen sie für die nächste Stufe, steigt der Wert um 1, und die XP dafür sind verbraucht.
-
-| Neue Stufe | XP für Fertigkeit | XP für Attribut |
-| ---: | ---: | ---: |
-| 1 | 3 | 1 |
-| 2 | 6 | 4 |
-| 3 | 9 | 9 |
-| 4 | 12 | 16 |
-| 5 | 15 | 25 |
-| 6 | 18 | 36 |
-| 7 | 21 | 49 |
-| 8 | 24 | 64 |
-| 9 | 27 | 81 |
-| 10 | 30 | 100 |
-
-- **Stufe für Stufe:** Du zahlst jede Stufe einzeln. Eine Fertigkeit von 0 auf 4 kostet 3 + 6 + 9 + 12 = 30 XP.
-- **Attribute** sind auf hohen Stufen deutlich teurer, weil sie bei vielen Fertigkeiten helfen.
-- **Magische Werte** steigen nur über ihre Attribute.
-
 ## Zum Nachschlagen
 
+- [Figuren](figuren.md): eine Figur bauen, steigern und XP erhalten.
 - [Zaubern](zaubern.md): Fäden, Gespür, Eigenfeld und magischer Widerstand.
 - [Fertigkeiten](fertigkeiten.md): was jede Fertigkeit kann und wo sie aufhört.
 - [Schwierigkeiten](schwierigkeiten.md): Beispiele für 1 bis 8 Erfolge.
