@@ -4,7 +4,7 @@ Nur Regeln, keine Hintergründe. Wie die Welt aussieht, steht unter [Spielwelt](
 
 ## Zuerst lesen
 
-- [Core Rules](core-rules.md): Basics, Attribute, Fertigkeiten, Schwierigkeit, Magie, Kampf und Figurenbau.
+- [Core Rules](core-rules.md): Basics, Attribute, Fertigkeiten, Schwierigkeit, Magie, Kampf, Figurenbau und Steigern.
 - [Zaubern](zaubern.md): Fäden, Gespür, Eigenfeld, magischer Widerstand und gebundene Magie.
 
 ## Am Tisch nachschlagen
@@ -12,7 +12,6 @@ Nur Regeln, keine Hintergründe. Wie die Welt aussieht, steht unter [Spielwelt](
 - [Fertigkeiten](fertigkeiten.md): alle alltäglichen und magischen Fertigkeiten mit ihren Grenzen.
 - [Schwierigkeiten](schwierigkeiten.md): Beispiele für 1 bis 8 Erfolge, ohne und mit Magie.
 
-## Hintergrund zum Spiel
+## Zahlen und Werkzeuge
 
-- [Spielschleife](spielschleife.md): was die Gruppe im Moment, am Abend und über die Kampagne tut.
-- [Wahrscheinlichkeiten](wahrscheinlichkeiten.md): wie oft ein Wurf gelingt, allein, im Team und gegen Widerstand.
+- [Wahrscheinlichkeiten](../werkzeuge/wahrscheinlichkeiten.md): wie oft ein Wurf gelingt, allein, im Team und gegen Widerstand.

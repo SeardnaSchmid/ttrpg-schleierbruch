@@ -1,0 +1,57 @@
+# Das Studium
+
+Der Weg vom ersten Schweben einer Münze bis zum Abschluss. Den Alltag beschreibt die [Übergangsakademie](uebergangsakademie.md).
+
+| Abschnitt | Dauer | Worum es geht |
+| --- | --- | --- |
+| [Grundstudium](#grundstudium) | Semester 1 und 2 | sicher zaubern, ohne aufzufallen |
+| [Hauptstudium](#hauptstudium) | Semester 3 bis 6 | eigenes Profil, am Ende die Bachelorarbeit |
+| [Master](#master) | 4 weitere Semester, freiwillig | Spezialisierung an der Universität |
+
+Der Studienplan sagt, was gelehrt wird, nicht, was möglich ist. Wer im ersten Semester an einem Zauber aus dem dritten Jahr herumprobiert, wird höchstens gefragt, warum der Vorhang brennt.
+
+## Grundstudium
+
+| Semester | Pflicht | Dazu |
+| --- | --- | --- |
+| 1 | Telekinese, Magiekunde, Geheimhaltung | Schnupperstunden, danach ein Wahlfach |
+| 2 | Thermik, Schilde und Bann, Arithmantik | das Wahlfach geht weiter |
+
+- **Schnupperstunden:** In den ersten Wochen führt jedes Institut etwas vor. Danach wählt jede Person ein Wahlfach aus dem [Hauptstudium](#hauptstudium). Wer heilen will, fängt also sofort damit an.
+- **Geheimhaltung:** Was sage ich meiner Familie? Was tun, wenn jemand filmt?
+- **Zwischenprüfung:** Am Ende des zweiten Semesters löst die Klasse gemeinsam eine Aufgabe außerhalb des Campus, mitten unter Uneingeweihten. Niemand darf etwas merken.
+
+## Hauptstudium
+
+Wer die Zwischenprüfung besteht, wählt ein Hauptfach und jedes Semester zwei Module, frei aus allen Instituten.
+
+| Institut | Module | Ruf |
+| --- | --- | --- |
+| Impetus | [Telekinese, Thermik, Galvanik, Illusion](../regeln/fertigkeiten.md#impetus-kräfte) | laut, beliebt, ständig neue Fenster |
+| Materia | [Transmutation, Alchemie, Runenkunst](../regeln/fertigkeiten.md#materia-dinge-und-stoffe) | Werkstattgeruch und beste Jobaussichten |
+| Mens | [Telepathie, Technomantie](../regeln/fertigkeiten.md#mens-geist) | Telepathen und Nerds, die sich gegenseitig nicht trauen |
+| Anima | [Vitalurgie, Auramantie, Spiriturgie](../regeln/fertigkeiten.md#anima-leben-und-seele) | am meisten Lernstoff, am wenigsten Schlaf |
+| Textura | [Raumfaltung, Bannkunst](../regeln/fertigkeiten.md#textura-raum-zeit-und-magie) | kleine Kurse, hohe Durchfallquote |
+| Scientia | [Wesenkunde, Pflanzenkunde, Magiekunde](../regeln/fertigkeiten.md#scientia-wissen) | Exkursionen, Gummistiefel, Bissspuren |
+
+**Für alle offen** sind Geschichte der Magie, Astronomie und Muggelkunde. In Muggelkunde lehren auch Neulinge, denn sie kennen die mundane Technik am besten.
+
+**Ethikschein:** Telepathie, Vitalurgie, Auramantie und Spiriturgie greifen in andere Menschen ein. Geübt wird nur an Freiwilligen, und vorher ist der Ethikschein Pflicht. Das gilt auch für das Wahlfach im ersten Semester.
+
+**Bachelorarbeit:** Im sechsten Semester löst jede Person ein echtes Problem auf einem Weg, den ihr niemand gezeigt hat, und führt ihn vor. Abschreiben fällt auf.
+
+## Das Semester
+
+1. **Kurse:** neue Techniken, viel Ausprobieren.
+2. **Prüfungen:** praktisch, oft in kleinen Gruppen. Wer durchfällt, wiederholt im nächsten Semester.
+3. **Semesterferien:** Die Türen bleiben zu. Zeit für Arbeit, Familie, Nebenjobs und alles, was liegen geblieben ist.
+
+## Master
+
+Der Master findet an der Universität in der magischen Hauptstadt statt. Dort treffen die Schnellkursler zum ersten Mal auf Schulabsolventen, die ihren Bachelor schon an der Universität gemacht haben. Beide sitzen in denselben Seminaren und bewerben sich um dieselben Plätze.
+
+- **Schwerpunkt:** ein Fach, dafür gründlich.
+- **Praktikum:** ein Semester in Klinik, Werkstatt, Ministerium oder Forschung.
+- **Masterarbeit:** eigene Forschung, betreut und genehmigt. [Aktinik](magie.md#aktinik) wird nie genehmigt.
+
+**Chronomantie** gibt es nur hier. Nur einer von tausend Begabten beherrscht sie. Zeigt sie sich bei jemandem an der Akademie, bekommt die Person schon vorher Einzelunterricht an der Universität.

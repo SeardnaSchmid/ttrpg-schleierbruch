@@ -2,10 +2,13 @@
 
 **Achtung, Spoiler.** Dieser Bereich enthält Geheimnisse und Abenteuer. Was alle wissen dürfen, steht in der [Spielwelt](../welt/spielwelt.md).
 
+## Kampagne
+
+- [Die Kampagne an der Akademie](kampagne.md): Abend, Semester, Prüfungen, Kurse und die ersten Unterrichtsstunden.
+
 ## Abenteuer
 
-1. [Der Vorfall in der Bahnhofshalle](abenteuer/bahnhofshalle.md): der erste Abend.
-2. [Die ersten Unterrichtsstunden](abenteuer/unterrichtsstunden.md): Techniken und was die Gruppe daraus entdecken kann.
+- [Der Vorfall in der Bahnhofshalle](abenteuer/bahnhofshalle.md): der erste Abend.
 
 ## Geheimnisse
 

@@ -1,6 +1,6 @@
 # Wahrscheinlichkeiten
 
-Zahlen zu den [Core Rules](core-rules.md). Zum Spielen brauchst du sie nicht. Werte stehen als Attribut / Fertigkeit.
+Zahlen zu den [Core Rules](../regeln/core-rules.md). Zum Spielen brauchst du sie nicht. Werte stehen als Attribut / Fertigkeit.
 
 ## Allein
 
@@ -35,7 +35,7 @@ Es lohnt sich, die fähigste Figur vorzulassen: Unterstützt der Experte den Pro
 
 ## Gegen magischen Widerstand
 
-Das Ziel hat Willenskraft 4, der [magische Widerstand](zaubern.md#magischer-widerstand) nimmt also vier Würfel weg.
+Das Ziel hat Willenskraft 4, der [magische Widerstand](../regeln/zaubern.md#magischer-widerstand) nimmt also vier Würfel weg.
 
 | Erfolge | Profi 4 / 4 | Beste Startfigur 6 / 4 | Experte 6 / 6 | Olympia 8 / 8 |
 | ---: | ---: | ---: | ---: | ---: |
@@ -47,7 +47,7 @@ Das Ziel hat Willenskraft 4, der [magische Widerstand](zaubern.md#magischer-wide
 
 ## Ein klügerer Weg
 
-Der [rollende Lieferwagen](zaubern.md#beispiel-der-rollende-lieferwagen) mit Macht 4, Kontrolle 4 und Telekinese 3, also vier Würfeln:
+Der [rollende Lieferwagen](../regeln/zaubern.md#beispiel-der-rollende-lieferwagen) mit Macht 4, Kontrolle 4 und Telekinese 3, also vier Würfeln:
 
 | Weg | Erfolge | Chance |
 | --- | ---: | ---: |
@@ -61,4 +61,4 @@ Mit 6 / 6 bleiben 5 Erfolge allein riskant (42 %). 6 Erfolge sind fast immer Tea
 
 ## Werkzeuge
 
-Zum Ausprobieren dient der [Würfeltest](../werkzeuge/wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](../werkzeuge/chancen.py).
+Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py).
