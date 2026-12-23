@@ -1,6 +1,6 @@
 # Arbeit und Versorgung der magischen Gesellschaft
 
-**Lore-Entwurf.** Von [84.000 Begabten](bevoelkerung.md) arbeiten im Modell 42.000. Jede Person zählt einmal nach ihrer Hauptbeschäftigung. Die Zahlen sind ein Personalbudget. Ob die Einnahmen für alle Dienste reichen, bleibt offen.
+Von [84.000 Begabten](bevoelkerung.md) arbeiten im Modell 42.000. Jede Person zählt einmal nach ihrer Hauptbeschäftigung. Die Zahlen sind ein Personalbudget. Ob die Einnahmen für alle Dienste reichen, bleibt offen.
 
 | Bereich | Erwerbstätige |
 | --- | ---: |
@@ -24,7 +24,7 @@ Mina kauft ihr Telefon im Elektronikmarkt und lässt eine Schutzrune in einer ma
 
 Löhne der 15.000 mundan Beschäftigten, Unternehmensgewinne und vergütete staatliche Aufträge bringen Geld in die Gemeinschaft. Welche magischen Leistungen Betriebe offen abrechnen dürfen, wäre eine Streitfrage im [Abkommen](abkommen.md). Wenn eine Werkstatt mit verzauberten Werkzeugen jede Ausschreibung gewinnt, wie kann die Konkurrenz Beschwerde einlegen, ohne die Geheimhaltung zu verletzen?
 
-Da Magie [fast unbegrenzt](kernregeln.md) verfügbar ist, könnten kleine Betriebe täglich Lasten bewegen, Waren sortieren und Teile reparieren. Gebundene Abläufe brauchen eine Quelle und Wartung. Durchsatz und Interferenz begrenzen die gleichzeitige Arbeit. Wie viel Personal sich tatsächlich einsparen lässt, ist offen.
+Da Magie [fast unbegrenzt](../regeln/kernregeln.md) verfügbar ist, könnten kleine Betriebe täglich Lasten bewegen, Waren sortieren und Teile reparieren. Gebundene Abläufe brauchen eine Quelle und Wartung. Durchsatz und Interferenz begrenzen die gleichzeitige Arbeit. Wie viel Personal sich tatsächlich einsparen lässt, ist offen.
 
 ## Wie viele Einsatzkräfte bleiben?
 

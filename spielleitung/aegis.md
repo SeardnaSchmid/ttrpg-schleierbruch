@@ -1,8 +1,8 @@
 # AEGIS und die Grenzen ihres Mandats
 
-**Vertraulicher Teststand aus dem Magiesystem-Briefing 0.1, Kapitel 11 und 12.** Das öffentliche Mandat beschreibt der [Entwurf zum Abkommen](../entwicklung/entwuerfe/abkommen.md).
+Das öffentliche Mandat beschreibt das [Abkommen](../welt/abkommen.md).
 
-**Arkane Eingreifgruppe für Intervention und Sicherung.** Beide Regierungen haben der Einheit ein enges Mandat gegeben. Sie greift ein, wenn magische Gefahren die örtlichen Kräfte überfordern. Ihr Vorbild für die Kampagne ist MaxTac aus Cyberpunk. Personalstärke und Teamzahl modelliert die [Arbeitswelt](../entwicklung/entwuerfe/arbeitswelt.md).
+**Arkane Eingreifgruppe für Intervention und Sicherung.** Beide Regierungen haben der Einheit ein enges Mandat gegeben. Sie greift ein, wenn magische Gefahren die örtlichen Kräfte überfordern. Ihr Vorbild für die Kampagne ist MaxTac aus Cyberpunk. Personalstärke und Teamzahl modelliert die [Arbeitswelt](../welt/arbeitswelt.md).
 
 ## Wer übernimmt den Einsatz?
 

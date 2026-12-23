@@ -9,6 +9,5 @@ Dieser Bereich kann Geheimnisse enthalten. Verlinke die öffentliche Beschreibun
 
 ## Abenteuer
 
-- [Arkane Entgrenzung im Spieltest](entgrenzung.md) erklärt Überlastung und Rettung beim Einsatz am Gepäcktor.
-
-Kopiere die [Abenteuervorlage](abenteuer/vorlage.md) nach `abenteuer/<titel>/<titel>.md`. Verlinke das Abenteuer hier. Bewahre Karten mit geheimen Zugängen beim Abenteuer auf.
+- [Der Vorfall am Gepäcktor](abenteuer/gepaecktor.md): der erste Abend.
+- [Arkane Entgrenzung](entgrenzung.md) beschreibt fünf Phasen des Kontrollverlusts und die Rettung.

@@ -1,15 +1,9 @@
 # Spielwelt
 
-Hier steht, was alle am Tisch über die Welt von Schleierbruch wissen dürfen.
+Was alle am Tisch über die Welt wissen dürfen, ohne Regeln. Geheimnisse gehören zur Spielleitung, Würfe und Zahlen ins [Regelwerk](../regeln/regelwerk.md).
 
-## Orte
-
-Beschreibe in `orte/`, was Besucher wahrnehmen und wen sie dort antreffen können.
-
-## Fraktionen
-
-Beschreibe in `fraktionen/` die bekannten Ziele der Gruppe. Verlinke ihre Mitglieder und die Orte, an denen sie auftritt.
-
-## Personen
-
-Halte in `personen/` fest, woran die Gruppe die Person erkennt und welche Beziehungen bekannt sind.
+- [Die Spätentdeckten](spaetentdeckte.md): Alltag, Unterricht und Fächer an der Akademie.
+- [Magie in der Welt](magie.md): Namen, Spezialisten und verbotene Forschung.
+- [Abkommen](abkommen.md): das politische Patt und der Preis der Geheimhaltung.
+- [Magische Bevölkerung](bevoelkerung.md): wie viele Begabte es gibt und wo sie leben.
+- [Arbeit und Versorgung](arbeitswelt.md): Berufe, Wirtschaft und Einsatzkräfte.

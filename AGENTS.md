@@ -1,6 +1,8 @@
 # Schleierbruch
 
-Schreibe auf Deutsch. Halte Entwürfe unter `entwicklung/` und Geheimnisse unter `spielleitung/`. Verlinke aus öffentlichen Texten keine geheimen Details.
+Schreibe auf Deutsch. Trenne Regeln (`regeln/`), Welt (`welt/`) sowie Geheimnisse und Abenteuer (`spielleitung/`). Regeltexte enthalten keine Lore, Welttexte keine Regeln. Verlinke aus öffentlichen Texten keine geheimen Details.
+
+Das Repository enthält nur, was gilt. Lege keine Ordner für Entwürfe, Planung oder Archiv an und markiere nichts als Vorschlag. Experimente gehören auf einen Branch, Überholtes wird gelöscht.
 
 Nutze für jedes Thema eine eigene Markdown-Datei mit eindeutigem Titel. Verlinke Abhängigkeiten über relative Pfade zur konkreten Datei und ergänze die Bereichsübersicht.
 

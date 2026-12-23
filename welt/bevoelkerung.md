@@ -1,6 +1,6 @@
 # Die magische Bevölkerung Deutschlands
 
-**Lore-Entwurf.** Für das Modell ist jeder tausendste Mensch magisch begabt. Bei angenommenen 84 Millionen Einwohnern sind das **84.000 Begabte**. Alle weiteren Zahlen sind Szenarien. Die Gesellschaft kann eigene Schulen, Kliniken und Gerichte tragen, wenn sie Infrastruktur mit der mundanen Welt teilt und seltene Fachrichtungen international organisiert.
+Für das Modell ist jeder tausendste Mensch magisch begabt. Bei angenommenen 84 Millionen Einwohnern sind das **84.000 Begabte**. Alle weiteren Zahlen sind Szenarien. Die Gesellschaft kann eigene Schulen, Kliniken und Gerichte tragen, wenn sie Infrastruktur mit der mundanen Welt teilt und seltene Fachrichtungen international organisiert.
 
 ## Wer gehört dazu?
 

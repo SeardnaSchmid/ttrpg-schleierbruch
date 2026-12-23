@@ -1,22 +1,14 @@
 # Schleierbruch
 
-Schleierbruch ist ein Pen-&-Paper-Rollenspiel in Entwicklung. Hier findest du die Struktur für das Regelwerk und die Spielwelt sowie Vorlagen für die ersten Texte. Beschlossene Regeln und die Weltbeschreibung stehen noch aus. Den spielbaren Stand zeigen die [Kernregeln](entwicklung/entwuerfe/kernregeln.md) und die [Spielschleife](entwicklung/entwuerfe/spielschleife.md).
+Schleierbruch ist ein Urban-Fantasy-Rollenspiel für Pen & Paper.
 
-## Für die ganze Runde
+- [Regelwerk](regeln/regelwerk.md): Beginne mit den [Kernregeln](regeln/kernregeln.md).
+- [Spielwelt](welt/spielwelt.md): Akademie, Gesellschaft und Abkommen.
+- [Spielleitung](spielleitung/spielleitung.md): Geheimnisse und Abenteuer, nicht für Spielende.
 
-- [Regelwerk](regeln/regelwerk.md) für Mechaniken, Fähigkeiten und Gegenstände
-- [Spielwelt](welt/spielwelt.md) für bekannte Orte, Fraktionen und Personen
-- [Spielmaterial](spielmaterial/spielmaterial.md) für Charakterbögen, Karten und Handouts
+## Mitarbeiten
 
-## Nur für die Spielleitung
-
-Die [Spielleitung](spielleitung/spielleitung.md) sammelt Geheimnisse und Abenteuer. Eine Ortsbeschreibung für die ganze Runde gehört in die Spielwelt. Was dort heimlich geschieht, steht beim Abenteuer.
-
-## An Schleierbruch mitarbeiten
-
-Beginne mit einer [Vorlage](entwicklung/entwicklung.md). Lege für jede Regel, jeden Ort und jede Fraktion eine eigene Markdown-Datei an. Verwende einen eindeutigen Titel und einen kurzen, stabilen Dateinamen wie `verfolgungsjagd.md`.
-
-Verlinke die betroffene Datei direkt im Satz. Ein Beispiel für eine Fähigkeit wäre `Bei der Flucht gilt die [Verfolgungsjagd](../mechaniken/verfolgungsjagd.md).` So lässt sich später nachschlagen, welche Fähigkeiten eine Regel verwenden.
+`main` enthält immer den geltenden Stand. Änderungen und Experimente entstehen auf einem Branch. Was wir verwerfen, wird nicht gemergt oder gelöscht.
 
 ## Beziehungen mit Graphify prüfen
 
@@ -27,6 +19,6 @@ GRAPHIFY_BACKEND=none graphify update .
 graphify explain welt/spielwelt.md
 ```
 
-Öffne anschließend `graphify-out/graph.html` im Browser. Der lokale Graph zeigt Überschriften und direkte Dateiverweise. Er enthält auch Entwürfe und Spoiler. Prüfe bei Regeländerungen die verlinkten Texte selbst. Graphify erkennt in diesem Modus keine inhaltlichen Widersprüche.
+Öffne anschließend `graphify-out/graph.html` im Browser. Der lokale Graph zeigt Überschriften und direkte Dateiverweise. Er enthält auch Spoiler. Prüfe bei Regeländerungen die verlinkten Texte selbst. Graphify erkennt in diesem Modus keine inhaltlichen Widersprüche.
 
 Für einen neuen Klon installierst du bei Bedarf Graphify mit `uv tool install graphifyy==0.9.106`. Aktiviere im Repository mit `graphify hook install` die automatische Aktualisierung nach Git-Commits, Branchwechseln, Merges und Umschreibungen der Historie. Führe für den ersten Aufbau und für noch nicht eingecheckte Änderungen den Befehl oben aus.
