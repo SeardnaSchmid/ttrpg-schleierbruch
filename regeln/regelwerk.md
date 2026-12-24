@@ -5,7 +5,8 @@ Nur Regeln, keine Hintergründe. Wie die Welt aussieht, steht unter [Spielwelt](
 ## Zuerst lesen
 
 - [Core Rules](core-rules.md): Basics, Attribute, Fertigkeiten, Schwierigkeit, Magie und Kampf.
-- [Zaubern](zaubern.md): Fäden, Gespür, Eigenfeld, magischer Widerstand und gebundene Magie.
+- [Zaubern](zaubern.md): Magieströme, Gespür, Eigenfeld, magischer Widerstand und gebundene Magie.
+- [Optionale Kampfregeln](kampf-optionen.md): dazwischengehen, parieren, andere schützen, Nebeneffekte.
 - [Figuren](figuren.md): Startwerte, Steigern und XP.
 
 ## Am Tisch nachschlagen
@@ -16,3 +17,7 @@ Nur Regeln, keine Hintergründe. Wie die Welt aussieht, steht unter [Spielwelt](
 ## Zahlen und Werkzeuge
 
 - [Wahrscheinlichkeiten](../werkzeuge/wahrscheinlichkeiten.md): wie oft ein Wurf gelingt, allein, im Team und gegen Widerstand.
+
+## Noch offen
+
+- [Offene Punkte](offene-punkte.md): was fehlt, unsicher oder ungeprüft ist.

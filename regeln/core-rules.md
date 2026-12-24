@@ -6,7 +6,7 @@
 
 Eine Regel gilt für alles: Schlösser, Streit, Zauber und Kampf.
 
-- **Deine Würfel:** 1 W10, dazu 1 W10 je Stufe deiner [Fertigkeit](#fertigkeiten).
+- **Deine Würfel:** so viele W10, wie deine [Fertigkeit](#fertigkeiten) hoch ist.
 - **Mehr oder weniger Würfel:**
   - **[Umstände](#umstände):** Gutes Werkzeug oder Ruhe geben 1 oder 2 Würfel dazu. Hektik, Schmerz oder Dunkelheit nehmen 1 oder 2 weg.
   - **[Unterstützung](#unterstützen):** Hilft dir jemand, würfelt er zuerst. Jeder seiner Erfolge gibt dir 1 Würfel dazu.
@@ -14,7 +14,7 @@ Eine Regel gilt für alles: Schlösser, Streit, Zauber und Kampf.
 - **Dein Ziel:** 1 Erfolg. Für Schwereres nennt die Spielleitung vor dem Wurf eine höhere [Schwierigkeit](#schwierigkeit).
 - **Nie gelernt?** Dann hast du 1 W10, und deine Schwelle ist nur das halbe Attribut.
 
-**Beispiel.** Attribut 4, Fertigkeit 4, also 5 Würfel: 2, 7, 4, 9, 1. Die 2, die 4 und die 1 sind Erfolge, zusammen 3.
+**Beispiel.** Attribut 4, Fertigkeit 5, also 5 Würfel: 2, 7, 4, 9, 1. Die 2, die 4 und die 1 sind Erfolge, zusammen 3.
 
 ### Ablauf einer Probe
 
@@ -25,7 +25,7 @@ Gewürfelt wird nur, wenn der Ausgang ungewiss ist und etwas auf dem Spiel steht
 3. **Die Spielleitung nennt Attribut, Fertigkeit und Folgen.** Du darfst noch umplanen.
    - Fangen: „Stärke + Athletik, 2 Erfolge. Sonst fällt sie dir auf den Fuß.“
    - Telekinese: „Macht + Telekinese, 2 Erfolge. Sonst kracht sie auf den Boden, und alle drehen sich um.“
-4. **Du würfelst.** Hast du genug Erfolge, gelingt es. Sonst treten die Folgen ein. Mit Macht 4 und Telekinese 3 hast du vier Würfel: 3, 8, 4, 9. Das sind 2 Erfolge, die Kiste schwebt.
+4. **Du würfelst.** Hast du genug Erfolge, gelingt es. Sonst treten die Folgen ein. Mit Macht 4 und Telekinese 4 hast du vier Würfel: 3, 8, 4, 9. Das sind 2 Erfolge, die Kiste schwebt.
 
 ### Feste Grenzen
 
@@ -52,11 +52,11 @@ Attribute beschreiben, was dich als Mensch ausmacht: wie stark, klug oder einfü
 | | Körperlich: Körper und Dinge | Sozial: andere Menschen | Geistig: Gedanken und Information | Magisch: Durchschnitt der Zeile |
 | --- | --- | --- | --- | --- |
 | **Durchsetzen:** Wer gibt nach? | **Stärke:** Bewege, was sich wehrt, und halte stand. | **Autorität:** Bring andere dazu, dir zu folgen oder zu weichen. | **Willenskraft:** Bleib dabei, trotz Angst, Schmerz und Zweifel. | **Macht:** Setz deine Magie mit roher Kraft gegen Widerstand durch. |
-| **Anpassen:** Wie gut gehst du mit? | **Beweglichkeit:** Beweg dich schnell, geschickt und ausdauernd. | **Charisma:** Geh auf andere ein und gewinne ihre Zuneigung. | **Intelligenz:** Versteh Neues und zieh Schlüsse. | **Gewandtheit:** Wirke mehr Magie zugleich. Sie ist die Zahl deiner [Fäden](zaubern.md#fäden) und wird nie gewürfelt. |
+| **Anpassen:** Wie gut gehst du mit? | **Beweglichkeit:** Beweg dich schnell, geschickt und ausdauernd. | **Charisma:** Geh auf andere ein und gewinne ihre Zuneigung. | **Intelligenz:** Versteh Neues und zieh Schlüsse. | **Gewandtheit:** Wirke mehr Magie zugleich. Sie ist die Zahl deiner [Magieströme](zaubern.md#magieströme) und wird nie gewürfelt. |
 | **Beeinflussen:** Was veränderst du gezielt? | **Fingerfertigkeit:** Arbeite mit den Händen, genau und ruhig. | **Manipulation:** Lüg, täusch und lenk, was andere glauben. | **Wissen:** Kenn dich aus und setz am richtigen Punkt an. | **Kontrolle:** Forme deine Magie fein und genau. |
 | **Erfassen:** Was bekommst du mit? | **Sinnesschärfe:** Sieh, hör und riech, was da ist. | **Menschenkenntnis:** Erkenne, was andere fühlen und wollen. | **Untersuchen:** Bemerke, was alle sehen, aber niemand beachtet. | **Gespür:** Nimm wahr, was gewöhnlichen Sinnen entgeht. |
 
-**Skala:** 1 bis 10. 4 ist Durchschnitt, 6 Bester im Umfeld, 8 Olympiateilnehmer, 10 Bester der Generation.
+**Skala:** 1 bis 10, 4 ist Durchschnitt. Alle Stufen stehen unter [Was die Zahlen bedeuten](#was-die-zahlen-bedeuten).
 
 **Magische Werte** haben nur Begabte. Sie werden nicht verteilt, sondern ausgerechnet: die drei Attribute der Zeile zusammenzählen, durch 3 teilen, kaufmännisch runden. Stärke 4, Autorität 3 und Willenskraft 4 ergeben 11 / 3 = 3,67, also Macht 4.
 
@@ -70,12 +70,32 @@ Attribute beschreiben, was dich als Mensch ausmacht: wie stark, klug oder einfü
 
 ## Fertigkeiten
 
-Fertigkeiten beschreiben, was du gelernt hast und wie gut du es kannst. Sie reichen von 0 bis 10: 0 nie gelernt, 2 Hobby, 4 Beruf, 6 besser als andere Firmen. Auch jede [magische Disziplin](fertigkeiten.md#magische-fertigkeiten) ist eine Fertigkeit. Alle stehen in der [Liste der Fertigkeiten](fertigkeiten.md).
+Fertigkeiten beschreiben, was du gelernt hast und wie gut du es kannst. Sie reichen von 0 bis 10, 3 ist ein Hobby, 5 ein Beruf. Die Zahl ist zugleich deine Würfelzahl. Alle Stufen stehen unter [Was die Zahlen bedeuten](#was-die-zahlen-bedeuten). Auch jede [magische Disziplin](fertigkeiten.md#magische-fertigkeiten) ist eine Fertigkeit. Alle stehen in der [Liste der Fertigkeiten](fertigkeiten.md).
 
 - **Das Attribut wechselt:** Was du gerade tust, bestimmt, welches Attribut du zur Fertigkeit nimmst. Ein Schloss knackst du mit Fingerfertigkeit + [Sicherheitstechnik](fertigkeiten.md#technik-und-praxis). Ob du das Modell und seine Schwachstelle kennst, zeigt Wissen + Sicherheitstechnik.
 - **Ungelernt, also Stufe 0:** Du hast einen Würfel, aber es zählt nur dein halbes Attribut, kaufmännisch gerundet. Aus 4 wird 2, aus 5 wird 3. Das gilt auch für Magie.
 - **Deine Figur weiß mehr als du:** Kennt sie sich durch ihren Beruf mit etwas aus, gibt dir die Spielleitung von sich aus einen Tipp, ohne Wurf. Spielst du eine Elektrikerin, sagt sie etwa: „Dir fällt auf, dass der Sicherungskasten offen steht. Damit bekommst du das Licht aus.“
 - **Gute Ideen brauchen keine Fertigkeit:** Wer von allein auf etwas Plausibles kommt, darf es versuchen.
+
+## Was die Zahlen bedeuten
+
+Ein Attribut ist Veranlagung, eine Fertigkeit ist Übung.
+
+| Wert | Attribut (Schwelle) | Fertigkeit (Würfel) |
+| ---: | --- | --- |
+| 0 | – | nie gelernt: 1 Würfel, halbes Attribut |
+| 1 | stark eingeschränkt | Grundlagen |
+| 2 | deutliche Schwäche | Anfänger, ein Kurs |
+| 3 | unter Durchschnitt | Hobby |
+| 4 | Durchschnitt | ernsthaftes Hobby, Ausbildung |
+| 5 | überdurchschnittlich | Beruf |
+| 6 | Bester im Umfeld | erfahrener Profi |
+| 7 | herausragend | Experte, besser als andere Firmen |
+| 8 | Olympiateilnehmer | landesweit bekannt |
+| 9 | Weltspitze | Weltspitze |
+| 10 | Bester der Generation | Legende des Fachs |
+
+Die meisten Menschen haben Attribute von 3 bis 5, ein bis zwei Fertigkeiten auf 5 und viele auf 0.
 
 ## Schwierigkeit
 
@@ -112,14 +132,14 @@ Wer unterstützt, verbraucht dafür seine [Aktion](#kampf) und trägt die Folgen
 
 ### Etwas nebenher festhalten
 
-Ohne Magie legst du bei jedem Wurf so viele Würfel weg, wie das Festhalten Erfolge gebraucht hat, etwa für die Schulter gegen die Tür. Hast du keinen Würfel mehr, musst du erst loslassen. Dann hast du alle sofort zurück. Zauber binden stattdessen [Fäden](zaubern.md#fäden).
+Ohne Magie legst du bei jedem Wurf so viele Würfel weg, wie das Festhalten Erfolge gebraucht hat, etwa für die Schulter gegen die Tür. Hast du keinen Würfel mehr, musst du erst loslassen. Dann hast du alle sofort zurück. Zauber binden stattdessen [Magieströme](zaubern.md#magieströme).
 
 ## Magie
 
 Zaubern ist ein normaler Wurf: ein [magischer Wert](#attribute) und eine [Disziplin](fertigkeiten.md#magische-fertigkeiten), etwa Macht + Telekinese. Dazu kommen nur zwei Regeln:
 
-- **Fäden:** Ein Zauber bindet so viele Fäden, wie er Erfolge braucht. Deine Gewandtheit ist die Zahl deiner Fäden. Sind nicht genug frei, geht der Zauber nicht.
-- **[Magischer Widerstand](zaubern.md#magischer-widerstand):** Veränderst du ein Lebewesen gegen seine Natur, verlierst du so viele Würfel, wie es Willenskraft hat. Das gilt für Eingriffe in Körper, Geist, Aura und Seele. Bleibt kein Würfel übrig, geht der Zauber nicht.
+- **Magieströme:** Ein Zauber bindet so viele Ströme, wie er Erfolge braucht. Deine Gewandtheit ist die Zahl deiner Ströme. Sind nicht genug frei, geht der Zauber nicht.
+- **[Magischer Widerstand](zaubern.md#magischer-widerstand):** Veränderst du ein Lebewesen gegen seine Natur, verlierst du so viele Würfel, wie es Willenskraft hat. Das gilt für [Eingriffe](fertigkeiten.md#angriff-und-eingriff) in Körper, Geist, Aura und Seele, nicht für Angriffe. Ein Würfel bleibt dir immer.
 
 Alles Weitere steht unter [Zaubern](zaubern.md).
 
@@ -131,50 +151,81 @@ Eine Szene ist entweder freies Spiel oder Kampf.
 | --- | --- | --- |
 | Wann | Normalfall: reden, suchen, planen, schleichen | sobald zählt, wer zuerst handelt |
 | Reihenfolge | keine, ihr sprecht euch ab | [Initiative](#kampf) |
-| Wie viel du tun kannst | was in die Zeit passt | 1 Aktion pro Runde, dazu [Reaktionen](#kampf) |
-| Grenze für Magie | deine [Fäden](zaubern.md#fäden) | deine [Fäden](zaubern.md#fäden) |
+| Wie viel du tun kannst | was in die Zeit passt | 1 Aktion pro Runde, dazu [Abwehr](#kampf) |
+| Grenze für Magie | deine [Magieströme](zaubern.md#magieströme) | deine [Magieströme](zaubern.md#magieströme) |
 
 ### Freies Spiel
 
-Ihr sagt, was ihr tut, und die Spielleitung beschreibt, was geschieht. Gewürfelt wird nur, wenn der Ausgang ungewiss ist und etwas auf dem Spiel steht. Zauber, die du hältst, binden auch hier Fäden und laufen weiter, wenn ein Kampf beginnt.
+Ihr sagt, was ihr tut, und die Spielleitung beschreibt, was geschieht. Gewürfelt wird nur, wenn der Ausgang ungewiss ist und etwas auf dem Spiel steht. Zauber, die du hältst, binden auch hier Ströme und laufen weiter, wenn ein Kampf beginnt.
 
 ### Kampf
 
+Hier steht, wie Magie im Kampf wirkt. Für Nahkampf, Schusswaffen, Parade und Rüstung gelten die Kampfregeln von TNO.
+
 1. **Initiative:** Alle würfeln einmal zu Kampfbeginn W10 + (2 × Beweglichkeit + Sinnesschärfe) / 3, aufgerundet. Bei Gleichstand hat die höhere Beweglichkeit Vorrang, sonst der Zufall.
-2. **Ansage:** In jeder Runde muss zuerst ran, wer die niedrigste Initiative hat, dann geht es aufwärts. Wer dran ist, sagt an, was er vorhat: „Viktor zieht die Pistole und schießt.“
-3. **Dazwischengehen:** Wer schneller ist und noch nicht dran war, darf seinen Zug jetzt vorziehen. Danach sagt die unterbrochene Figur neu an.
-4. **Ausführen:** Geht niemand dazwischen, passiert es.
+2. **Reihenfolge:** In jeder Runde handelt zuerst, wer die höchste Initiative hat, dann geht es abwärts.
+3. **Dein Zug:** Du hast 1 Aktion, mit oder ohne Magie. Meist greifst du an.
+4. **Abwehr:** Wer angegriffen wird, darf sich wehren. Beide würfeln.
 
-**Aktion und Reaktion:** Pro Runde hast du 1 Aktion in deinem Zug. Dazu darfst du auf jeden Angriff einmal reagieren. Deine erste Reaktion in der Runde hat alle Würfel, jede weitere 1 weniger als die davor. Ein Würfel bleibt dir immer. Beides geht mit oder ohne Magie. Mit Magie braucht es freie [Fäden](zaubern.md#fäden).
+**Wer trifft?** Der Angriff braucht mehr Erfolge als die Abwehr, mindestens aber so viele, wie er selbst verlangt. Bei Gleichstand ist er abgewehrt.
 
-**Eine Reaktion wehrt nur ab oder verhindert, was gerade passiert. Angreifen kannst du damit nie.** Ohne Magie weichst du etwa mit Beweglichkeit + [Akrobatik](fertigkeiten.md#körper-und-kampf) aus.
+**Womit wehrst du dich gegen Magie?** Es zählt, woher sie kommt:
 
-**Gegner:** Proben würfeln nur die Spielenden. Ein Schläger verlangt mindestens 1 Erfolg, ein Profi 2, ein Meister 3. Ist der Weg selbst schwerer, gilt dessen Zahl. Gelingt es, tritt ein, was die Figur wollte.
+| Magie | Beispiele | Abwehr |
+| --- | --- | --- |
+| von außen | Kiesel, Feuerball, Blitz | **ausweichen,** etwa mit Beweglichkeit + [Akrobatik](fertigkeiten.md#körper-und-kampf) |
+| von innen, in Körper, Geist, Aura oder Seele | Gedankenschrei, Krampf | **sich beherrschen** mit Willenskraft + [Selbstbeherrschung](fertigkeiten.md#körper-und-kampf) |
 
-**Spielfigur gegen Spielfigur:** Beide würfeln, die meisten Erfolge gewinnen.
+- **Selbstbeherrschung ist eine Fertigkeit** und gibt dir die Würfel, dein Attribut Willenskraft ist die Schwelle. Wer sie nie gelernt hat, wehrt sich [ungelernt](#fertigkeiten).
+- **Schild:** Begabte können stattdessen einen [passenden Schild](fertigkeiten.md#für-alle-gilt) wirken. Er braucht freie [Magieströme](zaubern.md#magieströme).
+- **Mehrere Angriffe:** Du darfst jeden abwehren. Jede weitere Abwehr in der Runde hat 1 Würfel weniger als die davor, mindestens aber 1.
+- **[Eingriffe](fertigkeiten.md#eingriffe):** Hier würfelst du nicht mit Selbstbeherrschung. Dein Attribut Willenskraft nimmt dem Angreifer schon Würfel. Zusätzlich hilft nur ein passender Schild.
 
-**Schaden:** Er sammelt sich. Ist er höher als deine Stärke + 2, bist du kampfunfähig.
+**NSC sind Figuren wie ihr.** Sie würfeln, wehren sich, haben Initiative und zaubern nach denselben Regeln. Die Spielleitung nutzt dafür eine [Kurzform](#nsc-in-kurzform).
 
-| Schaden | Womit |
-| ---: | --- |
-| 1 leicht | Faust, Tritt |
-| 2 mittel | Messer, Schlagstock, Zauber mit 1 oder 2 nötigen Erfolgen |
-| 3 schwer | Schusswaffe, Zauber ab 3 nötigen Erfolgen |
+**Lebenspunkte:** Du hast Stärke + 6. Schaden zieht davon ab. Bei 0 bist du kampfunfähig.
 
-**Guter Treffer:** Jeder Erfolg über den nötigen macht 1 Schaden mehr. Gegen Spielfiguren zählt, was du über den ersten Erfolg Vorsprung hinaus hast.
+**Schaden:** Für jeden Angriffszauber gilt dieselbe Regel, ob Stein, Blitz oder Gedankenschrei: **2 Schaden je nötigem Erfolg.** Es zählt nur, was der Zauber selbst braucht. Eine gute Abwehr macht den Zauber nicht stärker. [Beispiele für jede Disziplin](fertigkeiten.md#angriff-und-eingriff)
 
-**Beispiel.** Viktor zieht die Pistole. Er ist Profi, also braucht es 2 Erfolge. Minas Schild bindet 2 von 4 Fäden. Mit den beiden anderen reißt sie ihm die Waffe weg: Kontrolle + Telekinese. Ist Mina schneller als Viktor und war noch nicht dran, zieht sie dafür ihren Zug vor. Sonst bleibt ihr nur die Reaktion.
+| Zauber braucht | Schaden | Beispiele |
+| ---: | ---: | --- |
+| 1 Erfolg | 2 | Kiesel, Funke |
+| 2 Erfolge | 4 | Stein, Stromschlag |
+| 3 Erfolge | 6 | Felsbrocken, Blitz |
+| je weiteren | + 2 | |
+
+**Guter Treffer:** Jeder Erfolg über den nötigen macht 1 Schaden mehr. Nötig ist die höhere Zahl: was der Angriff selbst verlangt oder 1 mehr als die Abwehr.
+
+**Beispiel.** Mina schleudert einen Felsbrocken auf einen Schläger. Er springt zur Seite und würfelt 1 Erfolg. Der Brocken verlangt 3, Mina würfelt 4. Das sind 6 + 1 = 7 Schaden. Mit einem Kiesel hätte sie 2 Erfolge gebraucht, 1 mehr als die Abwehr. Ihre 4 Erfolge hätten 2 + 2 = 4 Schaden gemacht.
+
+Das ist der ganze Kern. Wer mehr will, nimmt einzelne [optionale Kampfregeln](kampf-optionen.md) dazu.
+
+#### NSC in Kurzform
+
+**6-5 heißt: Attribut 6, Fertigkeit 5.** Das sind 5 Würfel mit Schwelle 6. Alles andere folgt daraus wie bei einer Spielfigur:
+
+| Wert | Kurzform | Bei 6-5 |
+| --- | --- | --- |
+| Alle Attribute, auch Stärke und Willenskraft | erste Zahl | 6 |
+| Was die Figur gelernt hat, auch Angriff und Abwehr | zweite Zahl | 5 |
+| Lebenspunkte | erste Zahl + 6 | 12 |
+| Initiative | W10 + erste Zahl | W10 + 6 |
+| Magieströme, nur Begabte | erste Zahl | 6 |
+
+Weicht etwas ab, schreib es dazu: „4-5, Stärke 6“ hat 12 Lebenspunkte. Was die Figur nie gelernt hat, würfelt sie [ungelernt](#fertigkeiten).
 
 #### Wie viele Gegner?
 
-| Gegner | Nötige Erfolge | Stärke | W10 + für Initiative | Punkte |
-| --- | ---: | ---: | ---: | ---: |
-| Schläger | 1 | 4 | 4 | 1 |
-| Profi | 2 | 5 | 5 | 2 |
-| Meister | 3 | 6 | 6 | 5 |
+| Gegner | Werte | Erfolge im Schnitt | Lebenspunkte | Punkte |
+| --- | :---: | ---: | ---: | ---: |
+| Schläger | 4-3 | 1,2 | 10 | 1 |
+| Profi | 4-5 | 2,0 | 10 | 2 |
+| Meister | 6-5 | 3,0 | 12 | 3 |
 
-- **Normaler Kampf:** etwa 1,5 Punkte je Spielfigur. Er dauert meist 4 bis 5 Runden.
-- **Großer Kampf:** etwa 2 Punkte je Spielfigur. Er dauert meist 6 bis 8 Runden.
+**Eigene Gegner:** Die Punkte sind ungefähr die Erfolge im Schnitt, also **erste Zahl × zweite Zahl / 10.** Ein 5-4 kommt auf 5 × 4 / 10 = 2 Punkte.
+
+- **Normaler Kampf:** etwa 1 Punkt je Spielfigur. Er dauert meist 4 bis 5 Runden.
+- **Großer Kampf:** etwa 1,5 Punkte je Spielfigur. Er dauert meist 6 bis 8 Runden.
 - **Verteil die Angriffe.** Gehen alle Gegner auf dieselbe Figur, liegt sie oft schon in Runde 1.
 
 Die Werte gelten für [Startfiguren](figuren.md#figur-bauen). Mehr dazu unter [Wahrscheinlichkeiten](../werkzeuge/wahrscheinlichkeiten.md#wie-lange-dauert-ein-kampf).
@@ -182,7 +233,8 @@ Die Werte gelten für [Startfiguren](figuren.md#figur-bauen). Mehr dazu unter [W
 ## Zum Nachschlagen
 
 - [Figuren](figuren.md): eine Figur bauen, steigern und XP erhalten.
-- [Zaubern](zaubern.md): Fäden, Gespür, Eigenfeld und magischer Widerstand.
+- [Zaubern](zaubern.md): Magieströme, Gespür, Eigenfeld und magischer Widerstand.
+- [Optionale Kampfregeln](kampf-optionen.md): dazwischengehen, parieren, helfen, Nebeneffekte.
 - [Fertigkeiten](fertigkeiten.md): was jede Fertigkeit kann und wo sie aufhört.
 - [Schwierigkeiten](schwierigkeiten.md): Beispiele für 1 bis 8 Erfolge.
 - [Wahrscheinlichkeiten](../werkzeuge/wahrscheinlichkeiten.md): wie oft ein Wurf gelingt.

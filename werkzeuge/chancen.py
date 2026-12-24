@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Chancen des Schwellwurfs ausrechnen: 1 + Fertigkeit W10, jeder bis zum Attribut ist ein Erfolg.
-Bei Fertigkeit 0 zählt nur das halbe Attribut, kaufmännisch gerundet.
+"""Chancen des Schwellwurfs ausrechnen: so viele W10 wie die Fertigkeit, jeder bis zum Attribut ist ein Erfolg.
+Bei Fertigkeit 0 ist es ein Würfel, und es zählt nur das halbe Attribut, kaufmännisch gerundet.
 
   python3 werkzeuge/chancen.py            alle Tabellen
   python3 werkzeuge/chancen.py --csv      Situationen als CSV für Excel oder LibreOffice
@@ -13,7 +13,7 @@ from itertools import product
 from math import comb
 
 # Name: (Attribut, Fertigkeit)
-FIGUREN = {"Laie": (4, 0), "Hobby": (4, 2), "Profi": (4, 4), "Experte": (6, 6), "Olympia": (8, 8)}
+FIGUREN = {"Laie": (4, 0), "Hobby": (4, 3), "Profi": (4, 5), "Experte": (6, 7), "Olympia": (8, 9)}
 
 # Name: (wer anführt, wer unterstützt)
 TEAMS = {
@@ -50,19 +50,23 @@ def schwelle(attribut, fertigkeit):
     return attribut if fertigkeit else (attribut + 1) // 2
 
 
+def pool(fertigkeit):
+    return max(1, fertigkeit)  # ungelernt: ein Würfel
+
+
 def chance_team(anfuehrer, helfer, erfolge):
     """Jeder Erfolg der Helfer gibt der anführenden Figur einen Würfel."""
     extra = [1.0]  # extra[k]: Wahrscheinlichkeit für genau k zusätzliche Würfel
     for a, f in helfer:
-        genau = [chance(schwelle(a, f), 1 + f, k) - chance(schwelle(a, f), 1 + f, k + 1) for k in range(f + 2)]
+        genau = [chance(schwelle(a, f), pool(f), k) - chance(schwelle(a, f), pool(f), k + 1) for k in range(pool(f) + 1)]
         extra = [sum(extra[i] * genau[k - i] for i in range(len(extra)) if 0 <= k - i < len(genau))
                  for k in range(len(extra) + len(genau) - 1)]
     a, f = anfuehrer
-    return sum(p * chance(schwelle(a, f), 1 + f + k, erfolge) for k, p in enumerate(extra))
+    return sum(p * chance(schwelle(a, f), pool(f) + k, erfolge) for k, p in enumerate(extra))
 
 
 def prozent(attribut, fertigkeit, erfolge, umstaende=0):
-    wuerfel = max(1, 1 + fertigkeit + umstaende)  # ein Würfel bleibt immer
+    wuerfel = max(1, pool(fertigkeit) + umstaende)  # ein Würfel bleibt immer
     return "–" if wuerfel < erfolge else f"{100 * chance(schwelle(attribut, fertigkeit), wuerfel, erfolge):.0f}"
 
 
@@ -97,9 +101,9 @@ if __name__ == "__main__":
             print(";".join(str(x) for x in z))
     else:
         tabelle("Situationen, Chance in %", kopf, situationen())
-        tabelle("Umstände: Profi (4 / 4), Chance in %", ("Erfolge", *(f"{u:+d}" if u else "0" for u in range(-2, 3))),
-                [(t, *(prozent(4, 4, t, u) for u in range(-2, 3))) for t in range(1, 6)])
+        tabelle("Umstände: Profi (4 / 5), Chance in %", ("Erfolge", *(f"{u:+d}" if u else "0" for u in range(-2, 3))),
+                [(t, *(prozent(4, 5, t, u) for u in range(-2, 3))) for t in range(1, 6)])
         tabelle("Unterstützen, wer zuerst steht, führt an, Chance in %", ("Team", *(f"{t} Erf." for t in (3, 4, 5, 6, 8))),
                 [(n, *(f"{100 * chance_team(FIGUREN[a], [FIGUREN[h] for h in hs], t):.0f}" for t in (3, 4, 5, 6, 8))) for n, (a, hs) in TEAMS.items()])
         tabelle("Ab welcher Fertigkeit klappt es in mindestens der Hälfte der Fälle?", ("Attribut", *(f"{t} Erf." for t in range(1, 6))),
-                [(a, *(next((f for f in range(11) if chance(schwelle(a, f), 1 + f, t) >= 0.5), ">10") for t in range(1, 6))) for a in range(2, 9)])
+                [(a, *(next((f for f in range(11) if chance(schwelle(a, f), pool(f), t) >= 0.5), ">10") for t in range(1, 6))) for a in range(2, 9)])

@@ -31,9 +31,9 @@ Nur für Begabte: Rechne für jede Zeile den [Durchschnitt](core-rules.md#attrib
 
 Verteil 120 XP auf [Fertigkeiten](fertigkeiten.md). Die Kosten stehen unter [Steigern](#steigern).
 
-- **Höchstens eine auf 4:** Worin ist deine Figur die Beste der Gruppe?
-- **Höchstens drei auf 3:** Was hat sie durch Beruf und Freizeit ständig geübt?
-- **Der Rest auf 1 oder 2,** so viele, wie die XP reichen.
+- **Höchstens eine auf 5:** Worin ist deine Figur die Beste der Gruppe?
+- **Höchstens drei auf 4:** Was hat sie durch Beruf und Freizeit ständig geübt?
+- **Der Rest auf 1 bis 3,** so viele, wie die XP reichen.
 
 Magische Disziplinen kaufst du wie jede andere Fertigkeit. Je nach Szenario können sie aber vorerst gesperrt sein. Dann starten sie auf 0, und die Spielleitung sagt, wann und wie du sie freischaltest.
 
@@ -52,9 +52,9 @@ Für seinen Beruf ist Fingerfertigkeit 3 zu wenig. Er tauscht sie mit Beweglichk
 
 | Stufe | Fertigkeiten | XP |
 | ---: | --- | ---: |
-| 4 | Elektrik & Elektronik | 30 |
-| 3 | Sicherheitstechnik, Mechanik & Metalltechnik, Mittelschicht | 54 |
-| 2 | Athletik, Bodenfahrzeuge, Erste Hilfe, Spiel & Sport | 36 |
+| 5 | Elektrik & Elektronik | 30 |
+| 4 | Sicherheitstechnik, Mechanik & Metalltechnik, Mittelschicht | 54 |
+| 3 | Athletik, Bodenfahrzeuge, Erste Hilfe, Spiel & Sport | 36 |
 | | **Gesamt** | **120** |
 
 ## Steigern
@@ -63,18 +63,18 @@ XP gehören immer zu genau einer Fertigkeit oder einem Attribut. Reichen sie fü
 
 | Neue Stufe | XP für Fertigkeit | XP für Attribut |
 | ---: | ---: | ---: |
-| 1 | 3 | 1 |
-| 2 | 6 | 4 |
-| 3 | 9 | 9 |
-| 4 | 12 | 16 |
-| 5 | 15 | 25 |
-| 6 | 18 | 36 |
-| 7 | 21 | 49 |
-| 8 | 24 | 64 |
-| 9 | 27 | 81 |
-| 10 | 30 | 100 |
+| 1 | 1 | 1 |
+| 2 | 2 | 4 |
+| 3 | 6 | 9 |
+| 4 | 9 | 16 |
+| 5 | 12 | 25 |
+| 6 | 15 | 36 |
+| 7 | 18 | 49 |
+| 8 | 21 | 64 |
+| 9 | 24 | 81 |
+| 10 | 27 | 100 |
 
-- **Stufe für Stufe:** Du zahlst jede Stufe einzeln. Eine Fertigkeit von 0 auf 4 kostet 3 + 6 + 9 + 12 = 30 XP.
+- **Stufe für Stufe:** Du zahlst jede Stufe einzeln. Eine Fertigkeit von 0 auf 5 kostet 1 + 2 + 6 + 9 + 12 = 30 XP.
 - **Attribute** sind auf hohen Stufen deutlich teurer, weil sie bei vielen Fertigkeiten helfen.
 - **Magische Werte** steigen nur über ihre Attribute.
 

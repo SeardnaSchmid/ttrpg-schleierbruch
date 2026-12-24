@@ -3,7 +3,7 @@
 Ergänzt die [Core Rules](core-rules.md). Hier steht jede Fertigkeit, was sie kann und wo sie aufhört. Die Liste beruht auf dem TNO-System.
 
 - **[Alltägliche Fertigkeiten](#alltägliche-fertigkeiten):** [Körper und Kampf](#körper-und-kampf), [Technik und Praxis](#technik-und-praxis), [Wissenschaft](#wissenschaft), [Umfeld](#umfeld)
-- **[Magische Fertigkeiten](#magische-fertigkeiten):** [Impetus](#impetus-kräfte), [Materia](#materia-dinge-und-stoffe), [Mens](#mens-geist), [Anima](#anima-leben-und-seele), [Textura](#textura-raum-zeit-und-magie), [Scientia](#scientia-wissen)
+- **[Magische Fertigkeiten](#magische-fertigkeiten):** [Angriff und Eingriff](#angriff-und-eingriff), [Impetus](#impetus-kräfte), [Materia](#materia-dinge-und-stoffe), [Mens](#mens-geist), [Anima](#anima-leben-und-seele), [Textura](#textura-raum-zeit-und-magie), [Scientia](#scientia-wissen)
 - **[Transmutation im Detail](#transmutation-im-detail):** Stoffe wechseln, Grenzen und Grenzfälle
 
 ## Alltägliche Fertigkeiten
@@ -16,7 +16,7 @@ Ergänzt die [Core Rules](core-rules.md). Hier steht jede Fertigkeit, was sie ka
 | --- | --- |
 | Athletik | laufen, springen, heben |
 | Akrobatik | klettern, balancieren, abrollen |
-| Selbstbeherrschung | Verhör, Versuchung, Schmerz |
+| Selbstbeherrschung | Verhör, Versuchung, Schmerz, Magie von innen |
 | Contortionist | Fesseln lösen, enge Lücken |
 | Sleight of Hand | Taschendiebstahl, Zaubertricks |
 
@@ -185,6 +185,58 @@ Ergänzt die [Core Rules](core-rules.md). Hier steht jede Fertigkeit, was sie ka
 - **Begabung:** Alle Gruppen außer Scientia sind Disziplinen und brauchen magische Begabung.
 - **Zuständig** ist die Disziplin der Hauptwirkung. Braucht ein Zauber zwei Disziplinen, zählt die niedrigere.
 - **Schilde** sind keine eigene Fertigkeit. Jede Disziplin schützt vor dem, was sie selbst kann. Gegen Kugeln hilft Telekinese, gegen Feuer Thermik, gegen Gedankenlesen Telepathie.
+
+### Angriff und Eingriff
+
+Mit fast jeder Disziplin kannst du jemanden auf zwei Arten ausschalten:
+
+| | Angriff | Eingriff |
+| --- | --- | --- |
+| Was er tut | verletzt oder erschöpft | verändert das Ziel direkt |
+| Wirkung | [2 Schaden je nötigem Erfolg](core-rules.md#kampf) | kein Schaden, wirkt sofort |
+| [Willenskraft](zaubern.md#magischer-widerstand) des Ziels | nimmt dir keine Würfel | nimmt dir so viele Würfel, wie sie hoch ist, 1 bleibt immer |
+
+**Was du dir zutrauen kannst:** Du brauchst mindestens so viele Würfel wie Erfolge. Ungelernt oder mit Fertigkeit 1 hast du 1 Würfel, da geht nur ein kleiner Angriff. Mit 2 ist ein mittlerer möglich, mit 3 ein großer. Verlässlich wird er erst mit mehr Übung.
+
+#### Alle Disziplinen im Überblick
+
+**Das sind nur Beispiele.** Du kannst alles versuchen, was zu den Grundhandlungen deiner Disziplin passt. Die Spielleitung vergleicht deine Idee mit der Tabelle und nennt die nötigen Erfolge. Schaden und Wirkung folgen daraus.
+
+Links stehen Angriffe, rechts Eingriffe. **Gegen Eingriffe nimmt dir jeder Punkt Willenskraft des Ziels einen Würfel, 1 bleibt immer.**
+
+| Disziplin | Angriff: 1 Erfolg | 2 Erfolge | 3 Erfolge | Eingriff: 1 Erfolg | 2 Erfolge | 3 Erfolge |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Wirkung** | 2 Schaden | 4 Schaden | 6 Schaden | gestört | betäubt oder behindert | ausgeschaltet |
+| Telekinese | Kiesel, Stoß | Stein, Wucht | Felsbrocken | Finger aufbiegen | Luft abdrücken | Ader im Kopf platzt |
+| Thermik | Verbrühung | Feuerstoß | Feuerball | Schüttelfrost | hohes Fieber | Hitzschlag |
+| Galvanik | Funke | Stromschlag | Blitz | Muskeln zucken | Arm gelähmt | Herz steht still |
+| Illusion | greller Lichtblitz | Knall am Ohr | ohrenbetäubender Schall | – | – | – |
+| Transmutation | Splitter aus der Wand | Dorn aus dem Boden | Wand bricht über dem Ziel ein | – | – | – |
+| Telepathie | stechender Kopfschmerz | Gedankenschrei | Geistesschlag | verwirrter Gedanke | hält Freunde für Feinde | Wille gebrochen |
+| Technomantie | Handy überhitzt in der Tasche | Drohne rammt das Ziel | Auto fährt es an | – | – | – |
+| Vitalurgie | Krampf | Atemnot | Kreislaufschock | Hand verkrampft | Beine gelähmt | bewusstlos |
+| Auramantie | Schwindel | Riss in der Aura | Aura-Schock | Gespür gestört | Zauber entgleiten | Aura löst sich, Ohnmacht |
+| Spiriturgie | Geist rempelt | Geist schlägt zu | Geist fährt durch das Ziel hindurch | fremde Stimme im Kopf | Geist lenkt den Arm | besessen |
+| Raumfaltung | Stolperfalle | Sturz aus dem ersten Stock | Sturz aus großer Höhe | – | – | – |
+
+- **Kein Eingriff:** Illusion und Raumfaltung wirken nur von außen, Transmutation nicht auf Lebewesen, Technomantie nur auf Geräte.
+- **Vorbereitet:** Alchemie und Runenkunst greifen mit Säure, Sprengtrank oder Runenfalle an.
+- **Kein Schaden:** Chronomantie ändert nur das Tempo, Bannkunst wirkt nur auf Magie.
+- **Nebeneffekte** wie Umwerfen oder Blenden gibt es als [optionale Regel](kampf-optionen.md#nebeneffekte).
+- **Abwehr:** Magischen Angriffen von außen kann man ausweichen. Telepathie, Vitalurgie, Auramantie und Spiriturgie greifen von innen an, dagegen würfelt man Willenskraft + [Selbstbeherrschung](#körper-und-kampf) oder wirkt einen passenden Schild. Mehr unter [Kampf](core-rules.md#kampf).
+
+#### Eingriffe
+
+Ein Eingriff macht keinen Schaden, er wirkt sofort. Außer dem Attribut Willenskraft hilft dem Ziel nur ein passender Schild, Selbstbeherrschung wird nicht gewürfelt.
+
+| Erfolge | Wirkung | Was das heißt |
+| ---: | --- | --- |
+| 1 | gestört | 2 Würfel weniger bis zum Ende seines nächsten Zugs |
+| 2 | betäubt oder behindert | Du wählst: Das Ziel verliert seinen nächsten Zug, oder ihm fehlt mehrere Runden lang etwas, etwa ein Arm oder die Beine. |
+| 3 | ausgeschaltet | Der Kampf ist für das Ziel vorbei. |
+
+- **In Dinge** kannst du ohne Widerstand eingreifen, etwa ein Schloss verformen oder eine Waffe verbiegen. Bei einem Artefakt muss erst [Bannkunst](#bannkunst) den Zauber brechen.
+- **Heilen und Segnen** sind keine Eingriffe gegen die Natur des Ziels und stoßen auf keinen Widerstand.
 
 ### Impetus: Kräfte
 

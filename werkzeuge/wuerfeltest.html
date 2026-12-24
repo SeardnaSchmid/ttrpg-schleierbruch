@@ -41,10 +41,10 @@ th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--li
 <body>
 <main>
 <h1>Schwellwurf</h1>
-<p class="leise">Ein W10 plus einer je Fertigkeitsstufe. Jeder Würfel bis zum Attribut ist ein Erfolg. Bei Fertigkeit 0 zählt nur das halbe Attribut.</p>
+<p class="leise">So viele W10, wie die Fertigkeit hoch ist. Jeder Würfel bis zum Attribut ist ein Erfolg. Bei Fertigkeit 0 hast du einen Würfel, und es zählt nur das halbe Attribut.</p>
 <div class="regler">
   <div><label for="a">Attribut <output id="aO"></output></label><input id="a" type="range" min="1" max="10" value="4"></div>
-  <div><label for="f">Fertigkeit <output id="fO"></output></label><input id="f" type="range" min="0" max="10" value="4"></div>
+  <div><label for="f">Fertigkeit <output id="fO"></output></label><input id="f" type="range" min="0" max="10" value="5"></div>
   <div><label for="t">Nötige Erfolge <output id="tO"></output></label><input id="t" type="range" min="1" max="8" value="2"></div>
   <div><label for="u">Umstände <output id="uO"></output></label><input id="u" type="range" min="-2" max="2" value="0"></div>
   <div><label for="n">Hält nebenher fest <output id="nO"></output></label><input id="n" type="range" min="0" max="5" value="0"></div>
@@ -65,14 +65,14 @@ th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--li
   <h2>Was bringt eine Steigerung?</h2>
   <p class="leise">Chance in Prozent, die Aufgabe zu schaffen, je nach nötigen Erfolgen.</p>
   <div class="scroll"><table><thead id="kopf"></thead><tbody id="rumpf"></tbody></table></div>
-  <p class="reihe" style="margin-top:12px">Vergleichsfigur: <label for="va">Attribut</label><input id="va" type="number" min="1" max="10" value="8"><label for="vf">Fertigkeit</label><input id="vf" type="number" min="0" max="10" value="1"></p>
+  <p class="reihe" style="margin-top:12px">Vergleichsfigur: <label for="va">Attribut</label><input id="va" type="number" min="1" max="10" value="8"><label for="vf">Fertigkeit</label><input id="vf" type="number" min="0" max="10" value="2"></p>
 </section>
 </main>
 <script>
 const binom = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
 const genau = (n, p, k) => k > n ? 0 : binom(n, k) * p ** k * (1 - p) ** (n - k);
 const mindestens = (n, p, t) => { let s = 0; for (let k = t; k <= n; k++) s += genau(n, p, k); return s; };
-const vorher = z => Math.max(1, 1 + z.f + z.u); // Umstände lassen immer einen Würfel übrig
+const vorher = z => Math.max(1, Math.max(1, z.f) + z.u); // Umstände lassen immer einen Würfel übrig
 const schwelle = (a, f) => f ? a : Math.round(a / 2); // ungelernt: halbes Attribut
 const hand = z => Math.max(0, vorher(z) - z.n);
 const wirf = z => Array.from({ length: hand(z) }, () => 1 + Math.floor(Math.random() * 10));
@@ -82,7 +82,7 @@ if (typeof document !== "undefined") {
   const stand = () => Object.fromEntries(felder.map(k => [k, +$(k).value]));
   const vz = x => (x > 0 ? "+" : x < 0 ? "−" : "±") + Math.abs(x), wuerfel = n => n === 1 ? "1 Würfel" : n + " Würfel";
   let versuche = 0, geschafft = 0;
-  const vorlagen = [["Laie", 4, 0], ["Hobby", 4, 2], ["Profi", 4, 4], ["Experte", 6, 6], ["Naturtalent", 8, 1], ["Fleißig", 2, 7]];
+  const vorlagen = [["Laie", 4, 0], ["Hobby", 4, 3], ["Profi", 4, 5], ["Experte", 6, 7], ["Naturtalent", 8, 2], ["Fleißig", 2, 8]];
   for (const [name, a, f] of vorlagen) { const b = document.createElement("button"); b.textContent = `${name} ${a} / ${f}`; b.onclick = () => { $("a").value = a; $("f").value = f; neu(); }; $("vorlagen").append(b); }
   const weg = z => `<span class="w weg">weg</span>`.repeat(Math.min(z.n, vorher(z)));
   function neu() {

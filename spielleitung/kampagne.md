@@ -27,7 +27,7 @@ Ein Semester besteht aus etwa drei Abenteuern. Ein Abenteuer dauert so lange, wi
 - **Freischalten:** Eine magische Fertigkeit steigt erst über 0, wenn die Figur einen Kurs darin besucht. Ein Mentor oder ein altes Buch kann den Kurs ersetzen und ist eine gute Belohnung.
 - **Probieren** darf jede Figur alles, auch ohne Kurs. Sie würfelt dann als [Ungelernte](../regeln/core-rules.md#fertigkeiten).
 - **Misslungene Zauber** geben auch ohne Kurs XP. Sie werden angespart und zählen, sobald die Fertigkeit freigeschaltet ist.
-- **XP:** Ein bestandener Kurs gibt 9 XP auf seine Fertigkeit. Das hebt sie von 0 auf 2. Wer durchfällt, bekommt 4 XP und die übrigen 5 nach der Wiederholung.
+- **XP:** Ein bestandener Kurs gibt 9 XP auf seine Fertigkeit. Das hebt sie von 0 auf 3. Wer durchfällt, bekommt 4 XP und die übrigen 5 nach der Wiederholung.
 
 ## Die ersten Unterrichtsstunden
 
