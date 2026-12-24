@@ -70,6 +70,27 @@ Begabte Startfiguren gegen Gegner nach [Punkten](../regeln/core-rules.md#wie-vie
 
 Große Kämpfe sind ohne gute Ideen riskant.
 
+## Wann wird es lebensgefährlich?
+
+Die Grenze von −5 in [Verletzung und Heilung](../regeln/core-rules.md#verletzung-und-heilung) hängt am Schaden, nicht an den Lebenspunkten:
+
+**Grenze = 1 − Schaden eines großen Zaubers.** Ein großer Zauber braucht 3 Erfolge und macht 6 Schaden, also 1 − 6 = −5.
+
+So oft gerät eine begabte Startfigur je Kampf in Lebensgefahr:
+
+| Gegner machen je Treffer | Normaler Kampf | Großer Kampf | Normal, alle auf eine Figur |
+| --- | ---: | ---: | ---: |
+| 3 oder 4 Schaden | 0,1 % | 1 % | 0,6 % |
+| 6 Schaden, großer Zauber | 6 % | 22 % | 20 % |
+
+**Wenn sich Werte ändern:**
+
+- **Schaden:** Die Grenze nach der Formel neu setzen. Macht ein großer Zauber 9 Schaden, liegt sie bei −8.
+- **Lebenspunkte:** Die Grenze bleibt. Mit mehr Lebenspunkten fällt man nur seltener auf 0.
+- **Schlaf:** Stärke + 1 pro Nacht passt zu Stärke + 6 Lebenspunkten. Nach einem Ausfall ist man mit Stärke 1 oder 2 in drei Nächten wieder fit, ab Stärke 3 in zwei. Ändern sich die Lebenspunkte, diesen Wert neu prüfen.
+
+Danach [kampf.py](kampf.py) neu laufen lassen. Die Grenze steht dort als `LEBENSGEFAHR`.
+
 ## Werkzeuge
 
 Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py), die Kampfdauer [kampf.py](kampf.py).

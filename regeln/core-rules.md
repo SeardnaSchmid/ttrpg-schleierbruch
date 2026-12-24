@@ -183,7 +183,7 @@ Hier steht, wie Magie im Kampf wirkt. Für Nahkampf, Schusswaffen, Parade und R�
 
 **NSC sind Figuren wie ihr.** Sie würfeln, wehren sich, haben Initiative und zaubern nach denselben Regeln. Die Spielleitung nutzt dafür eine [Kurzform](#nsc-in-kurzform).
 
-**Lebenspunkte:** Du hast Stärke + 6. Schaden zieht davon ab. Bei 0 bist du kampfunfähig.
+**Lebenspunkte:** Du hast Stärke + 6. Schaden zieht davon ab. Bei 0 bist du [kampfunfähig](#verletzung-und-heilung).
 
 **Schaden:** Für jeden Angriffszauber gilt dieselbe Regel, ob Stein, Blitz oder Gedankenschrei: **2 Schaden je nötigem Erfolg.** Es zählt nur, was der Zauber selbst braucht. Eine gute Abwehr macht den Zauber nicht stärker. [Beispiele für jede Disziplin](fertigkeiten.md#angriff-und-eingriff)
 
@@ -199,6 +199,25 @@ Hier steht, wie Magie im Kampf wirkt. Für Nahkampf, Schusswaffen, Parade und R�
 **Beispiel.** Mina schleudert einen Felsbrocken auf einen Schläger. Er springt zur Seite und würfelt 1 Erfolg. Der Brocken verlangt 3, Mina würfelt 4. Das sind 6 + 1 = 7 Schaden. Mit einem Kiesel hätte sie 2 Erfolge gebraucht, 1 mehr als die Abwehr. Ihre 4 Erfolge hätten 2 + 2 = 4 Schaden gemacht.
 
 Das ist der ganze Kern. Wer mehr will, nimmt einzelne [optionale Kampfregeln](kampf-optionen.md) dazu.
+
+#### Verletzung und Heilung
+
+| Zustand | Wann | Was passiert |
+| --- | --- | --- |
+| **Kampfunfähig** | Du fällst auf 0 Lebenspunkte. | Du bist bewusstlos und wachst nach der Szene mit 1 Lebenspunkt auf. |
+| **In Lebensgefahr** | Ein Treffer bringt dich rechnerisch auf −5 oder tiefer. | Du stirbst am Ende der Szene, wenn dich niemand rettet. |
+
+**Warum −5?** Wer nur noch 1 Lebenspunkt hat, kommt mit 6 Schaden dorthin. Das ist ein [großer Zauber](#kampf) mit 3 nötigen Erfolgen. Kleinere Treffer sind nur mit Extra-Erfolgen so gefährlich. [Woran die Grenze hängt](../werkzeuge/wahrscheinlichkeiten.md#wann-wird-es-lebensgefährlich)
+
+**Retten:** 2 Erfolge, etwa mit Fingerfertigkeit + [Erste Hilfe](fertigkeiten.md#medizin) oder Kontrolle + [Vitalurgie](fertigkeiten.md#vitalurgie). Jeder Versuch kostet eine Aktion. Danach bist du nur noch kampfunfähig und kannst geheilt werden.
+
+| Heilung | Lebenspunkte zurück | Grenze |
+| --- | --- | --- |
+| Schlaf | Stärke + 1 | jede Nacht |
+| Erste Hilfe | 1 je Erfolg | nur nach dem Kampf, einmal am Tag je Person |
+| Vitalurgie | 2 je Erfolg | auch im Kampf, einmal am Tag je Person |
+
+Du heilst nie über deine vollen Lebenspunkte hinaus. Wer bei 0 liegt und geheilt wird, wacht sofort auf.
 
 #### NSC in Kurzform
 

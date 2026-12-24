@@ -12,8 +12,7 @@ Was in den Regeln noch fehlt, unsicher oder ungeprüft ist. Ist ein Punkt geklä
 | --- | --- | --- |
 | [Normaler Kampf](core-rules.md#kampf) | Entscheiden | Für Nahkampf und Schusswaffen verweisen wir auf TNO. Dort gelten andere Würfel und andere Lebenspunkte, und die Balance ist fraglich. |
 | [Alle auf einen](core-rules.md#wie-viele-gegner) | Entscheiden | Greifen alle Gegner dieselbe Figur an, liegt sie oft schon in Runde 1. Bisher gibt es nur den Rat, Angriffe zu verteilen. |
-| [Kampfunfähig](core-rules.md#kampf) | Fehlt | Was passiert bei 0 Lebenspunkten: bewusstlos, verletzt oder in Lebensgefahr? |
-| [Heilung](core-rules.md#kampf) | Fehlt | Wie schnell kommen Lebenspunkte zurück, und wie viel heilt ein Zauber? |
+| [Rettung und Erste Hilfe](core-rules.md#verletzung-und-heilung) | Prüfen | Gelingt die Rettung meist rechtzeitig, und lohnt sich Erste Hilfe neben Vitalurgie? |
 | [Getroffen beim Zaubern](zaubern.md#magieströme) | Entscheiden | Bisher passiert nichts. Möglich wäre, dass Schaden kurz Magieströme bindet. |
 | [Eingriffe](fertigkeiten.md#eingriffe) | Prüfen | Sind Stören, Betäuben und Ausschalten neben normalen Angriffen gleich viel wert? |
 | [Dazwischengehen](kampf-optionen.md#dazwischengehen) | Prüfen | Wie stark ist eine hohe Initiative damit? |

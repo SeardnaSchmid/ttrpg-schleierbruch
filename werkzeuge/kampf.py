@@ -9,6 +9,8 @@ from math import comb
 from multiprocessing import Pool
 
 LEBEN = 6  # Lebenspunkte über Stärke
+LEBENSGEFAHR = -5  # so tief muss ein Treffer rechnerisch führen
+GROSSER_ZAUBER = 6  # Schaden bei 3 nötigen Erfolgen
 GEGNERSCHADEN = 3, 4  # angenommener Schaden je Treffer der Gegner
 AUSWEICHEN = (3, 3)  # Würfel und Schwelle der Magier, wenn die Ströme für den Schild nicht reichen
 SCHILD = 2  # Ströme je Abwehr
@@ -53,7 +55,7 @@ def kampf(helden, gegner, gegnerschaden, fokus, rng):
     F = [dict(h=h, n=w[0], s=w[1], hp=w[2] + LEBEN, i=w[3], stroeme=w[4], frei=w[4], d=d)
          for h, liste, d in ((True, helden, 0), (False, gegner, gegnerschaden)) for w in liste]
     F.sort(key=lambda f: (f["i"] + rng.randint(1, 10), rng.random()), reverse=True)
-    runde1 = False
+    runde1, gefahr = False, 0
     for runde in range(1, 100):
         for f in F:
             f["ab"] = 0
@@ -83,30 +85,36 @@ def kampf(helden, gegner, gegnerschaden, fokus, rng):
             if wurf >= noetig:
                 z["hp"] -= schaden + wurf - noetig
                 runde1 |= z["hp"] <= 0 and z["h"] and runde == 1
+                gefahr += z["h"] and z["hp"] <= LEBENSGEFAHR
                 if not any(x["hp"] > 0 for x in F if x["h"] != f["h"]):
-                    return f["h"], runde, runde1
-    return False, 100, runde1
+                    return f["h"], runde, runde1, gefahr / len(helden)
+    return False, 100, runde1, gefahr / len(helden)
 
 
 def werte(auftrag):
     n, gegner, schaden, fokus, anzahl = auftrag
     rng = random.Random(str(auftrag))
     e = [kampf(GRUPPE[:n], [NSC[c] for c in gegner], schaden, fokus, rng) for _ in range(anzahl)]
-    return tuple(sum(x[i] for x in e) / anzahl for i in range(3))
+    return tuple(sum(x[i] for x in e) / anzahl for i in range(4))
 
 
 if __name__ == "__main__":
-    szenen = [(art, n, g, d) for art, liste in KAEMPFE.items() for n, g in liste for d in GEGNERSCHADEN]
+    szenen = [(art, n, g, d) for art, liste in KAEMPFE.items() for n, g in liste for d in (*GEGNERSCHADEN, GROSSER_ZAUBER)]
     with Pool() as pool:
         e = pool.map(werte, [(*s[1:], fokus, 2000) for s in szenen for fokus in (False, True)], 4)
     print("Runden / Sieg der Helden % / jemand fällt in Runde 1 %; Gegner verteilt | alle auf den Schwächsten")
     for s, paar in zip(szenen, zip(e[::2], e[1::2])):
         print(f"{s[0]:7}{s[1]} gegen {s[2]:6}Gegnerschaden {s[3]} ",
-              " | ".join(f"{r:4.1f} {100 * sieg:4.0f} {100 * r1:4.0f}" for sieg, r, r1 in paar))
+              " | ".join(f"{r:4.1f} {100 * sieg:4.0f} {100 * r1:4.0f}" for sieg, r, r1, _ in paar))
     print("\nSpanne Runden, Schnitt, Sieg % (Gegner verteilt); Ausfall in Runde 1 bei Fokus")
     for art in KAEMPFE:
-        v = [(a, b) for s, a, b in zip(szenen, e[::2], e[1::2]) if s[0] == art]
+        v = [(a, b) for s, a, b in zip(szenen, e[::2], e[1::2]) if s[0] == art and s[3] in GEGNERSCHADEN]
         r = [a[1] for a, _ in v]
         print(f"{art:7}{min(r):.1f} bis {max(r):.1f}, {sum(r) / len(r):.1f},",
               f"{100 * min(a[0] for a, _ in v):.0f} bis {100 * max(a[0] for a, _ in v):.0f} %,",
               f"{100 * min(b[2] for _, b in v):.0f} bis {100 * max(b[2] for _, b in v):.0f} %")
+    print("\nIn Lebensgefahr, % der Figuren je Kampf: Gegner verteilt | alle auf den Schwächsten")
+    for art in KAEMPFE:
+        for schaden in (GEGNERSCHADEN, (GROSSER_ZAUBER,)):
+            v = [(a[3], b[3]) for s, a, b in zip(szenen, e[::2], e[1::2]) if s[0] == art and s[3] in schaden]
+            print(f"{art:7}Gegnerschaden {schaden}:", " | ".join(f"{100 * sum(x) / len(x):.1f}" for x in zip(*v)))
