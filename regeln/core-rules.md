@@ -169,6 +169,13 @@ Hier steht, wie Magie im Kampf wirkt. Für Nahkampf, Schusswaffen, Parade und R�
 
 **Wer trifft?** Der Angriff braucht mehr Erfolge als die Abwehr, mindestens aber so viele, wie er selbst verlangt. Bei Gleichstand ist er abgewehrt.
 
+**Zauber ohne Schaden** sind ein genauso guter Zug wie ein Angriff. Sag, was du tust, und die Spielleitung nennt wie immer die [nötigen Erfolge](#schwierigkeit):
+
+- **Betrifft der Zauber niemanden direkt,** zählt nur dein Wurf. Hast du genug Erfolge, gelingt er.
+- **Betrifft er jemanden,** darf sich die Person wehren wie gegen einen Angriff.
+
+**Beispiel.** Jonas verwandelt den Boden in Schlamm, das braucht 1 Erfolg. Ist der Gang leer, reicht der eine. Steht ein Schläger darauf, darf er wegspringen. Er würfelt 1 Erfolg, also braucht Jonas 2.
+
 **Womit wehrst du dich gegen Magie?** Es zählt, woher sie kommt:
 
 | Magie | Beispiele | Abwehr |
@@ -177,9 +184,11 @@ Hier steht, wie Magie im Kampf wirkt. Für Nahkampf, Schusswaffen, Parade und R�
 | von innen, in Körper, Geist, Aura oder Seele | Gedankenschrei, Krampf | **sich beherrschen** mit Willenskraft + [Selbstbeherrschung](fertigkeiten.md#körper-und-kampf) |
 
 - **Selbstbeherrschung ist eine Fertigkeit** und gibt dir die Würfel, dein Attribut Willenskraft ist die Schwelle. Wer sie nie gelernt hat, wehrt sich [ungelernt](#fertigkeiten).
-- **Schild:** Begabte können stattdessen einen [passenden Schild](fertigkeiten.md#für-alle-gilt) wirken. Er braucht freie [Magieströme](zaubern.md#magieströme).
+- **Mit Magie abwehren:** Begabte können stattdessen Kontrolle + eine [passende Disziplin](fertigkeiten.md#für-alle-gilt) würfeln, etwa um den Kiesel wegzulenken. Das bindet so viele [Magieströme](zaubern.md#magieströme), wie der Angriff Erfolge braucht, gegen Waffen 2.
+- **[Schild](#schild):** Wer ihn vorher hochzieht, bekommt weniger Schaden oder lässt eine Disziplin ganz abprallen.
 - **Mehrere Angriffe:** Du darfst jeden abwehren. Jede weitere Abwehr in der Runde hat 1 Würfel weniger als die davor, mindestens aber 1.
-- **[Eingriffe](fertigkeiten.md#eingriffe):** Hier würfelst du nicht mit Selbstbeherrschung. Dein Attribut Willenskraft nimmt dem Angreifer schon Würfel. Zusätzlich hilft nur ein passender Schild.
+- **[Andere schützen](#andere-schützen):** Wer schneller ist als der Angreifer, darf für jemand anderen abwehren.
+- **[Eingriffe](fertigkeiten.md#eingriffe):** Hier würfelst du nicht mit Selbstbeherrschung. Dein Attribut Willenskraft nimmt dem Angreifer schon Würfel. Zusätzlich hilft nur Magie: eine passende Abwehr oder ein [Schild](#schild).
 
 **NSC sind Figuren wie ihr.** Sie würfeln, wehren sich, haben Initiative und zaubern nach denselben Regeln. Die Spielleitung nutzt dafür eine [Kurzform](#nsc-in-kurzform).
 
@@ -199,6 +208,49 @@ Hier steht, wie Magie im Kampf wirkt. Für Nahkampf, Schusswaffen, Parade und R�
 **Beispiel.** Mina schleudert einen Felsbrocken auf einen Schläger. Er springt zur Seite und würfelt 1 Erfolg. Der Brocken verlangt 3, Mina würfelt 4. Das sind 6 + 1 = 7 Schaden. Mit einem Kiesel hätte sie 2 Erfolge gebraucht, 1 mehr als die Abwehr. Ihre 4 Erfolge hätten 2 + 2 = 4 Schaden gemacht.
 
 Das ist der ganze Kern. Wer mehr will, nimmt einzelne [optionale Kampfregeln](kampf-optionen.md) dazu.
+
+#### Schild
+
+Ein Schild steht, bevor der Angriff kommt. Du ziehst ihn in deinem Zug hoch und entscheidest dabei, ob er allgemein schützt oder auf eine Disziplin ausgerichtet ist:
+
+| | Allgemein | Ausgerichtet |
+| --- | --- | --- |
+| Wurf | Kontrolle + [Bannkunst](fertigkeiten.md#bannkunst) | Kontrolle + [Bannkunst](fertigkeiten.md#bannkunst) |
+| Voraussetzung | keine | die [passende Disziplin](fertigkeiten.md#für-alle-gilt) mindestens auf 2 |
+| Nötige Erfolge | 1 je Stufe, du wählst die Stufe vorher | 2 |
+| Magieströme, solange er steht | 1 je Stufe | 2 |
+| Wirkung | **Jeder Zauber, der dich trifft, wirkt je Stufe 1 Erfolg kleiner.** Das sind 2 Schaden weniger je Stufe. | Was diese Disziplin aufhalten kann, prallt ganz ab, egal wie groß. |
+| Hilft nicht gegen | alles ohne Magie, etwa Kugeln | alles andere |
+
+- **Zum Ausrichten reicht Stufe 2:** Du musst die Kraft kennen, die du aufhältst, aber nicht gut darin sein. Gewürfelt wird immer mit Bannkunst, auch wenn die andere Disziplin niedriger ist.
+- **Kein Schaden, kein Effekt:** Drückt der Schild den Schaden auf 0, kommt auch kein [Nebeneffekt](kampf-optionen.md#nebeneffekte) durch.
+- **Abwehren darfst du trotzdem.** Der allgemeine Schild hilft erst, wenn du getroffen wirst. Prallt etwas am ausgerichteten Schild ab, musst du dich nicht wehren.
+- **Der Wurf des Angreifers bleibt, wie er ist.** Der allgemeine Schild schwächt nur, was bei dir ankommt.
+- **[Eingriffe](fertigkeiten.md#eingriffe) werden genauso kleiner:** Ein Eingriff mit 3 Erfolgen schaltet dich aus. Mit Stufe 1 wirkt er wie einer mit 2 und betäubt dich nur, mit Stufe 2 stört er dich, mit Stufe 3 passiert nichts.
+- **Umstellen heißt neu hochziehen:** Das kostet wieder deinen Zug.
+- **Er schützt nur dich** und steht, bis du ihn loslässt oder kampfunfähig wirst.
+- **Um ihn herum geht es immer:** Er hält nur auf, was durch ihn hindurchmuss. Gegen Schlamm unter deinen Füßen oder Nebel vor deinen Augen hilft er nicht.
+
+So viel Schaden kommt durch einen allgemeinen Schild, ohne Extra-Erfolge:
+
+| Zauber | Ohne Schild | Stufe 1 | Stufe 2 | Stufe 3 |
+| --- | ---: | ---: | ---: | ---: |
+| Kiesel | 2 | 0 | 0 | 0 |
+| Stein | 4 | 2 | 0 | 0 |
+| Felsbrocken | 6 | 4 | 2 | 0 |
+
+**Beispiel.** Mina hat einen allgemeinen Schild der Stufe 1. Ein Kiesel trifft sie mit 2 Extra-Erfolgen, das wären 2 + 2 = 4 Schaden. Der Schild nimmt 2 weg, also verliert sie 2 Lebenspunkte. Hätte sie Telekinese mindestens auf 2 und den Schild darauf ausgerichtet, würde der Kiesel abprallen. Ein Blitz käme dort aber voll durch.
+
+#### Andere schützen
+
+Du kannst einen Angriff auf jemand anderen abwehren, wenn du ihn wahrnimmst und dein Weg dazu passt, etwa mit Magie oder indem du die Person wegziehst.
+
+- **Nur wer schneller ist:** Deine Initiative muss höher sein als die des Angreifers. Dich selbst darfst du immer verteidigen.
+- **Eine Abwehr pro Angriff:** Schützt du jemanden, wehrt sich das Ziel nicht selbst.
+- **Auch Dinge und Zauber:** Genauso fängst du einen Zauber ab, der niemanden direkt trifft. Schießt jemand einen Kiesel auf ein Glas, lenkst du ihn mit Telekinese ab.
+- **Es zählt als deine Abwehr:** Ob für dich oder für andere, jede weitere Abwehr in der Runde hat 1 Würfel weniger.
+
+**Beispiel.** Mina hat Initiative 12 und 5 Würfel. Ein Schläger mit Initiative 9 wirft einen Stein auf Jonas. Mina lenkt ihn mit Telekinese ab und würfelt 5 Würfel. Danach greift Viktor sie selbst an, und sie wehrt sich mit 4 Würfeln. Wirft jemand mit Initiative 14 auf Jonas, kommt sie zu spät, und er muss sich selbst wehren.
 
 #### Verletzung und Heilung
 
@@ -245,7 +297,14 @@ Weicht etwas ab, schreib es dazu: „4-5, Stärke 6“ hat 12 Lebenspunkte. Was 
 
 - **Normaler Kampf:** etwa 1 Punkt je Spielfigur. Er dauert meist 4 bis 5 Runden.
 - **Großer Kampf:** etwa 1,5 Punkte je Spielfigur. Er dauert meist 6 bis 8 Runden.
-- **Verteil die Angriffe.** Gehen alle Gegner auf dieselbe Figur, liegt sie oft schon in Runde 1.
+- **Alle auf einen:** Greifen alle Gegner dieselbe Figur an, nimm nur 1 Punkt je Spielfigur. Bei 1,5 Punkten fällt sonst etwa jedes dritte Mal schon in Runde 1 jemand, auch wenn sich die Gruppe [schützt](#andere-schützen). [Warum das so ist](../werkzeuge/wahrscheinlichkeiten.md#alle-auf-eine-figur)
+
+**Beispiel für 4 Spielfiguren.** Punkte zählen, wie stark die Gegner zusammen sind, nicht wie viele es sind:
+
+| Kampf | Punkte | Mögliche Gegner |
+| --- | ---: | --- |
+| normal | 4 × 1 = 4 | 4 Schläger, 2 Schläger + 1 Profi, 2 Profis oder 1 Schläger + 1 Meister |
+| groß | 4 × 1,5 = 6 | 6 Schläger, 2 Schläger + 2 Profis, 3 Profis oder 1 Schläger + 1 Profi + 1 Meister |
 
 Die Werte gelten für [Startfiguren](figuren.md#figur-bauen). Mehr dazu unter [Wahrscheinlichkeiten](../werkzeuge/wahrscheinlichkeiten.md#wie-lange-dauert-ein-kampf).
 
@@ -253,7 +312,7 @@ Die Werte gelten für [Startfiguren](figuren.md#figur-bauen). Mehr dazu unter [W
 
 - [Figuren](figuren.md): eine Figur bauen, steigern und XP erhalten.
 - [Zaubern](zaubern.md): Magieströme, Gespür, Eigenfeld und magischer Widerstand.
-- [Optionale Kampfregeln](kampf-optionen.md): dazwischengehen, parieren, helfen, Nebeneffekte.
+- [Optionale Kampfregeln](kampf-optionen.md): dazwischengehen, Nebeneffekte.
 - [Fertigkeiten](fertigkeiten.md): was jede Fertigkeit kann und wo sie aufhört.
 - [Schwierigkeiten](schwierigkeiten.md): Beispiele für 1 bis 8 Erfolge.
 - [Wahrscheinlichkeiten](../werkzeuge/wahrscheinlichkeiten.md): wie oft ein Wurf gelingt.

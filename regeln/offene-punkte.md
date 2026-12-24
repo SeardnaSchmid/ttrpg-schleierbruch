@@ -11,21 +11,19 @@ Was in den Regeln noch fehlt, unsicher oder ungeprüft ist. Ist ein Punkt geklä
 | Punkt | Art | Worum es geht |
 | --- | --- | --- |
 | [Normaler Kampf](core-rules.md#kampf) | Entscheiden | Für Nahkampf und Schusswaffen verweisen wir auf TNO. Dort gelten andere Würfel und andere Lebenspunkte, und die Balance ist fraglich. |
-| [Alle auf einen](core-rules.md#wie-viele-gegner) | Entscheiden | Greifen alle Gegner dieselbe Figur an, liegt sie oft schon in Runde 1. Bisher gibt es nur den Rat, Angriffe zu verteilen. |
+| [Schild](core-rules.md#schild) | Prüfen | Ist der ausgerichtete Schild für 2 Erfolge und 2 Magieströme zu mächtig? Kann die Gegnerseite nur eine Disziplin, macht er sie fast harmlos. Lohnt sich daneben der allgemeine mit 2 Schaden weniger je Stufe? |
 | [Rettung und Erste Hilfe](core-rules.md#verletzung-und-heilung) | Prüfen | Gelingt die Rettung meist rechtzeitig, und lohnt sich Erste Hilfe neben Vitalurgie? |
 | [Getroffen beim Zaubern](zaubern.md#magieströme) | Entscheiden | Bisher passiert nichts. Möglich wäre, dass Schaden kurz Magieströme bindet. |
 | [Eingriffe](fertigkeiten.md#eingriffe) | Prüfen | Sind Stören, Betäuben und Ausschalten neben normalen Angriffen gleich viel wert? |
 | [Dazwischengehen](kampf-optionen.md#dazwischengehen) | Prüfen | Wie stark ist eine hohe Initiative damit? |
-| [Parieren mit Magie](kampf-optionen.md#parieren-mit-magie) | Prüfen | Passen die Kosten in Magieströmen, oder verdrängt es das Ausweichen? |
-| [Andere schützen](kampf-optionen.md#andere-schützen) | Prüfen | Hilft es genug, wenn alle Gegner dieselbe Figur angreifen? |
+| [Mit Magie abwehren](core-rules.md#kampf) | Prüfen | Passen die Kosten in Magieströmen, oder verdrängt es das Ausweichen? |
 | [Nebeneffekte](kampf-optionen.md#nebeneffekte) | Prüfen | Alle Kosten sind geschätzt. Übelkeit und Umgelenkter Angriff wirken zu stark. |
 
 ## Würfel und Figuren
 
 | Punkt | Art | Worum es geht |
 | --- | --- | --- |
-| [Hohe Werte](core-rules.md#was-die-zahlen-bedeuten) | Prüfen | Ab etwa 8-8 gelingt fast alles. Bisher bremsen nur die XP-Kosten. |
-| [XP](figuren.md#xp-erhalten) | Prüfen | XP gibt es vor allem für misslungene Würfe. Wer gut ist, lernt deshalb kaum noch. |
+| [XP](figuren.md#xp-erhalten) | Prüfen | XP gibt es vor allem für misslungene Würfe. Wer gut ist, lernt deshalb kaum noch: Von 6-5 auf 6-8 braucht es ohne Ausbildung rund 1.900 Würfe, wenn meist 1 bis 2 Erfolge nötig sind, und rund 320, wenn es meist 2 bis 3 und manchmal 5 sind. Bis 8-8 sind es rund 34.000 oder 2.100. |
 | [Preis der Disziplinen](figuren.md#steigern) | Entscheiden | Telekinese hilft in viel mehr Lagen als etwa Sicherheitstechnik, kostet aber gleich viel. |
 | [Unterstützen](core-rules.md#unterstützen) | Prüfen | Dauert der zusätzliche Wurf am Tisch zu lange? |
 

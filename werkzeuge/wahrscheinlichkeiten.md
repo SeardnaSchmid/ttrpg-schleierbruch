@@ -70,13 +70,41 @@ Begabte Startfiguren gegen Gegner nach [Punkten](../regeln/core-rules.md#wie-vie
 
 Große Kämpfe sind ohne gute Ideen riskant.
 
+Diese Werte sind ohne [Andere schützen](../regeln/core-rules.md#andere-schützen) gerechnet.
+
+## Alle auf eine Figur
+
+**Kurz gesagt:** Nicht große Zauber sind das Problem, sondern gebündelte Angriffe in großen Kämpfen. Deshalb gilt der Rat [1 Punkt je Spielfigur](../regeln/core-rules.md#wie-viele-gegner), wenn alle auf einen gehen.
+
+Alle Gegner greifen die schwächste Figur an. Ein normaler Kampf hat etwa 1 Punkt je Spielfigur, ein großer 1,5. Mit Magie abzuwehren bindet hier vereinfacht immer 2 Magieströme, stehende [Schilde](../regeln/core-rules.md#schild) sind nicht gerechnet, und die Gegner schützen sich nicht.
+
+| Gruppe | Gegner | Sieg, normal | Sieg, groß | Ausfall in Runde 1, normal | Ausfall in Runde 1, groß |
+| --- | --- | ---: | ---: | ---: | ---: |
+| schützt sich nicht | 3 oder 4 Schaden je Treffer | 91 % | 32 % | 33 % | 67 % |
+| schützt sich | 3 oder 4 Schaden je Treffer | 96 % | 58 % | 13 % | 34 % |
+| schützt sich | wählen immer den besten Zauber | 96 % | 63 % | 14 % | 32 % |
+| schützt sich | wirken nur große Zauber | 99 % | 86 % | 4 % | 12 % |
+
+**Warum große Zauber nicht schlimmer sind:** Sie brauchen 3 Erfolge. Ein Schläger 4-3 schafft das nur zu 6 %, ein Profi 4-5 zu 32 %. Sie treffen also selten, dafür hart.
+
+**Warum es keine eigene Regel dagegen gibt:** Diese Änderungen sind für große Kämpfe durchgerechnet, mit 3 oder 4 Schaden je Treffer:
+
+| Änderung | Sieg | Ausfall in Runde 1 | Runden | Warum nicht |
+| --- | ---: | ---: | ---: | --- |
+| keine | 58 % | 34 % | 7,1 | |
+| Schützen geht auch, wenn man langsamer ist | 78 % | 18 % | 6,9 | Initiative zählt weniger |
+| Jeder weitere Angriff auf dasselbe Ziel hat 1 Würfel weniger | 59 % | 12 % | 9,2 | bremst auch die Gruppe, der Kampf dauert zu lange |
+| Weitere Abwehr kostet keine Würfel | 51 % | 29 % | 8,1 | hilft den Gegnern mehr als der Gruppe |
+
+**Schützen sich auch die Gegner,** sinken die Siege in großen Kämpfen von 58 auf 41 %. In normalen bleiben es 89 %.
+
 ## Wann wird es lebensgefährlich?
 
 Die Grenze von −5 in [Verletzung und Heilung](../regeln/core-rules.md#verletzung-und-heilung) hängt am Schaden, nicht an den Lebenspunkten:
 
 **Grenze = 1 − Schaden eines großen Zaubers.** Ein großer Zauber braucht 3 Erfolge und macht 6 Schaden, also 1 − 6 = −5.
 
-So oft gerät eine begabte Startfigur je Kampf in Lebensgefahr:
+So oft gerät eine begabte Startfigur je Kampf in Lebensgefahr. Die Zeile mit 6 Schaden ist der schlimmste Fall, denn dort macht jeder Treffer so viel:
 
 | Gegner machen je Treffer | Normaler Kampf | Großer Kampf | Normal, alle auf eine Figur |
 | --- | ---: | ---: | ---: |

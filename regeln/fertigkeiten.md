@@ -184,7 +184,9 @@ Ergänzt die [Core Rules](core-rules.md). Hier steht jede Fertigkeit, was sie ka
 - **Grundhandlungen** sind der Kern. Was sich logisch daraus ergibt, geht auch, die Beispiele sind nicht vollständig.
 - **Begabung:** Alle Gruppen außer Scientia sind Disziplinen und brauchen magische Begabung.
 - **Zuständig** ist die Disziplin der Hauptwirkung. Braucht ein Zauber zwei Disziplinen, zählt die niedrigere.
-- **Schilde** sind keine eigene Fertigkeit. Jede Disziplin schützt vor dem, was sie selbst kann. Gegen Kugeln hilft Telekinese, gegen Feuer Thermik, gegen Gedankenlesen Telepathie.
+- **Schutz:** Jede Disziplin hilft gegen das, was sie selbst kann. Gegen Kugeln hilft Telekinese, gegen Feuer Thermik, gegen Gedankenlesen Telepathie.
+  - **Spontan abwehren** kannst du [mit der Disziplin selbst](core-rules.md#kampf).
+  - **Einen [Schild](core-rules.md#schild)** ziehst du mit [Bannkunst](#bannkunst) hoch. Hast du die Disziplin mindestens auf 2, kannst du ihn auf sie ausrichten.
 
 ### Angriff und Eingriff
 
@@ -223,11 +225,11 @@ Links stehen Angriffe, rechts Eingriffe. **Gegen Eingriffe nimmt dir jeder Punkt
 - **Vorbereitet:** Alchemie und Runenkunst greifen mit Säure, Sprengtrank oder Runenfalle an.
 - **Kein Schaden:** Chronomantie ändert nur das Tempo, Bannkunst wirkt nur auf Magie.
 - **Nebeneffekte** wie Umwerfen oder Blenden gibt es als [optionale Regel](kampf-optionen.md#nebeneffekte).
-- **Abwehr:** Magischen Angriffen von außen kann man ausweichen. Telepathie, Vitalurgie, Auramantie und Spiriturgie greifen von innen an, dagegen würfelt man Willenskraft + [Selbstbeherrschung](#körper-und-kampf) oder wirkt einen passenden Schild. Mehr unter [Kampf](core-rules.md#kampf).
+- **Abwehr:** Magischen Angriffen von außen kann man ausweichen. Telepathie, Vitalurgie, Auramantie und Spiriturgie greifen von innen an, dagegen würfelt man Willenskraft + [Selbstbeherrschung](#körper-und-kampf) oder wehrt sich mit passender Magie. Mehr unter [Kampf](core-rules.md#kampf).
 
 #### Eingriffe
 
-Ein Eingriff macht keinen Schaden, er wirkt sofort. Außer dem Attribut Willenskraft hilft dem Ziel nur ein passender Schild, Selbstbeherrschung wird nicht gewürfelt.
+Ein Eingriff macht keinen Schaden, er wirkt sofort. Außer dem Attribut Willenskraft hilft dem Ziel nur eine passende magische Abwehr oder ein [Schild](core-rules.md#schild), Selbstbeherrschung wird nicht gewürfelt.
 
 | Erfolge | Wirkung | Was das heißt |
 | ---: | --- | --- |
@@ -243,7 +245,7 @@ Ein Eingriff macht keinen Schaden, er wirkt sofort. Außer dem Attribut Willensk
 #### Telekinese
 
 - **Grundhandlungen:** drücken, ziehen
-- **Daraus folgt:** drehen, festhalten, werfen, fliegen, Kugelschild
+- **Daraus folgt:** drehen, festhalten, werfen, fliegen, Kugeln ablenken
 - **Regeln und Grenzen:** Bewegt alles Stoffliche, auch Luft und Wasser, etwa als Windstoß oder Welle.
 - **Abgrenzung:** Bremst nur die Bewegung. Alles am Ziel bremst Chronomantie.
 
@@ -351,9 +353,9 @@ Textura heißt Gewebe. Raumfaltung und Chronomantie verformen das Gewebe der Wel
 #### Bannkunst
 
 - **Grundhandlungen:** Magiegefüge zerstören, unterdrücken
-- **Daraus folgt:** Fluch lösen, Zauber abwehren, magiefreier Raum
+- **Daraus folgt:** Fluch lösen, Zauber abwehren, Schild, magiefreier Raum
 - **Regeln und Grenzen:** Zerstört das Magiegefüge, also die Verbindung, über die Seele und Aura einen Zauber tragen. Seele und Aura bleiben heil.
-- **Abgrenzung:** Wirkt nur auf Magie, dafür auf jede Disziplin. Gegen Kugeln, Tiere oder gewöhnliches Feuer hilft sie nicht.
+- **Abgrenzung:** Wirkt nur auf Magie, dafür auf jede Disziplin. Gegen Kugeln, Tiere oder gewöhnliches Feuer hilft sie nicht, außer als ausgerichteter [Schild](core-rules.md#schild).
 
 ### Scientia: Wissen
 

@@ -3,8 +3,6 @@
 Der [Kampf in den Core Rules](core-rules.md#kampf) funktioniert ohne diese Regeln. Jede steht für sich. Nehmt eine nach der anderen dazu, wenn die Gruppe den Kern sicher beherrscht. Sie gelten dann auch für NSC.
 
 - [Dazwischengehen](#dazwischengehen): Schnelle unterbrechen Langsame
-- [Parieren mit Magie](#parieren-mit-magie): Angriffe ablenken statt ausweichen
-- [Andere schützen](#andere-schützen): für jemanden abwehren
 - [Nebeneffekte](#nebeneffekte): umwerfen, blenden, verwirren, mehrere je Disziplin
 
 ## Dazwischengehen
@@ -17,31 +15,16 @@ Ersetzt die Reihenfolge im Kern. Hohe Initiative heißt jetzt: Du kannst reagier
 
 **Beispiel.** Viktor zieht die Pistole. Mina ist schneller und war noch nicht dran. Sie zieht ihren Zug vor und reißt ihm die Waffe weg: Kontrolle + Telekinese, 2 Erfolge. Viktor hält fest und würfelt 2, also braucht sie 3. Gelingt es, muss er neu ansagen.
 
-## Parieren mit Magie
-
-Statt auszuweichen kannst du einen Angriff mit einer passenden Disziplin unschädlich machen. Du lenkst den Kiesel mit Telekinese ab, lässt den Feuerball mit Thermik verpuffen oder ziehst mit Transmutation eine Wand hoch.
-
-- **Wurf:** Kontrolle + Disziplin, sonst wie jede Abwehr.
-- **Magieströme:** so viele, wie der Angriff selbst Erfolge verlangt, gegen Waffen 2.
-
-## Andere schützen
-
-Du kannst einen Angriff auf jemand anderen abwehren, wenn du ihn wahrnimmst und dein Weg dazu passt, etwa mit Telekinese oder indem du die Person wegziehst.
-
-- **Nur wer schneller ist:** Deine Initiative muss höher sein als die des Angreifers. Dich selbst darfst du immer verteidigen.
-- **Eine Abwehr pro Angriff:** Schützt du jemanden, wehrt sich das Ziel nicht selbst.
-- **Es zählt als deine Abwehr:** Ob für dich oder für andere, jede weitere Abwehr in der Runde hat 1 Würfel weniger.
-
-**Beispiel.** Mina hat Initiative 12 und 5 Würfel. Ein Schläger mit Initiative 9 wirft einen Stein auf Jonas. Mina lenkt ihn mit 5 Würfeln ab. Danach greift Viktor sie selbst an, und sie wehrt sich mit 4 Würfeln. Wirft jemand mit Initiative 14 auf Jonas, kommt sie zu spät, und er muss sich selbst wehren.
-
 ## Nebeneffekte
 
 Trifft dein Angriffszauber mit [Extra-Erfolgen](core-rules.md#kampf), kannst du sie **statt für Schaden für einen Nebeneffekt** deiner Disziplin ausgeben. Such dir den aus, der zu deinem Zauber passt.
 
 - **Kosten:** 1 oder 2 Extra-Erfolge. Jeder davon macht dann keinen Schaden.
 - **Dauer:** bis zum Ende des nächsten Zugs des Ziels, wenn nichts anderes dabeisteht.
+- **Nur mit Schaden:** Drückt ein [Schild](core-rules.md#schild) den Schaden auf 0, gibt es auch keinen Nebeneffekt.
 - **Nur einer pro Angriff.** Derselbe Nebeneffekt zählt nicht mehrfach.
 - **Nur Beispiele:** Andere sind möglich, wenn sie etwa gleich stark sind.
+- **Ohne Angriff:** Willst du nur die Wirkung, ist das ein eigener [Zauber ohne Schaden](core-rules.md#kampf).
 
 ### Telekinese
 
@@ -99,7 +82,7 @@ Trifft dein Angriffszauber mit [Extra-Erfolgen](core-rules.md#kampf), kannst du 
 
 | Nebeneffekt | Kosten | Was er tut |
 | --- | :---: | --- |
-| Verwirrt | 1 | Es kann nicht [dazwischengehen](#dazwischengehen) und niemanden [schützen](#andere-schützen). |
+| Verwirrt | 1 | Es kann nicht [dazwischengehen](#dazwischengehen) und niemanden [schützen](core-rules.md#andere-schützen). |
 | Verraten | 1 | Du weißt, was es in seinem nächsten Zug vorhat. |
 
 Gedanken zu verändern ist kein Nebeneffekt, sondern ein [Eingriff](fertigkeiten.md#eingriffe). Du wirkst ihn als eigenen Zauber gegen die volle Willenskraft:
@@ -109,8 +92,6 @@ Gedanken zu verändern ist kein Nebeneffekt, sondern ein [Eingriff](fertigkeiten
 | Zögern | 1 | Ein eingepflanzter Gedanke bremst es: In der nächsten Runde handelt es als Letztes. |
 | Ziel vergessen | 2 | Es weiß nicht mehr, warum es kämpft, und verliert seinen nächsten Zug. |
 | Freund und Feind vertauscht | 2 | In seinem nächsten Zug hält es Verbündete für Gegner. |
-
-Verwirrt wirkt nur, wenn ihr mit einer der beiden genannten Regeln spielt.
 
 ### Technomantie
 
@@ -140,7 +121,7 @@ Verwirrt wirkt nur, wenn ihr mit einer der beiden genannten Regeln spielt.
 | Gezeichnet | 1 | Du spürst bis zum Ende des Tages, wo es ist. |
 | Teure Magie | 1 | Sein nächster Zauber bindet 1 Strom mehr. |
 | Offene Aura | 1 | Du spürst seine Gefühle und damit, wen es als Nächstes angreift. |
-| Schild bricht | 2 | Ein gehaltener Schild endet. |
+| Schild bricht | 2 | Ein [Schild](core-rules.md#schild) endet. |
 
 ### Spiriturgie
 
