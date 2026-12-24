@@ -59,6 +59,18 @@ Der [rollende Lieferwagen](../regeln/zaubern.md#beispiel-der-rollende-lieferwage
 
 [Startfiguren](../regeln/figuren.md#figur-bauen) haben höchstens Attribut 6 und Fertigkeit 4. Damit gelingen 3 Erfolge zu 68 %, 4 zu 34 % und 5 nur zu 8 %. Mehr ist allein nur mit günstigen Umständen oder Unterstützung möglich.
 
+## Wie lange dauert ein Kampf?
+
+Startfiguren gegen Gegner nach [Punkten](../regeln/core-rules.md#wie-viele-gegner). Gerechnet sind nur Angriff und Abwehr, ohne Ideen, Flucht oder Aufgabe. Die Gegner verteilen ihre Angriffe. Die Spannen reichen über Gruppen von 3 bis 5 Figuren und Gegner mit mittlerem oder schwerem Schaden.
+
+| Figuren kämpfen mit | Normaler Kampf | Großer Kampf |
+| --- | ---: | ---: |
+| Schlagstock oder Messer | 4,6 bis 5,2 Runden | 6,0 bis 7,8 Runden |
+| Magie | 4,1 bis 5,0 Runden | 4,8 bis 6,7 Runden |
+| Schusswaffen | 3,7 bis 4,1 Runden | 4,6 bis 6,1 Runden |
+
+Normale Kämpfe gewinnen die Figuren fast immer. Große Kämpfe gegen Schusswaffen gewinnen Magier ohne gute Ideen nur in 51 bis 82 % der Fälle.
+
 ## Werkzeuge
 
-Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py).
+Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py), die Kampfdauer [kampf.py](kampf.py).

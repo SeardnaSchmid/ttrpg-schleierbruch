@@ -131,7 +131,7 @@ Eine Szene ist entweder freies Spiel oder Kampf.
 | --- | --- | --- |
 | Wann | Normalfall: reden, suchen, planen, schleichen | sobald zählt, wer zuerst handelt |
 | Reihenfolge | keine, ihr sprecht euch ab | [Initiative](#kampf) |
-| Wie viel du tun kannst | was in die Zeit passt | 1 Aktion und 1 Reaktion pro Runde |
+| Wie viel du tun kannst | was in die Zeit passt | 1 Aktion pro Runde, dazu [Reaktionen](#kampf) |
 | Grenze für Magie | deine [Fäden](zaubern.md#fäden) | deine [Fäden](zaubern.md#fäden) |
 
 ### Freies Spiel
@@ -145,7 +145,7 @@ Ihr sagt, was ihr tut, und die Spielleitung beschreibt, was geschieht. Gewürfel
 3. **Dazwischengehen:** Wer schneller ist und noch nicht dran war, darf seinen Zug jetzt vorziehen. Danach sagt die unterbrochene Figur neu an.
 4. **Ausführen:** Geht niemand dazwischen, passiert es.
 
-**Aktion und Reaktion:** Pro Runde hast du 1 Aktion in deinem Zug und 1 Reaktion, wenn etwas geschieht. Beides geht mit oder ohne Magie. Mit Magie braucht es freie [Fäden](zaubern.md#fäden).
+**Aktion und Reaktion:** Pro Runde hast du 1 Aktion in deinem Zug. Dazu darfst du auf jeden Angriff einmal reagieren. Deine erste Reaktion in der Runde hat alle Würfel, jede weitere 1 weniger als die davor. Ein Würfel bleibt dir immer. Beides geht mit oder ohne Magie. Mit Magie braucht es freie [Fäden](zaubern.md#fäden).
 
 **Eine Reaktion wehrt nur ab oder verhindert, was gerade passiert. Angreifen kannst du damit nie.** Ohne Magie weichst du etwa mit Beweglichkeit + [Akrobatik](fertigkeiten.md#körper-und-kampf) aus.
 
@@ -153,9 +153,31 @@ Ihr sagt, was ihr tut, und die Spielleitung beschreibt, was geschieht. Gewürfel
 
 **Spielfigur gegen Spielfigur:** Beide würfeln, die meisten Erfolge gewinnen.
 
-**Schaden** ist fest: leicht 1, mittel 2, schwer 4. Er sammelt sich. Ist er höher als deine Stärke, bist du kampfunfähig.
+**Schaden:** Er sammelt sich. Ist er höher als deine Stärke + 2, bist du kampfunfähig.
+
+| Schaden | Womit |
+| ---: | --- |
+| 1 leicht | Faust, Tritt |
+| 2 mittel | Messer, Schlagstock, Zauber mit 1 oder 2 nötigen Erfolgen |
+| 3 schwer | Schusswaffe, Zauber ab 3 nötigen Erfolgen |
+
+**Guter Treffer:** Jeder Erfolg über den nötigen macht 1 Schaden mehr. Gegen Spielfiguren zählt, was du über den ersten Erfolg Vorsprung hinaus hast.
 
 **Beispiel.** Viktor zieht die Pistole. Er ist Profi, also braucht es 2 Erfolge. Minas Schild bindet 2 von 4 Fäden. Mit den beiden anderen reißt sie ihm die Waffe weg: Kontrolle + Telekinese. Ist Mina schneller als Viktor und war noch nicht dran, zieht sie dafür ihren Zug vor. Sonst bleibt ihr nur die Reaktion.
+
+#### Wie viele Gegner?
+
+| Gegner | Nötige Erfolge | Stärke | W10 + für Initiative | Punkte |
+| --- | ---: | ---: | ---: | ---: |
+| Schläger | 1 | 4 | 4 | 1 |
+| Profi | 2 | 5 | 5 | 2 |
+| Meister | 3 | 6 | 6 | 5 |
+
+- **Normaler Kampf:** etwa 1,5 Punkte je Spielfigur. Er dauert meist 4 bis 5 Runden.
+- **Großer Kampf:** etwa 2 Punkte je Spielfigur. Er dauert meist 6 bis 8 Runden.
+- **Verteil die Angriffe.** Gehen alle Gegner auf dieselbe Figur, liegt sie oft schon in Runde 1.
+
+Die Werte gelten für [Startfiguren](figuren.md#figur-bauen). Mehr dazu unter [Wahrscheinlichkeiten](../werkzeuge/wahrscheinlichkeiten.md#wie-lange-dauert-ein-kampf).
 
 ## Zum Nachschlagen
 
