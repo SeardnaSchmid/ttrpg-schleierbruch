@@ -32,7 +32,7 @@ Geld kommt durch die Löhne der 15.000 mundan Beschäftigten, durch Unternehmens
 
 ## Magie bei der Arbeit
 
-Kleine Betriebe bewegen mit Magie Lasten, sortieren Waren und reparieren Teile. Menschen ersetzt sie trotzdem nicht: Jede Person kann nur wenige Zauber zugleich halten, und verzauberte Geräte müssen gewartet werden.
+Kleine Betriebe bewegen mit Magie Lasten, sortieren Waren und reparieren Teile. Menschen ersetzt sie trotzdem nicht: Jede Person kann nur wenige Zauber zugleich halten, und verzauberte Geräte brauchen immer wieder neue [Kerne](kerne.md).
 
 ## Aurapraxen
 

@@ -12,6 +12,7 @@
 
 ## Geheimnisse
 
+- [Was hinter der Magie steckt](schleier.md): Seele, Aura, Kerne und woher die Ungeheuer kommen.
 - [Das Geheimnis von AEGIS](aegis.md): woher die Einsatzkräfte wirklich kommen.
 - [Was die Akademie verschweigt](akademie.md): die späte Entdeckung und die Berichte an das Ministerium.
 
