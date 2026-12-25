@@ -131,6 +131,7 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 
 - **Wesen binden:** Spiriturgie bindet keinen Zauber, sondern ein Wesen. Was bei der Rune die Gravur ist, ist hier der ausgehandelte Vertrag.
 - **Dauerhaft oder nur kurz:** Dauerhaft hält Gebundenes nur mit einem [Ritual](#lange-zauber).
+- **Kern:** Für eine dauerhafte Rune brauchst du einen [Kern](../welt/kerne.md). Wie stark er sein muss, sagt die Spielleitung.
 - **Ein Zauber pro Aura:** Eine Aura trägt nur einen Fluch oder Segen, egal ob kurz oder dauerhaft. Kommt ein zweiter dazu, würfeln beide Seiten wie bei [widersprüchlichen Zaubern](#widersprüchliche-zauber). Der stärkere bleibt, der andere endet.
 - **Segen** haben immer eine klare Wirkung. Allgemeines Glück, das nur Würfel verändert, gibt es nicht.
 - **Tattoos** sehen aus wie Runen, entstehen aber durch Auramantie. Auf Leder oder totem Holz reichen Runen.
@@ -143,7 +144,7 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 - **Dauer des Rituals:** Es dauert 1 Stunde je nötigem Erfolg. So lange bindet es seine [Magieströme](#magieströme), so viele wie es Erfolge braucht. Im Team teilt ihr sie frei auf, wie bei jedem Teamzauber.
 - **Länger als eine Szene:** Ohne gebundene Ströme hält ein Zauber nur so lange, wenn er [an ein Ding oder eine Aura gebunden](#magie-binden) ist. Was ein Zauber schon verändert hat, [bleibt](#einen-zauber-wirken) trotzdem.
 
-**Beispiel.** Drei Begabte wollen ein Haus vor Eindringlingen schützen, das braucht 5 Erfolge. Das Ritual dauert 5 Stunden, die 5 Ströme teilen sie sich auf. Weil sie den Schutz dabei mit Runen an die Haustür binden, bleibt er danach ohne sie bestehen.
+**Beispiel.** Drei Begabte wollen ein Haus vor Eindringlingen schützen, das braucht 5 Erfolge. Das Ritual dauert 5 Stunden, die 5 Ströme teilen sie sich auf. Weil sie den Schutz dabei mit Runen und einem Kern an die Haustür binden, bleibt er danach ohne sie bestehen.
 
 ## Zauber brechen
 
