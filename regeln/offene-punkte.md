@@ -30,9 +30,3 @@ Die Spalte „Empfehlung“ ist nur ein Vorschlag. Sie gilt erst, wenn sie in de
 | [XP](figuren.md#xp-erhalten) | Prüfen | XP gibt es vor allem für misslungene Würfe. Wer gut ist, lernt deshalb kaum noch: Von 6-5 auf 6-8 braucht es ohne Ausbildung rund 1.900 Würfe, wenn meist 1 bis 2 Erfolge nötig sind, und rund 320, wenn es meist 2 bis 3 und manchmal 5 sind. Bis 8-8 sind es rund 34.000 oder 2.100. | XP für misslungene Würfe beibehalten. Dazu gibt es am Ende jedes Abenteuers 3 XP für eine Fertigkeit, die man darin benutzt hat. So wachsen auch Könner, aber langsam. |
 | [Preis der Disziplinen](figuren.md#steigern) | Entscheiden | Telekinese hilft in viel mehr Lagen als etwa Sicherheitstechnik, kostet aber gleich viel. | Gleicher Preis für alles. Magieströme und Willenskraft bremsen die Disziplinen schon, und eine Kostentabelle je Fertigkeit wäre nur Buchhaltung. |
 | [Unterstützen](core-rules.md#unterstützen) | Prüfen | Dauert der zusätzliche Wurf am Tisch zu lange? | Den Wurf beibehalten, wenn viel auf dem Spiel steht. Bei Kleinigkeiten gibt passende Hilfe ohne Wurf 1 Würfel. |
-
-## Magie
-
-| Punkt | Art | Worum es geht | Empfehlung |
-| --- | --- | --- | --- |
-| [Telepathie](fertigkeiten.md#telepathie) und [Vitalurgie](fertigkeiten.md#vitalurgie) | Entscheiden | Beide können sehr viel. Wo liegen ihre Grenzen, und wie lange hält eine Veränderung? | Gelöschte Erinnerungen und Heilung bleiben. Eingepflanzte Gedanken, Gefühle und neue Körperformen halten nur, solange die Ströme gebunden sind. Dauerhaft geht das nur als Fluch oder Segen mit [Auramantie](fertigkeiten.md#auramantie). |

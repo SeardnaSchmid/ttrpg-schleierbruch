@@ -299,7 +299,7 @@ Ein Eingriff macht keinen Schaden, er wirkt sofort. Außer dem Attribut Willensk
 
 - **Grundhandlungen:** Gedanken lesen, Gedanken verändern
 - **Daraus folgt:** Lügen erkennen, Sprachen verstehen, beruhigen, vergessen lassen
-- **Regeln und Grenzen:** Überträgt Gedanken in beide Richtungen. Wer empfängt, liest. Wer sendet, spricht stumm oder verändert, was der andere denkt.
+- **Regeln und Grenzen:** Überträgt Gedanken in beide Richtungen. Wer empfängt, liest. Wer sendet, spricht stumm oder verändert, was der andere denkt. Wie lange das hält, steht unter [Geist und Körper verändern](zaubern.md#geist-und-körper-verändern).
 - **Abgrenzung:** Wirkt auf den Geist von Lebewesen, Technomantie auf Geräte, Daten und KI. Telepathie ändert, was jemand denkt, Spiriturgie, wer jemand ist.
 
 #### Technomantie
@@ -317,7 +317,7 @@ Vitalurgie wirkt auf den Körper, Spiriturgie auf die Seele, Auramantie auf die 
 
 - **Grundhandlungen:** heilen, Lebendes verändern
 - **Daraus folgt:** Gestalt wandeln, stärken, lähmen, Kiemen, Ranken wachsen lassen
-- **Regeln und Grenzen:** Wirkt auf alles Lebende, auch auf Pflanzen.
+- **Regeln und Grenzen:** Wirkt auf alles Lebende, auch auf Pflanzen. Heilung bleibt, andere Veränderungen [enden mit dem Zauber](zaubern.md#geist-und-körper-verändern).
 - **Abgrenzung:** Nur der Körper, nicht Aura oder Seele.
 
 #### Auramantie

@@ -10,6 +10,7 @@ Ergänzt die [Core Rules](core-rules.md). Was die einzelnen Disziplinen können,
 - [Magischer Widerstand](#magischer-widerstand): Lebewesen verändern
 - [Magie binden](#magie-binden): Runen, Segen und Flüche
 - [Lange Zauber](#lange-zauber): Rituale und Zauber, die bleiben
+- [Geist und Körper verändern](#geist-und-körper-verändern): was bleibt und was endet
 - [Zauber brechen](#zauber-brechen): fremde Magie lösen
 - [Widersprüchliche Zauber](#widersprüchliche-zauber): wenn zwei Zauber das Gegenteil wollen
 
@@ -27,7 +28,7 @@ Du [würfelst](core-rules.md#basics) wie immer, mit einem [magischen Wert](core-
 - **Vorteil:** Magie wirkt auf Abstand und ohne Werkzeug. Du musst das Ziel nur mit eigenen Sinnen wahrnehmen.
 - **Nachteil:** Niemand Uneingeweihtes darf sie sehen.
 - **Ungeschult:** Auch eine nie gelernte Disziplin kannst du versuchen, wie jede [ungelernte Fertigkeit](core-rules.md#fertigkeiten) mit halbem Wert. So geschieht der erste, spontane Zauber.
-- **Ende:** Was ein Zauber verändert hat, bleibt. Eine offene Tür bleibt offen, ein schwebender Koffer fällt.
+- **Ende:** Was ein Zauber verändert hat, bleibt. Eine offene Tür bleibt offen, ein schwebender Koffer fällt. Für Lebewesen gilt [Geist und Körper verändern](#geist-und-körper-verändern).
 
 ## Magieströme
 
@@ -145,6 +146,22 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 - **Länger als eine Szene:** Ohne gebundene Ströme hält ein Zauber nur so lange, wenn er [an ein Ding oder eine Aura gebunden](#magie-binden) ist. Was ein Zauber schon verändert hat, [bleibt](#einen-zauber-wirken) trotzdem.
 
 **Beispiel.** Drei Begabte wollen ein Haus vor Eindringlingen schützen, das braucht 5 Erfolge. Das Ritual dauert 5 Stunden, die 5 Ströme teilen sie sich auf. Weil sie den Schutz dabei mit Runen und einem Kern an die Haustür binden, bleibt er danach ohne sie bestehen.
+
+## Geist und Körper verändern
+
+Lebewesen kehren zu ihrer Natur zurück, sobald ein Zauber sie loslässt.
+
+| Was du tust | Wie lange es hält |
+| --- | --- |
+| heilen | bleibt |
+| Erinnerungen löschen | bleibt, die Lücke ist aber zu finden |
+| Gedanken oder Gefühle einpflanzen | solange du die [Ströme](#magieströme) gebunden hast |
+| den Körper verändern, etwa Kiemen oder ein anderes Gesicht | solange du die Ströme gebunden hast |
+
+- **Dauerhaft** verändern nur ein [Fluch oder Segen](#magie-binden) mit [Ritual](#lange-zauber).
+- **Im Kampf** wirken [Eingriffe](fertigkeiten.md#eingriffe) so lange, wie es dort steht. Dafür musst du keine Ströme halten.
+
+**Beispiel.** Mina redet einem Wachmann ein, sie sei seine Kollegin. Lässt sie den Zauber los, merkt er, dass er sie nicht kennt. Löscht sie ihm dagegen die letzte Minute, bleibt die Lücke.
 
 ## Zauber brechen
 
