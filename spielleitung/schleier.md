@@ -39,27 +39,25 @@ Die Regeln der Runenschmiede stimmen. Ihnen fehlt nur der Grund:
 | Federn fliegen, Horn schützt, Herz wärmt. | Das Stück Seele erinnert sich, wofür das Tier diesen Teil gebraucht hat. |
 | Ein Stab muss zu seinem Besitzer passen. | Zwei Seelen müssen miteinander auskommen. |
 | Ein Kern hält nur eine bestimmte Zeit. | Das Stück Seele kehrt langsam auf die andere Seite zurück. |
-| Nach einer festen Zahl von Schnitten droht das Schnittfieber. | Es ist keine Seuche. Aus dem Tier wird ein [Ungeheuer](#woher-die-ungeheuer-kommen). |
+| Nach einer festen Zahl von Schnitten droht das Schnittfieber. | Es ist keine Krankheit. Aus dem Tier wird ein [Ungeheuer](#woher-die-ungeheuer-kommen). |
 
 ## Woher die Ungeheuer kommen
 
-Mit jedem Schnitt wird die Aura des Tieres dünner. Schneidet man einmal zu oft, kommt etwas von der anderen Seite herein. Es sieht noch aus wie das Tier, ist es aber nicht mehr.
-
-Die Farmen halten das für eine Krankheit, das [Schnittfieber](../welt/kerne.md#die-farmen):
+Offiziell gibt es nur eine Seuche, das [Schnittfieber](../welt/kerne.md#das-schnittfieber). Einen Erreger wird aber niemand finden, denn es ist keine Krankheit:
 
 | Phase | Was die Farmen sehen | Was wirklich geschieht |
 | --- | --- | --- |
-| 1 | Das Tier ist müde. | Ihm fehlt Seele und damit Kraft. |
-| 2 | Es ist unruhig und scheut vor leeren Ecken. | Seine Aura ist so dünn, dass es die andere Seite wahrnimmt. |
-| 3 | Es ist ruhig und frisst wieder. | Etwas anderes ist eingezogen. |
+| 1 | Das Tier ist schwach. | Ihm fehlt Seele, und seine Aura wird mit jedem Schnitt dünner. |
+| 2 | Es ist plötzlich wieder fit. | Etwas von der anderen Seite ist eingezogen. |
+| 3 | Es greift alles an, und die Nachbartiere kränkeln. | Das Ungeheuer zeigt sich. Was von drüben kommt, greift auf Tiere über, deren Aura auch schon dünn ist. |
 
-Sie schlachten also aus gutem Grund, halten es nur für das Falsche. Wer Geld sparen will oder sich über die Genesung freut, behält ein Ungeheuer im Stall. Solche Ausbrüche werden vertuscht.
+Die Seuchenverordnung wirkt trotzdem. Wer rechtzeitig schlachtet, verhindert, dass ein Ungeheuer entsteht. Alle Beteiligten handeln vernünftig und bekämpfen nur das Falsche.
 
 ## Am Tisch
 
 Verrate nichts davon direkt, die Gruppe soll es sich selbst zusammensetzen. Mögliche Spuren:
 
 - Ein neuer Farmer erzählt stolz, dass sein krankes Tier endlich wieder frisst.
-- Eine Farm am Stadtrand hat ihre Tiere zu lange behalten.
-- Tiere mit vielen Schnitten starren alle auf dieselbe leere Stelle.
-- In einer alten Vorschrift ist die Begründung für das Schlachten geschwärzt.
+- Eine Farm am Stadtrand hat einen Ausbruch nicht gemeldet, um ihre Herde zu retten.
+- Das Schnittfieber trifft nie Tiere ohne Schnitte, auch wenn sie daneben stehen.
+- In einem alten Untersuchungsbericht ist die Stelle geschwärzt, an der der Erreger stehen müsste.

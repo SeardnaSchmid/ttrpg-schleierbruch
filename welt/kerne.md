@@ -17,14 +17,25 @@ Nur **warum** das alles so ist, weiß niemand sicher. Auch Stahl wurde geschmied
 
 ## Die Farmen
 
-Kerne kommen heute fast nur noch von Farmen. Dort werden magische Tiere gezüchtet, und mehrmals in ihrem Leben schneidet man ihnen Teile heraus. Nach einer festen Zahl von Schnitten wird geschlachtet.
+Kerne kommen heute fast nur noch von Farmen. Dort werden magische Tiere gezüchtet, und mehrmals in ihrem Leben schneidet man ihnen Teile heraus. Jeder Schnitt schwächt das Tier.
 
-Die Zahl steht in der Vorschrift und soll vor dem **Schnittfieber** schützen, einer Seuche, die nur Tiere mit vielen Schnitten trifft. Ihren Verlauf kennt jeder auf den Farmen:
+## Das Schnittfieber
 
-1. **Müde:** Das Tier frisst schlecht und schläft viel.
-2. **Unruhig:** Es schläft gar nicht mehr und scheut vor leeren Ecken. Die Herde meidet es.
-3. **Ruhig:** Plötzlich wirkt es gesund und frisst wieder. Spätestens jetzt wird es geschlachtet. Das lernt jeder Lehrling am ersten Tag.
+Tiere mit vielen Schnitten können an einer gefürchteten Seuche erkranken. Ihr Verlauf ist gut bekannt:
 
-Einen Erreger hat noch niemand gefunden.
+1. **Schwach:** Das Tier frisst schlecht und schläft viel.
+2. **Plötzlich fit:** Es frisst wieder und wirkt gesünder als zuvor.
+3. **Rasend:** Wenige Tage später greift es alles an, was sich bewegt. Kurz darauf kränkeln auch die Tiere neben ihm.
+
+Ganze Farmen sind so schon untergegangen. Deshalb gibt es eine **Seuchenverordnung:**
+
+- Nach einer festen Zahl von Schnitten wird geschlachtet, bevor die Seuche ausbrechen kann.
+- Erholt sich ein geschwächtes Tier plötzlich, wird es sofort getötet.
+- Bricht die Seuche trotzdem aus, wird die ganze Herde getötet.
+- Kontrolleure prüfen die Farmen regelmäßig.
+
+Den Erreger sucht die Forschung bis heute.
+
+## Im Laden
 
 Die meisten Begabten denken darüber so wenig nach wie andere Leute über ihr Schnitzel. Im Laden liegt der Kern sauber verpackt, und vom Tier steht nichts auf der Schachtel.
