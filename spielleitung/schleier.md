@@ -39,18 +39,27 @@ Die Regeln der Runenschmiede stimmen. Ihnen fehlt nur der Grund:
 | Federn fliegen, Horn schützt, Herz wärmt. | Das Stück Seele erinnert sich, wofür das Tier diesen Teil gebraucht hat. |
 | Ein Stab muss zu seinem Besitzer passen. | Zwei Seelen müssen miteinander auskommen. |
 | Ein Kern hält nur eine bestimmte Zeit. | Das Stück Seele kehrt langsam auf die andere Seite zurück. |
-| Nach einer festen Zahl von Schnitten wird geschlachtet. | Danach wird aus dem Tier ein Ungeheuer. |
+| Nach einer festen Zahl von Schnitten droht das Schnittfieber. | Es ist keine Seuche. Aus dem Tier wird ein [Ungeheuer](#woher-die-ungeheuer-kommen). |
 
 ## Woher die Ungeheuer kommen
 
 Mit jedem Schnitt wird die Aura des Tieres dünner. Schneidet man einmal zu oft, kommt etwas von der anderen Seite herein. Es sieht noch aus wie das Tier, ist es aber nicht mehr.
 
-Die Vorschrift, nach einer festen Zahl von Schnitten zu schlachten, verhindert genau das. Den Grund dafür kennt auf den Farmen niemand mehr. Wer Geld sparen will und ein Tier länger behält, züchtet deshalb ahnungslos ein Ungeheuer. Solche Ausbrüche werden vertuscht.
+Die Farmen halten das für eine Krankheit, das [Schnittfieber](../welt/kerne.md#die-farmen):
+
+| Phase | Was die Farmen sehen | Was wirklich geschieht |
+| --- | --- | --- |
+| 1 | Das Tier ist müde. | Ihm fehlt Seele und damit Kraft. |
+| 2 | Es ist unruhig und scheut vor leeren Ecken. | Seine Aura ist so dünn, dass es die andere Seite wahrnimmt. |
+| 3 | Es ist ruhig und frisst wieder. | Etwas anderes ist eingezogen. |
+
+Sie schlachten also aus gutem Grund, halten es nur für das Falsche. Wer Geld sparen will oder sich über die Genesung freut, behält ein Ungeheuer im Stall. Solche Ausbrüche werden vertuscht.
 
 ## Am Tisch
 
 Verrate nichts davon direkt, die Gruppe soll es sich selbst zusammensetzen. Mögliche Spuren:
 
+- Ein neuer Farmer erzählt stolz, dass sein krankes Tier endlich wieder frisst.
 - Eine Farm am Stadtrand hat ihre Tiere zu lange behalten.
 - Tiere mit vielen Schnitten starren alle auf dieselbe leere Stelle.
 - In einer alten Vorschrift ist die Begründung für das Schlachten geschwärzt.

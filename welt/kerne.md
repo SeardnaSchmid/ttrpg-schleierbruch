@@ -19,6 +19,12 @@ Nur **warum** das alles so ist, weiß niemand sicher. Auch Stahl wurde geschmied
 
 Kerne kommen heute fast nur noch von Farmen. Dort werden magische Tiere gezüchtet, und mehrmals in ihrem Leben schneidet man ihnen Teile heraus. Nach einer festen Zahl von Schnitten wird geschlachtet.
 
-Warum gerade nach dieser Zahl, kann auf den Farmen niemand sagen. Es steht in der Vorschrift, und schon die Eltern haben es so gemacht.
+Die Zahl steht in der Vorschrift und soll vor dem **Schnittfieber** schützen, einer Seuche, die nur Tiere mit vielen Schnitten trifft. Ihren Verlauf kennt jeder auf den Farmen:
+
+1. **Müde:** Das Tier frisst schlecht und schläft viel.
+2. **Unruhig:** Es schläft gar nicht mehr und scheut vor leeren Ecken. Die Herde meidet es.
+3. **Ruhig:** Plötzlich wirkt es gesund und frisst wieder. Spätestens jetzt wird es geschlachtet. Das lernt jeder Lehrling am ersten Tag.
+
+Einen Erreger hat noch niemand gefunden.
 
 Die meisten Begabten denken darüber so wenig nach wie andere Leute über ihr Schnitzel. Im Laden liegt der Kern sauber verpackt, und vom Tier steht nichts auf der Schachtel.
