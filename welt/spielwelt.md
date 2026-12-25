@@ -18,7 +18,7 @@ Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieh
 ## Magie
 
 - [Magie in der Welt](magie.md): Namen, Spezialisten, Verwandeltes und verbotene Forschung.
-- [Kerne und Farmen](kerne.md): wie Begabte verzauberte Dinge bauen und woher das Material kommt.
+- [Kerne und ihre Herkunft](kerne.md): wie Begabte verzauberte Dinge bauen und woher das Material kommt.
 
 ## Gesellschaft
 
