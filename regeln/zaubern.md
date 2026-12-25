@@ -130,6 +130,7 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 | Auramantie und Vitalurgie | Der Werwolf-Fluch. |
 
 - **Wesen binden:** Spiriturgie bindet keinen Zauber, sondern ein Wesen. Was bei der Rune die Gravur ist, ist hier der ausgehandelte Vertrag.
+- **Dauerhaft oder nur kurz:** Dauerhaft hält Gebundenes nur mit einem [Ritual](#lange-zauber).
 - **Ein Zauber pro Aura:** Eine Aura trägt nur einen gebundenen Zauber. Ein Fluch blockiert damit den Platz für einen Segen.
 - **Segen** haben immer eine klare Wirkung. Allgemeines Glück, das nur Würfel verändert, gibt es nicht.
 - **Tattoos** sehen aus wie Runen, entstehen aber durch Auramantie. Auf Leder oder totem Holz reichen Runen.
@@ -137,10 +138,12 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 
 ## Lange Zauber
 
-- **Ritual:** Es dauert 1 Stunde je nötigem Erfolg. So lange bindet es seine [Magieströme](#magieströme), so viele wie es Erfolge braucht. Im Team teilt ihr sie frei auf, wie bei jedem Teamzauber.
+- **Dauerhaft nur mit Ritual:** Soll ein Zauber ohne dich weiterbestehen, als Rune, Segen oder Fluch, brauchst du ein Ritual.
+- **Fluch oder Segen ohne Ritual:** Das geht sofort, auch im Kampf. Er hält, solange du seine [Ströme](#magieströme) gebunden hast, höchstens bis zum Ende der Szene.
+- **Dauer des Rituals:** Es dauert 1 Stunde je nötigem Erfolg. So lange bindet es seine [Magieströme](#magieströme), so viele wie es Erfolge braucht. Im Team teilt ihr sie frei auf, wie bei jedem Teamzauber.
 - **Länger als eine Szene:** Ohne gebundene Ströme hält ein Zauber nur so lange, wenn er [an ein Ding oder eine Aura gebunden](#magie-binden) ist. Was ein Zauber schon verändert hat, [bleibt](#einen-zauber-wirken) trotzdem.
 
-**Beispiel.** Drei Begabte wollen ein Haus vor Eindringlingen schützen, das braucht 5 Erfolge. Das Ritual dauert 5 Stunden, die 5 Ströme teilen sie sich auf. Damit der Schutz danach bleibt, binden sie ihn mit Runen an die Haustür.
+**Beispiel.** Drei Begabte wollen ein Haus vor Eindringlingen schützen, das braucht 5 Erfolge. Das Ritual dauert 5 Stunden, die 5 Ströme teilen sie sich auf. Weil sie den Schutz dabei mit Runen an die Haustür binden, bleibt er danach ohne sie bestehen.
 
 ## Zauber brechen
 
