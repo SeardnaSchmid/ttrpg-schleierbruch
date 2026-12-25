@@ -34,6 +34,10 @@ Geld kommt durch die Löhne der 15.000 mundan Beschäftigten, durch Unternehmens
 
 Kleine Betriebe bewegen mit Magie Lasten, sortieren Waren und reparieren Teile. Menschen ersetzt sie trotzdem nicht: Jede Person kann nur wenige Zauber zugleich halten, und verzauberte Geräte müssen gewartet werden.
 
+## Aurapraxen
+
+Wer einen dauerhaften Fluch trägt, geht in eine Aurapraxis. Dort wird die Aura untersucht und der Fluch gelöst. Dieselben Praxen verkaufen auch Segen. Weil eine Aura nur einen Fluch oder Segen trägt, wird ein alter erst entfernt, bevor ein neuer dazukommt.
+
 ## Sicherheit und Justiz
 
 | Aufgabe | Stellen |

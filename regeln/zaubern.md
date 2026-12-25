@@ -131,7 +131,7 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 
 - **Wesen binden:** Spiriturgie bindet keinen Zauber, sondern ein Wesen. Was bei der Rune die Gravur ist, ist hier der ausgehandelte Vertrag.
 - **Dauerhaft oder nur kurz:** Dauerhaft hält Gebundenes nur mit einem [Ritual](#lange-zauber).
-- **Ein Zauber pro Aura:** Eine Aura trägt nur einen gebundenen Zauber. Ein Fluch blockiert damit den Platz für einen Segen.
+- **Ein Zauber pro Aura:** Eine Aura trägt nur einen Fluch oder Segen, egal ob kurz oder dauerhaft. Kommt ein zweiter dazu, würfeln beide Seiten wie bei [widersprüchlichen Zaubern](#widersprüchliche-zauber). Der stärkere bleibt, der andere endet.
 - **Segen** haben immer eine klare Wirkung. Allgemeines Glück, das nur Würfel verändert, gibt es nicht.
 - **Tattoos** sehen aus wie Runen, entstehen aber durch Auramantie. Auf Leder oder totem Holz reichen Runen.
 - **Pflanzen** haben auch Seele und Aura, sie sind nur einfacher gestrickt. Ein Wächterbaum ist deshalb gesegnet und trägt keine Runen.
