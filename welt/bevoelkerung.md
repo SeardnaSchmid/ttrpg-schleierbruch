@@ -24,7 +24,7 @@ Mitgezählt sind auch Kinder und noch unentdeckte Begabte. Keine Behörde kennt 
 | Zehn Gemeinden zu je 1.500 | 15.000 |
 | Verstreut im ganzen Land | 33.000 |
 
-Die Hauptstadt bündelt Ministerium, Universität, Spezialklinik und Handel. Wer verstreut lebt, trifft selten andere Begabte: Auf eine gewöhnliche Stadt mit 100.000 Einwohnern kommen nur etwa 100. Für diese Familien entscheiden Verkehrswege darüber, ob sie am Gemeinschaftsleben teilnehmen können.
+Eine der zehn Gemeinden ist das [Faltviertel](faltviertel.md) in Berlin. Die Hauptstadt bündelt Ministerium, Universität, Spezialklinik und Handel. Wer verstreut lebt, trifft selten andere Begabte: Auf eine gewöhnliche Stadt mit 100.000 Einwohnern kommen nur etwa 100. Für diese Familien entscheiden Verkehrswege darüber, ob sie am Gemeinschaftsleben teilnehmen können.
 
 ## Schulen und Akademie
 

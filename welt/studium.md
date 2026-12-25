@@ -34,7 +34,7 @@ Wer die Zwischenprüfung besteht, wählt ein Hauptfach und jedes Semester zwei M
 | Textura | [Raumfaltung, Bannkunst](../regeln/fertigkeiten.md#textura-raum-zeit-und-magie) | kleine Kurse, hohe Durchfallquote |
 | Scientia | [Wesenkunde, Pflanzenkunde, Magiekunde](../regeln/fertigkeiten.md#scientia-wissen) | Exkursionen, Gummistiefel, Bissspuren |
 
-**Für alle offen** sind Geschichte der Magie, Astronomie und Muggelkunde. In Muggelkunde lehren auch Neulinge, denn sie kennen die mundane Technik am besten.
+**Für alle offen** sind Geschichte der Magie, Astronomie und das Fach Mundane Welt. Dort lehren auch Neulinge, denn sie kennen die mundane Technik am besten.
 
 **Ethikschein:** Telepathie, Vitalurgie, Auramantie und Spiriturgie greifen in andere Menschen ein. Geübt wird nur an Freiwilligen, und vorher ist der Ethikschein Pflicht. Das gilt auch für das Wahlfach im ersten Semester.
 
@@ -44,7 +44,7 @@ Wer die Zwischenprüfung besteht, wählt ein Hauptfach und jedes Semester zwei M
 
 1. **Kurse:** neue Techniken, viel Ausprobieren.
 2. **Prüfungen:** praktisch, oft in kleinen Gruppen. Wer durchfällt, wiederholt im nächsten Semester.
-3. **Semesterferien:** Die Türen bleiben zu. Zeit für Arbeit, Familie, Nebenjobs und alles, was liegen geblieben ist.
+3. **Semesterferien:** Der Campus schließt, alle fahren nach Hause. Zeit für Familie, Freunde, Nebenjobs und die Frage, was man im Kulturmanagement eigentlich macht.
 
 ## Master
 

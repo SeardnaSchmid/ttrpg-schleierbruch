@@ -1,6 +1,6 @@
 # Schleierbruch
 
-Schleierbruch ist ein Urban-Fantasy-Rollenspiel für Pen & Paper. Ihr spielt Erwachsene, deren magische Begabung erst jetzt erwacht, und führt ein Doppelleben zwischen Alltag und Akademie.
+Schleierbruch ist ein Urban-Fantasy-Rollenspiel für Pen & Paper. Ihr spielt Erwachsene, deren magische Begabung erst jetzt erwacht, und studiert auf einem verborgenen Campus, von dem zu Hause niemand etwas wissen darf.
 
 ## Einstieg
 

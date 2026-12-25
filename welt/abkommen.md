@@ -45,6 +45,6 @@ Eine gemeinsame Untersuchungsstelle trennt Gefahrenabwehr und Schuldfrage. Beide
 
 ## Was das für euch bedeutet
 
-Nach dem Vorfall am Bahnhof erhält Mina eine Bescheinigung, mit der sie ihre Schicht versäumen darf, ohne den Grund offenzulegen. Eine Kollegin wurde verletzt und braucht einen Unfallbericht. Die magische Aufsicht verlangt Geheimhaltung. Die Versicherung verlangt eine überprüfbare Aussage. Wer darf erfahren, was die Kollegin gesehen hat? Wer vertritt sie, wenn sie einer Erinnerungsbereinigung widerspricht?
+Nach dem Vorfall am Bahnhof erhält Mina eine Bescheinigung, mit der sie ihre Stelle für das Studium ruhen lassen darf, ohne den Grund offenzulegen. Eine Kollegin wurde verletzt und braucht einen Unfallbericht. Die magische Aufsicht verlangt Geheimhaltung. Die Versicherung verlangt eine überprüfbare Aussage. Wer darf erfahren, was die Kollegin gesehen hat? Wer vertritt sie, wenn sie einer Erinnerungsbereinigung widerspricht?
 
 So erleben [Spätentdeckte](spaetentdeckte.md) von Anfang an beide Seiten des Abkommens. Dieselbe Regel, die Minas Arbeitsplatz schützt, kann es ihrer Kollegin erschweren, einen Anspruch durchzusetzen.

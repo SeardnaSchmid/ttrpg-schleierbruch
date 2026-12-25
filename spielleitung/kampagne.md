@@ -5,11 +5,11 @@ Wie aus dem [Studium](../welt/studium.md) eine Kampagne wird. Die Kosten der Stu
 ## Der Abend
 
 1. **Unterricht.** Die Lehrkraft zeigt eine Wirkung. Die Gruppe probiert sofort herum.
-2. **Alltag.** Job, Familie oder Freunde wollen etwas. Magie würde helfen, darf aber nicht auffallen.
+2. **Campusleben.** Mitbewohner, Lehrkräfte oder Nachbarn im [Faltviertel](../welt/faltviertel.md) wollen etwas. Oder die mundane Welt kommt dazwischen: Ein Anruf, ein Besuch oder eine Begegnung vor der Einfahrt bringt die [Tarnung](../welt/uebergangsakademie.md#die-tarnung) in Gefahr.
 3. **Auftrag.** Ein Problem mit mehreren Lösungen.
 4. **Nachspiel.** Jede Figur notiert eine **Entdeckung**, also eine Anwendung, die ihr niemand gezeigt hat, und eine **offene Rechnung**, also eine Person oder Pflicht, die zu kurz kam.
 
-Der nächste Unterricht baut auf einer Entdeckung auf, der nächste Alltag auf einer offenen Rechnung. Geht ein Abenteuer über mehrere Abende, verteilen sich die Schritte.
+Der nächste Unterricht baut auf einer Entdeckung auf, das nächste Campusleben auf einer offenen Rechnung. Geht ein Abenteuer über mehrere Abende, verteilen sich die Schritte.
 
 ## Das Semester
 
@@ -17,7 +17,7 @@ Ein Semester besteht aus etwa drei Abenteuern. Ein Abenteuer dauert so lange, wi
 
 1. **Kurse, zwei Abenteuer.** Jede Figur sagt zu Beginn, was sie lernen will. Daraus entstehen Unterricht und Aufträge.
 2. **Prüfung, das dritte Abenteuer.** Sie ist ein Auftrag mit mehreren Lösungen, kein einzelner Wurf. Wer durchfällt, spielt normal weiter und hat eine offene Rechnung.
-3. **Ferien, ein Zeitsprung.** Jede Figur erzählt kurz, was in ihrem Alltag passiert ist. Wird es dort spannend, spielt ihr es als eigenes Abenteuer aus.
+3. **Ferien, ein Zeitsprung.** Jede Figur erzählt kurz, was zu Hause passiert ist. Wird es dort spannend, spielt ihr es als eigenes Abenteuer aus.
 
 **Ein Rätsel pro Studienjahr** verbindet die Abenteuer. Jedes liefert eine Spur, die Prüfung am Jahresende bringt die Auflösung.
 

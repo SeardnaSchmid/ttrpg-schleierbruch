@@ -40,7 +40,7 @@ Kleine Betriebe bewegen mit Magie Lasten, sortieren Waren und reparieren Teile. 
 | --- | ---: |
 | Magische Polizei | 500 |
 | Justiz und Vollzug | 250 |
-| Ermittler und Auroren | 180 |
+| Magische Ermittler | 180 |
 | Geheimhaltung und Aufklärung | 150 |
 | Artefakt- und Gefahrenabwehr | 150 |
 | Ausbildung und Verwaltung | 150 |

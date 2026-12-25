@@ -12,4 +12,4 @@ Der erste Abend für die [Spätentdeckten](../../welt/spaetentdeckte.md). Die Gr
 ## Danach
 
 - **Im Unterricht:** Die Figur mit der Kiste schafft gerade einmal eine Münze. Weiter geht es mit den [ersten Unterrichtsstunden](../kampagne.md#die-ersten-unterrichtsstunden).
-- **Bei der Arbeit:** Eine Kollegin fragt, wie die Kiste mitten im Fall stehen bleiben konnte.
+- **Beim Abschied:** Eine Kollegin fragt, warum die Figur so plötzlich nach Berlin zieht und wie die Kiste mitten im Fall stehen bleiben konnte.
