@@ -100,17 +100,35 @@ Alle Gegner greifen die schwächste Figur an. Ein normaler Kampf hat etwa 1 Punk
 
 ## Schild gegen Waffen
 
-Ein Magier mit 9 Lebenspunkten, 5 Würfeln und Schwelle 5 gegen einen Profi 4-5 mit 10 Lebenspunkten. Beide stehen von Anfang an in Reichweite, ohne Deckung, Rüstung oder Flucht. Der Schild hat Stufe 2 oder ist auf Telekinese ausgerichtet, der Magier hat Willenskraft 4 und Selbstbeherrschung 3. So oft gewinnt der Magier:
+Gleich erfahrene Figuren im Duell, in Reichweite beider: alle Attribute 4, Hauptfertigkeit 5, Ausweichen und Selbstbeherrschung 3, Bannkunst 4, 10 Lebenspunkte. So oft gewinnt der Magier:
 
-| Magier | Pistole | Messer | Schwert |
-| --- | ---: | ---: | ---: |
-| zaubert ohne Schild | 73 % | 94 % | 74 % |
-| allgemeiner Schild, dann Zauber | 87 % | 62 % | 28 % |
-| ausgerichteter Schild, dann Zauber | 98 % | 62 % | 28 % |
-| ausgerichteter Schild, dann eigene Pistole (3 Würfel, Schwelle 4) | 99 % | 41 % | 19 % |
+| Magier | gegen Schwert | gegen Pistole |
+| --- | ---: | ---: |
+| Telekinese ohne Schild | 64 % | 67 % |
+| Telekinese mit [Schild](../regeln/core-rules.md#schild) | 64 % | 89 % |
+| Thermik ohne Schild | 38 % | 40 % |
+| Thermik mit Schild | 43 % | 55 % |
 
-- **Gegen Schützen** entscheidet der Schild das Duell.
-- **Gegen Nahkampf** schadet er: Er kostet einen Zug und 2 Magieströme und hält nichts auf. Wer schlau ist, lässt ihn los.
+Gegen Schützen lohnt sich der Schild deutlich, gegen Nahkampf kaum. Telekinese ist stärker, weil sie auch Waffen abwehrt.
+
+## Gruppen im Vergleich
+
+Vier gegen vier, alle gleich erfahren wie oben, gegen zwei Figuren mit Schwert und zwei mit Pistole. Bei „fern“ verliert der Nahkampf den ersten Zug mit Hinlaufen. So oft gewinnt die Gruppe:
+
+| Gruppe | nah | fern |
+| --- | ---: | ---: |
+| vier mit Schwert | 64 % | 44 % |
+| vier mit Pistole | 26 % | 48 % |
+| zwei Schwert, zwei Pistole, alle mit Schutzweste | 80 % | 81 % |
+| vier verschiedene Magier | 55 % | 67 % |
+| vier verschiedene Magier, drei davon mit Schild | 26 % | 42 % |
+| Schwert, Pistole, Telekinese und Heilung | 64 % | 74 % |
+
+- **Gemischte Gruppen** aus Waffen und Magie sind am besten.
+- **Schilde für alle** kosten eine Gruppe zu viele Züge. Es reicht, wenn sich schützt, wer beschossen wird.
+- **Erfahrung:** Magie wächst schneller. Mit Fertigkeit 3 gewinnen vier Magier nur 17 % gegen gleich erfahrene Bewaffnete, mit Attribut 6 und Fertigkeit 7 sind es 91 %.
+
+Nicht gerechnet sind Nebeneffekte, Manöver, Eingriffe, Deckung und Ideen.
 
 ## Was bringt Rüstung?
 
@@ -118,8 +136,7 @@ Zwei Profis 4-5 im Duell, nur einer trägt [Rüstung](../regeln/waffen.md#rüstu
 
 | Waffe von beiden | ohne | Jacke, 2 | Weste, 4 | schwer, 6 |
 | --- | ---: | ---: | ---: | ---: |
-| Messer | 50 % | 62 % | 73 % | 81 % |
-| Schlagstock | 50 % | 61 % | 70 % | 78 % |
+| Messer, Schlagstock | 50 % | 61 % | 70 % | 78 % |
 | Pistole | 50 % | 57 % | 66 % | 74 % |
 
 ## Was bringt Ausweichen?
@@ -139,9 +156,9 @@ Vier Figuren mit 10 Lebenspunkten gegen Schläger 4-3 und Profis 4-5 mit Messer,
 
 | Gruppe | 1 Punkt | 2 Punkte | 3 Punkte | 4 Punkte | 6 Punkte |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Laien ohne Kampf und Magie | 74 % | 4 % | 0 % | 0 % | 0 % |
-| eine Disziplin auf 3 | 100 % | 100 % | 97 % | 74 % | 8 % |
-| zwei Laien, zwei mit Waffe auf 5 | 100 % | 100 % | 98 % | 84 % | 19 % |
+| Laien ohne Kampf und Magie | 62 % | 2 % | 0 % | 0 % | 0 % |
+| eine Disziplin auf 3 | 100 % | 100 % | 95 % | 66 % | 6 % |
+| zwei Laien, zwei mit Waffe auf 5 | 100 % | 100 % | 97 % | 77 % | 10 % |
 | Magier mit Disziplin auf 5 | 100 % | 100 % | 100 % | 100 % | 99 % |
 
 ## Wann wird es lebensgefährlich?
@@ -167,4 +184,4 @@ Danach [kampf.py](kampf.py) neu laufen lassen. Die Grenze steht dort als `LEBENS
 
 ## Werkzeuge
 
-Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py), die Kampfdauer [kampf.py](kampf.py), die Duelle mit Schild [waffen.py](waffen.py), Rüstung, Ausweichen und Anfänger [balance.py](balance.py).
+Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py), die Kampfdauer [kampf.py](kampf.py), Rüstung, Ausweichen und Anfänger [balance.py](balance.py), Duelle und Gruppen aus Waffen, Magie und Schild [kampfmatrix.py](kampfmatrix.py).

@@ -54,7 +54,7 @@ Hältst du einen Zauber und verlierst Lebenspunkte oder wirst durch einen Eingri
 - **Kein Schaden, kein Wurf:** Fangen dein Schild oder deine [Rüstung](waffen.md#rüstung) alles ab, bleibst du konzentriert.
 - **Selbst handeln stört nicht:** Du darfst dabei zaubern, schießen und laufen.
 
-**Beispiel.** Mina hält einen Schild und eine Kiste. Eine Kugel prallt ab, nichts passiert. Dann trifft sie ein Messer. Sie würfelt Willenskraft + Selbstbeherrschung, hat 0 Erfolge und verliert beides.
+**Beispiel.** Mina hält einen Schild und eine Kiste. Eine Kugel trifft nur den Schild, nichts passiert. Dann trifft sie ein Messer. Sie würfelt Willenskraft + Selbstbeherrschung, hat 0 Erfolge und verliert beides.
 
 ## Gespür
 

@@ -14,7 +14,7 @@ from multiprocessing import Pool
 
 # Wurf = (Würfel, Schwelle). Ungelernt mit Attribut 4: 1 Würfel, Schwelle 2
 UNGELERNT = 1, 2
-WAFFEN = {"Faust": 1, "Messer": 2, "Schlagstock": 3, "Pistole": 4, "Gewehr": 5, "Zweihänder": 6}
+WAFFEN = {"Faust": 1, "Messer": 3, "Schlagstock": 3, "Pistole": 4, "Gewehr": 5, "Zweihänder": 5}
 
 
 @lru_cache(None)
@@ -141,6 +141,8 @@ def kampf(helden, gegner, rh, rg, rng):
                 g = bester(f["z"], w, f["st"], z["lp"])
                 wurf, grund = f["z"], 2 * g
                 f["frei"] -= g
+            elif not nah and any(x["nah"] and not x["z"] for x in ziele):
+                wurf = wurf[0] - 1, wurf[1]  # bedrängt
             e, noetig = wuerfeln(rng, wurf), max(g, wuerfeln(rng, w) + 1)
             if e >= noetig:
                 z["lp"] -= grund + e - noetig

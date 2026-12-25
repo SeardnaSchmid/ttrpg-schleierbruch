@@ -14,16 +14,18 @@ Ein Angriff mit einer Waffe braucht 1 Erfolg und mehr Erfolge als die [Abwehr](#
 | Waffe | Wurf | Schaden |
 | --- | --- | ---: |
 | Faust, Tritt | Stärke + Raufen | 1 |
-| Messer | Fingerfertigkeit + Raufen | 2 |
+| Messer | Fingerfertigkeit + Raufen | 3 |
 | Schlagstock | Stärke + Raufen | 3 |
 | Schwert | Stärke + Schwerter | 4 |
-| Zweihandschwert | Stärke + Schwerter | 6 |
+| Zweihandschwert | Stärke + Schwerter | 5 |
 | Pistole, Maschinenpistole | Fingerfertigkeit + Schießen | 4 |
 | Gewehr | Fingerfertigkeit + Scharfschütze | 5 |
 
 Für andere Waffen nimmst du die ähnlichste Zeile. Alle Kampffertigkeiten stehen unter [Fertigkeiten](fertigkeiten.md#körper-und-kampf).
 
-**Beispiel.** Ein Schläger 4-3 sticht mit dem Messer zu und würfelt 2 Erfolge. Jonas weicht aus und würfelt 0, also war 1 Erfolg nötig. Das sind 2 + 1 = 3 Schaden.
+**Bedrängt:** Hat ein Gegner mit einer Nahkampfwaffe oder bloßen Händen dich in Reichweite, schießt du mit 1 Würfel weniger.
+
+**Beispiel.** Ein Schläger 4-3 sticht mit dem Messer zu und würfelt 2 Erfolge. Jonas weicht aus und würfelt 0, also war 1 Erfolg nötig. Das sind 3 + 1 = 4 Schaden.
 
 ## Abwehren
 
@@ -48,7 +50,7 @@ Rüstung gibt dir **Puffer,** also zusätzliche Lebenspunkte. Schaden geht zuers
 | Schwere Rüstung | 6 |
 
 - **Wogegen:** Waffen und Zauber, die [von außen](core-rules.md#kampf) kommen. Magie von innen geht direkt auf die Lebenspunkte.
-- **Schild zuerst:** Ein [Schild](core-rules.md#schild) senkt den Schaden, bevor er den Puffer trifft.
+- **Schild zuerst:** Steht ein [Schild](core-rules.md#schild), geht passender Schaden erst auf seinen Puffer, dann auf den der Rüstung.
 - **Weg ist weg:** Der Puffer kommt nicht von selbst zurück, auch nicht nach dem Kampf. Bei 0 ist die Rüstung kaputt und schützt nicht mehr.
 
 **Beispiel.** Jonas trägt eine Schutzweste. Der erste Treffer macht 3 Schaden, der Puffer sinkt von 4 auf 1. Der zweite macht wieder 3: 1 fängt die Weste noch ab, 2 verliert Jonas an Lebenspunkten. Die Weste ist kaputt.

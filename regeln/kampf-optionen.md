@@ -22,7 +22,7 @@ Trifft dein Angriffszauber mit [Extra-Erfolgen](core-rules.md#kampf), kannst du 
 
 - **Kosten:** 1 oder 2 Extra-Erfolge. Jeder davon macht dann keinen Schaden.
 - **Dauer:** bis zum Ende des nächsten Zugs des Ziels, wenn nichts anderes dabeisteht.
-- **Nur mit Schaden:** Drückt ein [Schild](core-rules.md#schild) den Schaden auf 0, gibt es auch keinen Nebeneffekt.
+- **Nur mit Schaden:** Fängt ein [Schild](core-rules.md#schild) den ganzen Schaden auf, gibt es auch keinen Nebeneffekt.
 - **Nur einer pro Angriff.** Derselbe Nebeneffekt zählt nicht mehrfach.
 - **Nur Beispiele:** Andere sind möglich, wenn sie etwa gleich stark sind.
 - **Ohne Angriff:** Willst du nur die Wirkung, ist das ein eigener [Zauber ohne Schaden](core-rules.md#kampf).
