@@ -9,6 +9,7 @@ Ergänzt die [Core Rules](core-rules.md). Was die einzelnen Disziplinen können,
 - [Eigenfeld](#eigenfeld): warum sich Dinge und Lebewesen sträuben
 - [Magischer Widerstand](#magischer-widerstand): Lebewesen verändern
 - [Magie binden](#magie-binden): Runen, Segen und Flüche
+- [Lange Zauber](#lange-zauber): Rituale und Zauber, die bleiben
 - [Zauber brechen](#zauber-brechen): fremde Magie lösen
 - [Widersprüchliche Zauber](#widersprüchliche-zauber): wenn zwei Zauber das Gegenteil wollen
 
@@ -133,6 +134,13 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 - **Segen** haben immer eine klare Wirkung. Allgemeines Glück, das nur Würfel verändert, gibt es nicht.
 - **Tattoos** sehen aus wie Runen, entstehen aber durch Auramantie. Auf Leder oder totem Holz reichen Runen.
 - **Pflanzen** haben auch Seele und Aura, sie sind nur einfacher gestrickt. Ein Wächterbaum ist deshalb gesegnet und trägt keine Runen.
+
+## Lange Zauber
+
+- **Ritual:** Es dauert 1 Stunde je nötigem Erfolg. So lange bindet es seine [Magieströme](#magieströme), so viele wie es Erfolge braucht. Im Team teilt ihr sie frei auf, wie bei jedem Teamzauber.
+- **Länger als eine Szene:** Ohne gebundene Ströme hält ein Zauber nur so lange, wenn er [an ein Ding oder eine Aura gebunden](#magie-binden) ist. Was ein Zauber schon verändert hat, [bleibt](#einen-zauber-wirken) trotzdem.
+
+**Beispiel.** Drei Begabte wollen ein Haus vor Eindringlingen schützen, das braucht 5 Erfolge. Das Ritual dauert 5 Stunden, die 5 Ströme teilen sie sich auf. Damit der Schutz danach bleibt, binden sie ihn mit Runen an die Haustür.
 
 ## Zauber brechen
 
