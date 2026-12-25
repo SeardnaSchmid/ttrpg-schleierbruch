@@ -10,6 +10,7 @@ Ergänzt die [Core Rules](core-rules.md). Was die einzelnen Disziplinen können,
 - [Magischer Widerstand](#magischer-widerstand): Lebewesen verändern
 - [Magie binden](#magie-binden): Runen, Segen und Flüche
 - [Zauber brechen](#zauber-brechen): fremde Magie lösen
+- [Widersprüchliche Zauber](#widersprüchliche-zauber): wenn zwei Zauber das Gegenteil wollen
 
 ## Einen Zauber wirken
 
@@ -141,3 +142,12 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 - **Misslungen:** Du darfst es erst in der nächsten Szene wieder versuchen, im Kampf schon in deinem nächsten Zug.
 
 **Beispiel.** Ein Fluch hat 3 Erfolge gebraucht. Um ihn zu brechen, braucht Mina 3 Erfolge mit Bannkunst und 3 freie Ströme.
+
+## Widersprüchliche Zauber
+
+**Wollen zwei Zauber das Gegenteil, würfeln beide Seiten. Wer mehr Erfolge hat, setzt sich durch, bei Gleichstand der ältere Zauber.** Der neue Zauber braucht außerdem mindestens so viele Erfolge, wie er selbst verlangt.
+
+- **Niemand da, der würfelt:** Ist der Mensch hinter dem älteren Zauber nicht mehr dabei, zählen als fester Wert die Erfolge, die der Zauber gebraucht hat.
+- **Kein Widerspruch, keine Störung:** Sonst wirken beliebig viele Zauber nebeneinander.
+
+**Beispiel.** Jonas hält eine Tür magisch zu, Mina will sie magisch öffnen. Beide würfeln. Mina hat 3 Erfolge, Jonas 2, also geht die Tür auf. Bei 2 zu 2 bliebe sie zu.
