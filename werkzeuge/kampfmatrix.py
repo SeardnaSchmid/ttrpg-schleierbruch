@@ -4,7 +4,8 @@
 Alle Attribute 4, Hauptfertigkeit 5, Ausweichen und Selbstbeherrschung 3, 10 Lebenspunkte, 4 Magieströme.
 Enthalten: Schild, Konzentration, Rüstung, Abwehr mit Magie, andere schützen, Heilung im Kampf.
 Nicht enthalten: Nebeneffekte, Manöver, Eingriffe, Deckung, Ideen, Flucht.
-Entfernung: Bei „fern“ verliert der Nahkampf den ersten Zug mit Hinlaufen, die Regeln sagen dazu nichts.
+Entfernung: Bei „fern“ verliert der Nahkampf den ersten Zug mit Rennen (bei Beweglichkeit 4 über 24 Meter).
+Dass man nach einem Sturmangriff nicht parieren kann, ist nicht gerechnet.
 """
 import os
 import random

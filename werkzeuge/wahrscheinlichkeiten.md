@@ -113,7 +113,7 @@ Gegen Schützen lohnt sich der Schild deutlich, gegen Nahkampf kaum. Telekinese 
 
 ## Gruppen im Vergleich
 
-Vier gegen vier, alle gleich erfahren wie oben, gegen zwei Figuren mit Schwert und zwei mit Pistole. Bei „fern“ verliert der Nahkampf den ersten Zug mit Hinlaufen. So oft gewinnt die Gruppe:
+Vier gegen vier, alle gleich erfahren wie oben, gegen zwei Figuren mit Schwert und zwei mit Pistole. Bei „fern“ verliert der Nahkampf den ersten Zug mit [Rennen](../regeln/waffen.md#bewegung), das sind bei Beweglichkeit 4 mehr als 24 Meter Abstand. So oft gewinnt die Gruppe:
 
 | Gruppe | nah | fern |
 | --- | ---: | ---: |

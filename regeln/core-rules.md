@@ -160,11 +160,11 @@ Ihr sagt, was ihr tut, und die Spielleitung beschreibt, was geschieht. Gewürfel
 
 ### Kampf
 
-Hier stehen der Ablauf und die Magie im Kampf. Schaden, Parade und Rüstung für Nahkampf und Schusswaffen stehen unter [Waffen](waffen.md).
+Hier stehen der Ablauf und die Magie im Kampf. Schaden, Parade, Rüstung und Bewegung stehen unter [Waffen](waffen.md).
 
 1. **Initiative:** Alle würfeln einmal zu Kampfbeginn W10 + (2 × Beweglichkeit + Sinnesschärfe) / 3, aufgerundet. Bei Gleichstand hat die höhere Beweglichkeit Vorrang, sonst der Zufall.
 2. **Reihenfolge:** In jeder Runde handelt zuerst, wer die höchste Initiative hat, dann geht es abwärts.
-3. **Dein Zug:** Du hast 1 Aktion, mit oder ohne Magie. Meist greifst du an.
+3. **Dein Zug:** Du hast 1 Aktion, mit oder ohne Magie. Meist greifst du an. Dazu darfst du ein Stück [gehen](waffen.md#bewegung).
 4. **Abwehr:** Wer angegriffen wird, darf sich wehren. Beide würfeln.
 
 **Wer trifft?** Der Angriff braucht mehr Erfolge als die Abwehr, mindestens aber so viele, wie er selbst verlangt. Bei Gleichstand ist er abgewehrt.
@@ -307,7 +307,7 @@ Die Werte gelten für [Startfiguren](figuren.md#figur-bauen). Mehr dazu unter [W
 
 - [Figuren](figuren.md): eine Figur bauen, steigern und XP erhalten.
 - [Zaubern](zaubern.md): Magieströme, Gespür, Eigenfeld und magischer Widerstand.
-- [Waffen](waffen.md): Nahkampf, Schusswaffen, Parade und Rüstung.
+- [Waffen](waffen.md): Nahkampf, Schusswaffen, Parade, Rüstung und Bewegung.
 - [Optionale Kampfregeln](kampf-optionen.md): dazwischengehen, Nebeneffekte, Manöver.
 - [Fertigkeiten](fertigkeiten.md): was jede Fertigkeit kann und wo sie aufhört.
 - [Schwierigkeiten](schwierigkeiten.md): Beispiele für 1 bis 8 Erfolge.

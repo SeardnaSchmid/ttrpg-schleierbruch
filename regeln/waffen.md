@@ -5,6 +5,7 @@ Kampf mit Fäusten, Klingen und Schusswaffen. Ergänzt den [Kampf](core-rules.md
 - [Angreifen](#angreifen): Waffen, Würfe und Schaden
 - [Abwehren](#abwehren): ausweichen, parieren, Deckung
 - [Rüstung](#rüstung): Puffer, [reparieren und verbessern](#reparieren-und-verbessern)
+- [Bewegung](#bewegung): gehen, rennen, Sturmangriff
 - [Aus dem Nahkampf lösen](#aus-dem-nahkampf-lösen)
 
 ## Angreifen
@@ -59,6 +60,21 @@ Rüstung gibt dir **Puffer,** also zusätzliche Lebenspunkte. Schaden geht zuers
 
 Kontrolle + [Transmutation](fertigkeiten.md#transmutation) stellt 1 Puffer je Erfolg wieder her, auch bei kaputter Rüstung. Bleiben Erfolge übrig, verbessern sie die Rüstung, höchstens auf 2 Puffer über ihrem normalen Wert. Das geht nur außerhalb des Kampfes und einmal am Tag je Rüstung.
 
+## Bewegung
+
+Wie weit du in deinem Zug kommst, hängt an deiner Beweglichkeit:
+
+| Bewegung | Weite | Bei Beweglichkeit 4 | Kosten |
+| --- | --- | ---: | --- |
+| Gehen | Beweglichkeit × 2 Meter | 8 Meter | keine, du hast deine Aktion noch |
+| Rennen | Beweglichkeit × 6 Meter | 24 Meter | deine Aktion |
+| Sturmangriff | wie Rennen, am Ende ein Nahkampfangriff | 24 Meter | deine Aktion, und bis zu deinem nächsten Zug kannst du nicht parieren |
+
+- **Eine Bewegung je Zug:** Du gehst, rennst oder stürmst. Gehen darfst du vor oder nach deiner Aktion.
+- **Nach einem Sturmangriff** darfst du weiter ausweichen und mit Magie abwehren.
+
+**Beispiel.** Ein Schläger mit Beweglichkeit 4 steht 20 Meter vor Jonas. Gehen reicht nicht, also stürmt er los und sticht sofort zu. Schlägt Jonas danach zurück, kann der Schläger nur ausweichen.
+
 ## Aus dem Nahkampf lösen
 
-Läufst du aus einem Nahkampf weg, darf jeder Gegner in Reichweite dich sofort einmal angreifen. Mit einer Aktion und 1 Erfolg auf Beweglichkeit + Akrobatik kommst du ohne diese Angriffe weg.
+Gehst oder rennst du aus einem Nahkampf weg, darf jeder Gegner in Reichweite dich sofort einmal angreifen. Mit einer Aktion und 1 Erfolg auf Beweglichkeit + Akrobatik kommst du ohne diese Angriffe weg.
