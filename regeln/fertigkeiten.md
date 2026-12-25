@@ -288,9 +288,9 @@ Ein Eingriff macht keinen Schaden, er wirkt sofort. Außer dem Attribut Willensk
 
 #### Runenkunst
 
-- **Grundhandlungen:** Zauber binden, auslösen, speichern
-- **Daraus folgt:** Artefakte, Fallen, Siegel, Akku
-- **Regeln und Grenzen:** Bindet einen Zauber an einen Gegenstand, auch als Siegel, und speichert Magie.
+- **Grundhandlungen:** Zauber binden, auslösen
+- **Daraus folgt:** Artefakte, Fallen, Siegel
+- **Regeln und Grenzen:** Bindet einen Zauber an einen Gegenstand, auch als Siegel. Magie auf Vorrat speichern kann sie nicht.
 - **Abgrenzung:** An Lebende bindet Auramantie, siehe [Magie binden](zaubern.md#magie-binden).
 
 ### Mens: Geist
