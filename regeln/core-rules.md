@@ -180,7 +180,7 @@ Hier stehen der Ablauf und die Magie im Kampf. Schaden, Parade und Rüstung für
 
 | Magie | Beispiele | Abwehr |
 | --- | --- | --- |
-| von außen | Kiesel, Feuerball, Blitz | **ausweichen,** etwa mit Beweglichkeit + [Akrobatik](fertigkeiten.md#körper-und-kampf) |
+| von außen | Kiesel, Feuerball, Blitz | **ausweichen,** etwa mit Beweglichkeit + [Akrobatik oder Athletik](fertigkeiten.md#körper-und-kampf) |
 | von innen, in Körper, Geist, Aura oder Seele | Gedankenschrei, Krampf | **sich beherrschen** mit Willenskraft + [Selbstbeherrschung](fertigkeiten.md#körper-und-kampf) |
 
 - **Selbstbeherrschung ist eine Fertigkeit** und gibt dir die Würfel, dein Attribut Willenskraft ist die Schwelle. Wer sie nie gelernt hat, wehrt sich [ungelernt](#fertigkeiten).
@@ -192,7 +192,7 @@ Hier stehen der Ablauf und die Magie im Kampf. Schaden, Parade und Rüstung für
 
 **NSC sind Figuren wie ihr.** Sie würfeln, wehren sich, haben Initiative und zaubern nach denselben Regeln. Die Spielleitung nutzt dafür eine [Kurzform](#nsc-in-kurzform).
 
-**Lebenspunkte:** Du hast Stärke + 6. Schaden zieht davon ab. Bei 0 bist du [kampfunfähig](#verletzung-und-heilung).
+**Lebenspunkte:** Du hast Stärke + 6. Schaden zieht davon ab, bei [Rüstung](waffen.md#rüstung) zuerst von deren Puffer. Bei 0 bist du [kampfunfähig](#verletzung-und-heilung).
 
 **Schaden:** Für jeden Angriffszauber gilt dieselbe Regel, ob Stein, Blitz oder Gedankenschrei: **2 Schaden je nötigem Erfolg.** Es zählt nur, was der Zauber selbst braucht. Eine gute Abwehr macht den Zauber nicht stärker. [Beispiele für jede Disziplin](fertigkeiten.md#angriff-und-eingriff)
 

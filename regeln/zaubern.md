@@ -51,7 +51,7 @@ Mina hat 4 Ströme und hält schon eine Werkzeugkiste in der Luft, das bindet 2.
 Hältst du einen Zauber und verlierst Lebenspunkte oder wirst durch einen Eingriff oder Nebeneffekt gestört, würfelst du Willenskraft + [Selbstbeherrschung](fertigkeiten.md#körper-und-kampf). Mit 1 Erfolg hältst du alles fest. Sonst enden alle Zauber, die du gerade hältst, auch dein [Schild](core-rules.md#schild).
 
 - **Ein Wurf pro Treffer,** egal wie viele Zauber du hältst.
-- **Kein Schaden, kein Wurf:** Fängt dein Schild alles ab, bleibst du konzentriert.
+- **Kein Schaden, kein Wurf:** Fangen dein Schild oder deine [Rüstung](waffen.md#rüstung) alles ab, bleibst du konzentriert.
 - **Selbst handeln stört nicht:** Du darfst dabei zaubern, schießen und laufen.
 
 **Beispiel.** Mina hält einen Schild und eine Kiste. Eine Kugel prallt ab, nichts passiert. Dann trifft sie ein Messer. Sie würfelt Willenskraft + Selbstbeherrschung, hat 0 Erfolge und verliert beides.

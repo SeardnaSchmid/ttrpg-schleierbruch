@@ -112,6 +112,38 @@ Ein Magier mit 9 Lebenspunkten, 5 Würfeln und Schwelle 5 gegen einen Profi 4-5 
 - **Gegen Schützen** entscheidet der Schild das Duell.
 - **Gegen Nahkampf** schadet er: Er kostet einen Zug und 2 Magieströme und hält nichts auf. Wer schlau ist, lässt ihn los.
 
+## Was bringt Rüstung?
+
+Zwei Profis 4-5 im Duell, nur einer trägt [Rüstung](../regeln/waffen.md#rüstung). So oft gewinnt er:
+
+| Waffe von beiden | ohne | Jacke, 2 | Weste, 4 | schwer, 6 |
+| --- | ---: | ---: | ---: | ---: |
+| Messer | 50 % | 62 % | 73 % | 81 % |
+| Schlagstock | 50 % | 61 % | 70 % | 78 % |
+| Pistole | 50 % | 57 % | 66 % | 74 % |
+
+## Was bringt Ausweichen?
+
+So oft trifft ein Profi 4-5, wenn das Ziel Beweglichkeit 4 hat:
+
+| Akrobatik oder Athletik | Treffer |
+| --- | ---: |
+| nie gelernt | 87 % |
+| 2 | 70 % |
+| 3 | 58 % |
+| 5 | 37 % |
+
+## Wie viele Gegner schaffen Anfänger?
+
+Vier Figuren mit 10 Lebenspunkten gegen Schläger 4-3 und Profis 4-5 mit Messer, Schlagstock oder Pistole, ohne Rüstung, Schild, Deckung und Ideen. Angegeben ist die Siegchance im Schnitt, darunter fallen verschiedene Zusammenstellungen mit gleich vielen [Punkten](../regeln/core-rules.md#wie-viele-gegner).
+
+| Gruppe | 1 Punkt | 2 Punkte | 3 Punkte | 4 Punkte | 6 Punkte |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Laien ohne Kampf und Magie | 74 % | 4 % | 0 % | 0 % | 0 % |
+| eine Disziplin auf 3 | 100 % | 100 % | 97 % | 74 % | 8 % |
+| zwei Laien, zwei mit Waffe auf 5 | 100 % | 100 % | 98 % | 84 % | 19 % |
+| Magier mit Disziplin auf 5 | 100 % | 100 % | 100 % | 100 % | 99 % |
+
 ## Wann wird es lebensgefährlich?
 
 Die Grenze von −5 in [Verletzung und Heilung](../regeln/core-rules.md#verletzung-und-heilung) hängt am Schaden, nicht an den Lebenspunkten:
@@ -135,4 +167,4 @@ Danach [kampf.py](kampf.py) neu laufen lassen. Die Grenze steht dort als `LEBENS
 
 ## Werkzeuge
 
-Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py), die Kampfdauer [kampf.py](kampf.py), die Duelle mit Waffen [waffen.py](waffen.py).
+Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py), die Kampfdauer [kampf.py](kampf.py), die Duelle mit Schild [waffen.py](waffen.py), Rüstung, Ausweichen und Anfänger [balance.py](balance.py).

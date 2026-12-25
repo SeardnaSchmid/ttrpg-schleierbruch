@@ -14,8 +14,8 @@ Ergänzt die [Core Rules](core-rules.md). Hier steht jede Fertigkeit, was sie ka
 
 | Fertigkeit | Stichworte |
 | --- | --- |
-| Athletik | laufen, springen, heben |
-| Akrobatik | klettern, balancieren, abrollen |
+| Athletik | laufen, springen, heben, ausweichen |
+| Akrobatik | klettern, balancieren, abrollen, ausweichen |
 | Selbstbeherrschung | Verhör, Versuchung, Schmerz, Magie von innen, Zauber halten |
 | Contortionist | Fesseln lösen, enge Lücken |
 | Sleight of Hand | Taschendiebstahl, Zaubertricks |
@@ -276,7 +276,7 @@ Ein Eingriff macht keinen Schaden, er wirkt sofort. Außer dem Attribut Willensk
 
 - **Grundhandlungen:** Form ändern, Stoff wechseln
 - **Daraus folgt:** reparieren, härten, verschmelzen, Gold
-- **Regeln und Grenzen:** Ändert die Form schnell, den Stoff langsam. Lebewesen und Strahlung kann sie nicht ändern. Mehr unter [Transmutation im Detail](#transmutation-im-detail).
+- **Regeln und Grenzen:** [Repariert und verbessert Rüstung](waffen.md#reparieren-und-verbessern). Ändert die Form schnell, den Stoff langsam. Lebewesen und Strahlung kann sie nicht ändern. Mehr unter [Transmutation im Detail](#transmutation-im-detail).
 - **Abgrenzung:** Macht nur gewöhnliche Stoffe. Hitze und Kälte gehören zur Thermik, reine Bewegung zur Telekinese.
 
 #### Alchemie
