@@ -30,6 +30,18 @@ In jedem Kern steckt ein Stück Seele. Es gehört weiter zur anderen Seite, desh
 - **Nur für Runen:** Einen Menschen kann ein Kern nicht mit Strömen versorgen.
 - **Ohne Kern** wirkt eine Rune nur, solange ein Begabter eigene Ströme dafür bindet.
 
+### Welcher Kern wie viel trägt
+
+| [Herkunft](../welt/kerne.md#woher-die-kerne-kommen) | Trägt Zauber bis | So kommt die Gruppe heran |
+| --- | --- | --- |
+| Farm | 2 Erfolge | im Laden kaufen |
+| Hüter | 4 Erfolge | mit Hütern verhandeln oder beim Trieb helfen |
+| Jäger | 5 oder mehr | selbst jagen oder sehr viel bezahlen |
+
+- **Beispiele:** Für eine Laterne, die immer leuchtet, genügt bei 1 Erfolg eine Gänsefeder von der Farm. Ein Besen mit 3 Erfolgen braucht eine Greifenfeder.
+- **Haltbarkeit:** Zähl nichts mit. Ein Kern lässt nach, wenn es zur Geschichte passt.
+- **Am Tisch:** Die Gruppe erfährt die Werte von Händlern, Hütern und Runenschmieden.
+
 ## Warum das Handwerk recht hat
 
 Die Regeln der Runenschmiede stimmen. Ihnen fehlt nur der Grund:
