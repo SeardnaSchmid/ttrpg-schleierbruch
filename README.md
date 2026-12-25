@@ -14,7 +14,7 @@ Schleierbruch ist ein Urban-Fantasy-Rollenspiel für Pen & Paper. Ihr spielt Erw
 
 ## Mitarbeiten
 
-`main` enthält immer den geltenden Stand, und wir arbeiten direkt darauf. Nur größere Experimente, die wir vielleicht verwerfen, bekommen einen eigenen Branch.
+`main` enthält immer den geltenden Stand, und wir arbeiten nur darauf, ohne weitere Branches.
 
 ## Beziehungen mit Graphify prüfen
 
