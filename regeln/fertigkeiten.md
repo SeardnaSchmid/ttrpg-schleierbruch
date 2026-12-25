@@ -238,6 +238,7 @@ Ein Eingriff macht keinen Schaden, er wirkt sofort. Außer dem Attribut Willensk
 | 3 | ausgeschaltet | Der Kampf ist für das Ziel vorbei. |
 
 - **In Dinge** kannst du ohne Widerstand eingreifen, etwa ein Schloss verformen oder eine Waffe verbiegen. Bei einem Artefakt muss erst [Bannkunst](#bannkunst) den Zauber brechen.
+- **Getragene Dinge:** Verändert ein Zauber Kleidung oder Ausrüstung, darf sich wehren, wer sie trägt, wie gegen einen [Angriff von außen](core-rules.md#kampf): ausweichen oder mit passender Magie abwehren. Willenskraft nimmt keine Würfel, denn verändert wird das Ding und nicht die Person.
 - **Heilen und Segnen** sind keine Eingriffe gegen die Natur des Ziels und stoßen auf keinen Widerstand.
 
 ### Impetus: Kräfte
@@ -416,7 +417,7 @@ Die Menge entscheidet, bei Form und Stoff.
 - **Strahlung bleibt, wie sie ist.** Mehr dazu steht unter [Strahlung](#strahlung).
 - **Lebewesen und alles in ihrem Körper** sind geschützt. Eine Kugel in einer Wunde lässt sich nicht verwandeln.
 - **Artefakte** sind durch ihren Zauber geschützt. Erst muss Bannkunst ihn brechen.
-- **Getragenes** ist angreifbar, aber wer es trägt, darf sich wehren. Eine Halskette zuzuziehen ist ein Angriff.
+- **Getragenes** ist angreifbar, aber wer es trägt, darf [sich wehren](#eingriffe). Eine Halskette zuzuziehen ist ein Angriff.
 
 ### Nachhall
 
