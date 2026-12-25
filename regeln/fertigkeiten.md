@@ -354,7 +354,7 @@ Textura heißt Gewebe. Raumfaltung und Chronomantie verformen das Gewebe der Wel
 
 - **Grundhandlungen:** Magiegefüge zerstören, unterdrücken
 - **Daraus folgt:** Fluch lösen, Zauber abwehren, Schild, magiefreier Raum
-- **Regeln und Grenzen:** Zerstört das Magiegefüge, also die Verbindung, über die Seele und Aura einen Zauber tragen. Seele und Aura bleiben heil.
+- **Regeln und Grenzen:** Zerstört das Magiegefüge, also die Verbindung, über die Seele und Aura einen Zauber tragen. Seele und Aura bleiben heil. Wie viele Erfolge das braucht, steht unter [Zauber brechen](zaubern.md#zauber-brechen).
 - **Abgrenzung:** Wirkt nur auf Magie, dafür auf jede Disziplin. Gegen Tiere, Klingen oder gewöhnliches Feuer hilft sie nicht. Eine Ausnahme ist der [Schild](core-rules.md#schild), er hält auch Geschosse auf und, passend ausgerichtet, etwa Feuer.
 
 ### Scientia: Wissen

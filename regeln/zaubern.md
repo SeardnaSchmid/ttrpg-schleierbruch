@@ -9,6 +9,7 @@ Ergänzt die [Core Rules](core-rules.md). Was die einzelnen Disziplinen können,
 - [Eigenfeld](#eigenfeld): warum sich Dinge und Lebewesen sträuben
 - [Magischer Widerstand](#magischer-widerstand): Lebewesen verändern
 - [Magie binden](#magie-binden): Runen, Segen und Flüche
+- [Zauber brechen](#zauber-brechen): fremde Magie lösen
 
 ## Einen Zauber wirken
 
@@ -131,3 +132,12 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 - **Segen** haben immer eine klare Wirkung. Allgemeines Glück, das nur Würfel verändert, gibt es nicht.
 - **Tattoos** sehen aus wie Runen, entstehen aber durch Auramantie. Auf Leder oder totem Holz reichen Runen.
 - **Pflanzen** haben auch Seele und Aura, sie sind nur einfacher gestrickt. Ein Wächterbaum ist deshalb gesegnet und trägt keine Runen.
+
+## Zauber brechen
+
+**Mit [Bannkunst](fertigkeiten.md#bannkunst) brichst du einen Zauber. Du brauchst so viele Erfolge, wie er selbst gebraucht hat.** Das gilt auch für Artefakte, Segen und Flüche.
+
+- **Magieströme:** Das Brechen bindet wie jeder Zauber so viele [Ströme](#magieströme), wie es Erfolge braucht.
+- **Misslungen:** Du darfst es erst in der nächsten Szene wieder versuchen, im Kampf schon in deinem nächsten Zug.
+
+**Beispiel.** Ein Fluch hat 3 Erfolge gebraucht. Um ihn zu brechen, braucht Mina 3 Erfolge mit Bannkunst und 3 freie Ströme.
