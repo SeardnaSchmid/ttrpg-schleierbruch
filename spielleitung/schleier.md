@@ -30,13 +30,16 @@ In jedem Kern steckt ein Stück Seele. Es gehört weiter zur anderen Seite, desh
 - **Nur für Runen:** Einen Menschen kann ein Kern nicht mit Strömen versorgen.
 - **Ohne Kern** wirkt eine Rune nur, solange ein Begabter eigene Ströme dafür bindet.
 
-## Was die Tradition falsch versteht
+## Warum das Handwerk recht hat
 
-| Die Magier sagen | In Wahrheit |
+Die Regeln der Runenschmiede stimmen. Ihnen fehlt nur der Grund:
+
+| Die Magier wissen | Der Grund dahinter |
 | --- | --- |
-| Federn fliegen, Horn schützt, Herz wärmt. | Das ist Aberglaube. Es zählt nur, wie viel Seele im Stück steckt. |
-| Der Kern ist müde. | Das Stück Seele ist fort. |
-| Nach der festen Zahl von Schnitten wird geschlachtet, weil es immer so war. | Danach wird aus dem Tier ein Ungeheuer. |
+| Federn fliegen, Horn schützt, Herz wärmt. | Das Stück Seele erinnert sich, wofür das Tier diesen Teil gebraucht hat. |
+| Ein Stab muss zu seinem Besitzer passen. | Zwei Seelen müssen miteinander auskommen. |
+| Ein Kern hält nur eine bestimmte Zeit. | Das Stück Seele kehrt langsam auf die andere Seite zurück. |
+| Nach einer festen Zahl von Schnitten wird geschlachtet. | Danach wird aus dem Tier ein Ungeheuer. |
 
 ## Woher die Ungeheuer kommen
 

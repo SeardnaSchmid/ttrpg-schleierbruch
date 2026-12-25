@@ -4,16 +4,16 @@ Wie Begabte verzauberte Dinge bauen, was sie dabei glauben und woher das Materia
 
 ## Das Handwerk
 
-In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen Tier. So lernt man es in der Werkstatt, und so stand es schon in den Büchern der Großeltern. Ohne Kern hält die Rune nicht.
+In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen Tier. Runenschmiede lernen jahrelang, den richtigen auszuwählen und die Rune darauf abzustimmen. Ihre Regeln stammen aus Jahrhunderten voller Versuche, und sie stimmen:
 
-Warum das so ist, weiß niemand. Fragt man nach, bekommt man Handwerksregeln:
-
-- **Federn für alles, was fliegt.** In einem Besen steckt deshalb immer eine Feder.
+- **Federn für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
 - **Horn für alles, was schützt.**
 - **Ein Stück Herz für alles, was warm hält.**
-- **Ein Zauberstab muss zu seinem Besitzer passen.** Woran man das merkt, erklärt jede Werkstatt anders.
+- **Ein Zauberstab muss zu seinem Besitzer passen.** Gute Werkstätten lassen Kunden deshalb viele ausprobieren.
 
-Lässt ein Ding nach, ist der Kern „müde“, und man setzt einen neuen ein. Auch dafür hat niemand eine bessere Erklärung.
+Eine erfahrene Schmiedin hört am Klang, wie lange ein Kern noch hält, und tauscht ihn rechtzeitig aus.
+
+Nur **warum** das alles so ist, weiß niemand sicher. Auch Stahl wurde geschmiedet, lange bevor jemand seine Chemie verstand. An den Akademien streiten mehrere Theorien, und die meisten Werkstätten zucken mit den Schultern: Es funktioniert.
 
 ## Die Farmen
 
