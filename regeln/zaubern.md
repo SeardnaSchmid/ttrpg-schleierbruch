@@ -150,7 +150,7 @@ Die nötigen Erfolge richten sich weiter nach dem Zauber. Jemanden zu beruhigen 
 **Mit [Bannkunst](fertigkeiten.md#bannkunst) brichst du einen Zauber. Du brauchst so viele Erfolge, wie er selbst gebraucht hat.** Das gilt auch für Artefakte, Segen und Flüche.
 
 - **Magieströme:** Das Brechen bindet wie jeder Zauber so viele [Ströme](#magieströme), wie es Erfolge braucht.
-- **Misslungen:** Du darfst es erst in der nächsten Szene wieder versuchen, im Kampf schon in deinem nächsten Zug.
+- **Misslungen:** Wie bei jedem Wurf brauchst du für einen zweiten Versuch [Problem lösen](core-rules.md#problem-lösen).
 
 **Beispiel.** Ein Fluch hat 3 Erfolge gebraucht. Um ihn zu brechen, braucht Mina 3 Erfolge mit Bannkunst und 3 freie Ströme.
 

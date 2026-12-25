@@ -37,6 +37,10 @@ Verteil 120 XP auf [Fertigkeiten](fertigkeiten.md). Die Kosten stehen unter [Ste
 
 Magische Disziplinen kaufst du wie jede andere Fertigkeit. Je nach Szenario können sie aber vorerst gesperrt sein. Dann starten sie auf 0, und die Spielleitung sagt, wann und wie du sie freischaltest.
 
+### 4. Vorrat
+
+Du startest mit 3 Punkten für [Problem lösen](core-rules.md#problem-lösen).
+
 ### Beispiel: Jonas, Elektriker
 
 Jonas ist klug und anpassungsfähig, aber weder kräftig noch durchsetzungsstark. Er erhöht die Spalte Geistig und die Zeile Anpassen, er senkt die Spalte Körperlich und die Zeile Durchsetzen.
@@ -80,7 +84,7 @@ XP gehören immer zu genau einer Fertigkeit oder einem Attribut. Reichen sie fü
 
 ## XP erhalten
 
-- **Misslungener Wurf:** Du bekommst 1 XP auf das Attribut oder die Fertigkeit, mit der du gewürfelt hast. Beim Zaubern zählt statt des magischen Werts eines der drei Attribute seiner Zeile.
+- **Misslungener Wurf:** Du bekommst 1 XP auf das Attribut oder die Fertigkeit, mit der du gewürfelt hast. Beim Zaubern zählt statt des magischen Werts eines der drei Attribute seiner Zeile. Rettest du den Wurf mit [Problem lösen](core-rules.md#problem-lösen), gibt es weniger oder keine XP.
 - **Ausbildung:** Unterricht gibt XP auf die gelehrte Fertigkeit, nie auf Attribute. Wie viel, sagt die Spielleitung.
 
 **Die Spielleitung entscheidet,** ob und worauf es XP gibt. Wer nur würfelt, um XP zu sammeln, bekommt keine.

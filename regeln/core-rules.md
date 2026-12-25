@@ -134,6 +134,22 @@ Wer unterstützt, verbraucht dafür seine [Aktion](#kampf) und trägt die Folgen
 
 Ohne Magie legst du bei jedem Wurf so viele Würfel weg, wie das Festhalten Erfolge gebraucht hat, etwa für die Schulter gegen die Tür. Hast du keinen Würfel mehr, musst du erst loslassen. Dann hast du alle sofort zurück. Zauber binden stattdessen [Magieströme](zaubern.md#magieströme).
 
+### Problem lösen
+
+Jede Spielfigur hat einen Vorrat von **3 Punkten**, mit denen sie Würfe verbessert oder rettet. Am Ende eines Abenteuers ist er wieder voll.
+
+| Aktion | Kosten | Was sie bringt | XP für den Wurf |
+| --- | ---: | --- | --- |
+| **Idee haben** | 1 Punkt | Vor dem Wurf: 2 Würfel dazu. | keine |
+| **Neuer Versuch** | 1 Punkt | Nach einem misslungenen Wurf: Du würfelst sofort neu, auch im Kampf. Der zweite Wurf gilt. | keine |
+| **Fehler finden** | 1 Punkt | Nach einem misslungenen Wurf: Du darfst ihn so oft wiederholen, wie dein Attribut Untersuchen hoch ist. Das geht nur ohne Zeitdruck und ohne schlimme Folgen. | höchstens 1 für alle Versuche zusammen |
+| **Fehler analysieren** | nichts | Nach einem misslungenen Wurf mit spürbaren Folgen: Du würfelst Intelligenz + dieselbe Fertigkeit. Bei 1 Erfolg bekommst du 1 Punkt zurück. | keine, wenn du den Punkt bekommst |
+
+- **Ohne Punkt kein zweiter Versuch:** Was misslungen ist, bleibt in dieser Szene misslungen. Im Kampf kostet jeder Versuch eine Aktion, dort darfst du es in deinem nächsten Zug wieder probieren.
+- **Gilt für alles,** auch für Zauber.
+
+**Beispiel.** Mina hat 4 Würfel und braucht 3 Erfolge für einen Zauber. Sie würfelt nur 1. Niemand drängt sie, also gibt sie 1 Punkt für „Fehler finden“ aus. Mit Untersuchen 4 darf sie es bis zu viermal neu versuchen.
+
 ## Magie
 
 Zaubern ist ein normaler Wurf: ein [magischer Wert](#attribute) und eine [Disziplin](fertigkeiten.md#magische-fertigkeiten), etwa Macht + Telekinese. Dazu kommen nur zwei Regeln:
