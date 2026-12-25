@@ -98,6 +98,20 @@ Alle Gegner greifen die schwächste Figur an. Ein normaler Kampf hat etwa 1 Punk
 
 **Schützen sich auch die Gegner,** sinken die Siege in großen Kämpfen von 58 auf 41 %. In normalen bleiben es 89 %.
 
+## Schild gegen Waffen
+
+Ein Magier mit 9 Lebenspunkten, 5 Würfeln und Schwelle 5 gegen einen Profi 4-5 mit 10 Lebenspunkten. Beide stehen von Anfang an in Reichweite, ohne Deckung, Rüstung oder Flucht. Der Schild hat Stufe 2 oder ist auf Telekinese ausgerichtet, der Magier hat Willenskraft 4 und Selbstbeherrschung 3. So oft gewinnt der Magier:
+
+| Magier | Pistole | Messer | Schwert |
+| --- | ---: | ---: | ---: |
+| zaubert ohne Schild | 73 % | 94 % | 74 % |
+| allgemeiner Schild, dann Zauber | 87 % | 62 % | 28 % |
+| ausgerichteter Schild, dann Zauber | 98 % | 62 % | 28 % |
+| ausgerichteter Schild, dann eigene Pistole (3 Würfel, Schwelle 4) | 99 % | 41 % | 19 % |
+
+- **Gegen Schützen** entscheidet der Schild das Duell.
+- **Gegen Nahkampf** schadet er: Er kostet einen Zug und 2 Magieströme und hält nichts auf. Wer schlau ist, lässt ihn los.
+
 ## Wann wird es lebensgefährlich?
 
 Die Grenze von −5 in [Verletzung und Heilung](../regeln/core-rules.md#verletzung-und-heilung) hängt am Schaden, nicht an den Lebenspunkten:
@@ -121,4 +135,4 @@ Danach [kampf.py](kampf.py) neu laufen lassen. Die Grenze steht dort als `LEBENS
 
 ## Werkzeuge
 
-Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py), die Kampfdauer [kampf.py](kampf.py).
+Zum Ausprobieren dient der [Würfeltest](wuerfeltest.html). Alle Chancen berechnet das Skript [chancen.py](chancen.py), die Kampfdauer [kampf.py](kampf.py), die Duelle mit Waffen [waffen.py](waffen.py).

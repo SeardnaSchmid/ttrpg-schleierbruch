@@ -4,6 +4,7 @@ Der [Kampf in den Core Rules](core-rules.md#kampf) funktioniert ohne diese Regel
 
 - [Dazwischengehen](#dazwischengehen): Schnelle unterbrechen Langsame
 - [Nebeneffekte](#nebeneffekte): umwerfen, blenden, verwirren, mehrere je Disziplin
+- [Manöver](#manöver): dasselbe mit Waffen
 
 ## Dazwischengehen
 
@@ -142,3 +143,14 @@ Gedanken zu verändern ist kein Nebeneffekt, sondern ein [Eingriff](fertigkeiten
 | Verzerrter Abstand | 1 | 1 Würfel weniger auf Fernkampf gegen dich |
 | Freier Fall | 2 | Es steht plötzlich in der Luft, stürzt und bekommt 2 Schaden. |
 | Umgelenkter Angriff | 2 | Sein nächster Angriff trifft jemand anderen in der Nähe, den du bestimmst. Der darf sich wehren. |
+
+## Manöver
+
+Auch mit [Waffen](waffen.md) kannst du Extra-Erfolge statt für Schaden für einen Effekt ausgeben. Es gelten die Regeln der [Nebeneffekte](#nebeneffekte). Zusätzlich brauchst du die passende Manöverfertigkeit mindestens auf 2.
+
+| Manöver | Kosten | Fertigkeit | Was es tut |
+| --- | :---: | --- | --- |
+| Umwerfen | 1 | Starke Angriffe | 1 Würfel weniger auf Abwehr |
+| Sand in die Augen | 1 | Fiese Tricks | 1 Würfel weniger auf alles, wofür es sehen muss |
+| Festnageln | 1 | Automatikfeuer | Es kommt nicht aus seiner Deckung. |
+| Entwaffnen | 2 | Gezielte Angriffe oder Gezielte Schüsse | Die Waffe fällt zu Boden, Aufheben kostet eine Aktion. |

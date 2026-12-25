@@ -16,7 +16,7 @@ Ergänzt die [Core Rules](core-rules.md). Hier steht jede Fertigkeit, was sie ka
 | --- | --- |
 | Athletik | laufen, springen, heben |
 | Akrobatik | klettern, balancieren, abrollen |
-| Selbstbeherrschung | Verhör, Versuchung, Schmerz, Magie von innen |
+| Selbstbeherrschung | Verhör, Versuchung, Schmerz, Magie von innen, Zauber halten |
 | Contortionist | Fesseln lösen, enge Lücken |
 | Sleight of Hand | Taschendiebstahl, Zaubertricks |
 
@@ -355,7 +355,7 @@ Textura heißt Gewebe. Raumfaltung und Chronomantie verformen das Gewebe der Wel
 - **Grundhandlungen:** Magiegefüge zerstören, unterdrücken
 - **Daraus folgt:** Fluch lösen, Zauber abwehren, Schild, magiefreier Raum
 - **Regeln und Grenzen:** Zerstört das Magiegefüge, also die Verbindung, über die Seele und Aura einen Zauber tragen. Seele und Aura bleiben heil.
-- **Abgrenzung:** Wirkt nur auf Magie, dafür auf jede Disziplin. Gegen Kugeln, Tiere oder gewöhnliches Feuer hilft sie nicht, außer als ausgerichteter [Schild](core-rules.md#schild).
+- **Abgrenzung:** Wirkt nur auf Magie, dafür auf jede Disziplin. Gegen Tiere, Klingen oder gewöhnliches Feuer hilft sie nicht. Eine Ausnahme ist der [Schild](core-rules.md#schild), er hält auch Geschosse auf und, passend ausgerichtet, etwa Feuer.
 
 ### Scientia: Wissen
 

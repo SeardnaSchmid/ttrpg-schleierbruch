@@ -4,6 +4,7 @@ Ergänzt die [Core Rules](core-rules.md). Was die einzelnen Disziplinen können,
 
 - [Einen Zauber wirken](#einen-zauber-wirken): welcher Wert, welche Disziplin
 - [Magieströme](#magieströme): wie viel zugleich geht, mit [Beispiel](#beispiel-der-rollende-lieferwagen)
+- [Konzentration](#konzentration): wenn dich beim Halten etwas stört
 - [Gespür](#gespür): Magie und Verborgenes wahrnehmen
 - [Eigenfeld](#eigenfeld): warum sich Dinge und Lebewesen sträuben
 - [Magischer Widerstand](#magischer-widerstand): Lebewesen verändern
@@ -44,6 +45,16 @@ Ein leerer Lieferwagen rollt langsam auf einen eingeklemmten Mann zu. Durch die 
 | Handbremse magisch anziehen, der Wagen bremst sich selbst | Kontrolle + Telekinese | 1 |
 
 Mina hat 4 Ströme und hält schon eine Werkzeugkiste in der Luft, das bindet 2. Handbremse und Jackenschlaufe gehen trotzdem. Um den Wagen aufzuhalten, muss sie die Kiste erst fallen lassen.
+
+## Konzentration
+
+Hältst du einen Zauber und verlierst Lebenspunkte oder wirst durch einen Eingriff oder Nebeneffekt gestört, würfelst du Willenskraft + [Selbstbeherrschung](fertigkeiten.md#körper-und-kampf). Mit 1 Erfolg hältst du alles fest. Sonst enden alle Zauber, die du gerade hältst, auch dein [Schild](core-rules.md#schild).
+
+- **Ein Wurf pro Treffer,** egal wie viele Zauber du hältst.
+- **Kein Schaden, kein Wurf:** Fängt dein Schild alles ab, bleibst du konzentriert.
+- **Selbst handeln stört nicht:** Du darfst dabei zaubern, schießen und laufen.
+
+**Beispiel.** Mina hält einen Schild und eine Kiste. Eine Kugel prallt ab, nichts passiert. Dann trifft sie ein Messer. Sie würfelt Willenskraft + Selbstbeherrschung, hat 0 Erfolge und verliert beides.
 
 ## Gespür
 

@@ -10,10 +10,10 @@ Was in den Regeln noch fehlt, unsicher oder ungeprüft ist. Ist ein Punkt geklä
 
 | Punkt | Art | Worum es geht |
 | --- | --- | --- |
-| [Normaler Kampf](core-rules.md#kampf) | Entscheiden | Für Nahkampf und Schusswaffen verweisen wir auf TNO. Dort gelten andere Würfel und andere Lebenspunkte, und die Balance ist fraglich. |
+| [Waffen](waffen.md) | Prüfen | Waffen machen mit 1 Erfolg so viel Schaden wie Zauber mit 2 oder 3. Bleibt Magie daneben reizvoll? Passen Schaden und Rüstung am Tisch? |
 | [Schild](core-rules.md#schild) | Prüfen | Ist der ausgerichtete Schild für 2 Erfolge und 2 Magieströme zu mächtig? Kann die Gegnerseite nur eine Disziplin, macht er sie fast harmlos. Lohnt sich daneben der allgemeine mit 2 Schaden weniger je Stufe? |
 | [Rettung und Erste Hilfe](core-rules.md#verletzung-und-heilung) | Prüfen | Gelingt die Rettung meist rechtzeitig, und lohnt sich Erste Hilfe neben Vitalurgie? |
-| [Getroffen beim Zaubern](zaubern.md#magieströme) | Entscheiden | Bisher passiert nichts. Möglich wäre, dass Schaden kurz Magieströme bindet. |
+| [Konzentration](zaubern.md#konzentration) | Prüfen | Bricht sie zu oft oder zu selten? Gegen Nahkampf lohnt sich ein Schild ohnehin nicht, siehe [Duelle](../werkzeuge/wahrscheinlichkeiten.md#schild-gegen-waffen). |
 | [Eingriffe](fertigkeiten.md#eingriffe) | Prüfen | Sind Stören, Betäuben und Ausschalten neben normalen Angriffen gleich viel wert? |
 | [Dazwischengehen](kampf-optionen.md#dazwischengehen) | Prüfen | Wie stark ist eine hohe Initiative damit? |
 | [Mit Magie abwehren](core-rules.md#kampf) | Prüfen | Passen die Kosten in Magieströmen, oder verdrängt es das Ausweichen? |

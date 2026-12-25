@@ -27,5 +27,5 @@ Du würfelst einen [magischen Wert](core-rules.md#attribute) und eine [magische 
 | 4 Sehr schwer | Einem ganzen Haus den Strom nehmen (Macht + Galvanik) | Zehn volle Gläser einzeln durch die Luft führen (Kontrolle + Telekinese) | Begabten in einer Menschenmenge aufspüren (Gespür + Auramantie) |
 | 5 Meisterhaft | Stahlschloss ohne Flamme durchglühen (Macht + Thermik) | Trugbild eines Menschen, auf das seine Freunde hereinfallen (Kontrolle + Illusion) | Unbekannte Magie auf Anhieb verstehen (Gespür + Magiekunde) |
 | 6 Außergewöhnlich | Zimmerbrand die Hitze entziehen (Macht + Thermik) | Einzelne Daten auf einem Chip ohne Berührung löschen (Kontrolle + Technomantie) | Sorgfältig verborgenen Zauber entdecken (Gespür + Magiekunde) |
-| 7 Weltklasse | Blitzschlag umlenken (Macht + Galvanik) | Abgefeuerte Kugel um jemanden herumlenken (Kontrolle + Telekinese) | Tage alte Magie einer Person zuordnen (Gespür + Magiekunde) |
+| 7 Weltklasse | Blitzschlag umlenken (Macht + Galvanik) | Abgefeuerte Kugel zurück in den Lauf lenken (Kontrolle + Telekinese) | Tage alte Magie einer Person zuordnen (Gespür + Magiekunde) |
 | 8 Legendär | Brechende Brücke vom Ufer aus halten, bis der Bus drüber ist (Macht + Telekinese) | Jeden Regentropfen über einem Platz einzeln lenken (Kontrolle + Telekinese) | Fremdes Ritual durchschauen, während es läuft (Gespür + Magiekunde) |

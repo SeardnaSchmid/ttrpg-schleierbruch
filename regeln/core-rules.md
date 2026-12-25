@@ -160,7 +160,7 @@ Ihr sagt, was ihr tut, und die Spielleitung beschreibt, was geschieht. Gewürfel
 
 ### Kampf
 
-Hier steht, wie Magie im Kampf wirkt. Für Nahkampf, Schusswaffen, Parade und Rüstung gelten die Kampfregeln von TNO.
+Hier stehen der Ablauf und die Magie im Kampf. Schaden, Parade und Rüstung für Nahkampf und Schusswaffen stehen unter [Waffen](waffen.md).
 
 1. **Initiative:** Alle würfeln einmal zu Kampfbeginn W10 + (2 × Beweglichkeit + Sinnesschärfe) / 3, aufgerundet. Bei Gleichstand hat die höhere Beweglichkeit Vorrang, sonst der Zufall.
 2. **Reihenfolge:** In jeder Runde handelt zuerst, wer die höchste Initiative hat, dann geht es abwärts.
@@ -185,7 +185,7 @@ Hier steht, wie Magie im Kampf wirkt. Für Nahkampf, Schusswaffen, Parade und R�
 
 - **Selbstbeherrschung ist eine Fertigkeit** und gibt dir die Würfel, dein Attribut Willenskraft ist die Schwelle. Wer sie nie gelernt hat, wehrt sich [ungelernt](#fertigkeiten).
 - **Mit Magie abwehren:** Begabte können stattdessen Kontrolle + eine [passende Disziplin](fertigkeiten.md#für-alle-gilt) würfeln, etwa um den Kiesel wegzulenken. Das bindet so viele [Magieströme](zaubern.md#magieströme), wie der Angriff Erfolge braucht, gegen Waffen 2.
-- **[Schild](#schild):** Wer ihn vorher hochzieht, bekommt weniger Schaden oder lässt eine Disziplin ganz abprallen.
+- **[Schild](#schild):** Wer ihn vorher hochzieht, bekommt weniger Schaden oder lässt eine Disziplin ganz abprallen. Gegen Nahkampf hilft er nicht.
 - **Mehrere Angriffe:** Du darfst jeden abwehren. Jede weitere Abwehr in der Runde hat 1 Würfel weniger als die davor, mindestens aber 1.
 - **[Andere schützen](#andere-schützen):** Wer schneller ist als der Angreifer, darf für jemand anderen abwehren.
 - **[Eingriffe](fertigkeiten.md#eingriffe):** Hier würfelst du nicht mit Selbstbeherrschung. Dein Attribut Willenskraft nimmt dem Angreifer schon Würfel. Zusätzlich hilft nur Magie: eine passende Abwehr oder ein [Schild](#schild).
@@ -219,25 +219,29 @@ Ein Schild steht, bevor der Angriff kommt. Du ziehst ihn in deinem Zug hoch und 
 | Voraussetzung | keine | die [passende Disziplin](fertigkeiten.md#für-alle-gilt) mindestens auf 2 |
 | Nötige Erfolge | 1 je Stufe, du wählst die Stufe vorher | 2 |
 | Magieströme, solange er steht | 1 je Stufe | 2 |
-| Wirkung | **Jeder Zauber, der dich trifft, wirkt je Stufe 1 Erfolg kleiner.** Das sind 2 Schaden weniger je Stufe. | Was diese Disziplin aufhalten kann, prallt ganz ab, egal wie groß. |
-| Hilft nicht gegen | alles ohne Magie, etwa Kugeln | alles andere |
+| Wirkung | **Jeder Zauber, der dich trifft, wirkt je Stufe 1 Erfolg kleiner.** Das sind 2 Schaden weniger je Stufe, auch bei Geschossen wie Kugeln und Pfeilen. | Was diese Disziplin aufhalten kann, prallt ganz ab, egal wie groß. Auf Telekinese ausgerichtet hält er auch alle Geschosse ab. |
+| Hilft nicht gegen | Nahkampf und Gefahren ohne Magie, etwa einen Sturz | Nahkampf und alles andere |
 
 - **Zum Ausrichten reicht Stufe 2:** Du musst die Kraft kennen, die du aufhältst, aber nicht gut darin sein. Gewürfelt wird immer mit Bannkunst, auch wenn die andere Disziplin niedriger ist.
 - **Kein Schaden, kein Effekt:** Drückt der Schild den Schaden auf 0, kommt auch kein [Nebeneffekt](kampf-optionen.md#nebeneffekte) durch.
 - **Abwehren darfst du trotzdem.** Der allgemeine Schild hilft erst, wenn du getroffen wirst. Prallt etwas am ausgerichteten Schild ab, musst du dich nicht wehren.
 - **Der Wurf des Angreifers bleibt, wie er ist.** Der allgemeine Schild schwächt nur, was bei dir ankommt.
 - **[Eingriffe](fertigkeiten.md#eingriffe) werden genauso kleiner:** Ein Eingriff mit 3 Erfolgen schaltet dich aus. Mit Stufe 1 wirkt er wie einer mit 2 und betäubt dich nur, mit Stufe 2 stört er dich, mit Stufe 3 passiert nichts.
+- **Nur Zauber und schnelle Geschosse:** Faust, Messer und Schwert sind zu langsam und gehen durch jeden Schild hindurch.
+- **Nach außen ist er offen:** Du kannst aus ihm heraus zaubern und schießen.
 - **Umstellen heißt neu hochziehen:** Das kostet wieder deinen Zug.
-- **Er schützt nur dich** und steht, bis du ihn loslässt oder kampfunfähig wirst.
+- **Er schützt nur dich** und steht, bis du ihn loslässt, die [Konzentration](zaubern.md#konzentration) verlierst oder kampfunfähig wirst.
 - **Um ihn herum geht es immer:** Er hält nur auf, was durch ihn hindurchmuss. Gegen Schlamm unter deinen Füßen oder Nebel vor deinen Augen hilft er nicht.
 
 So viel Schaden kommt durch einen allgemeinen Schild, ohne Extra-Erfolge:
 
-| Zauber | Ohne Schild | Stufe 1 | Stufe 2 | Stufe 3 |
+| Angriff | Ohne Schild | Stufe 1 | Stufe 2 | Stufe 3 |
 | --- | ---: | ---: | ---: | ---: |
 | Kiesel | 2 | 0 | 0 | 0 |
 | Stein | 4 | 2 | 0 | 0 |
 | Felsbrocken | 6 | 4 | 2 | 0 |
+| Pistole | 4 | 2 | 0 | 0 |
+| Schwert | 4 | 4 | 4 | 4 |
 
 **Beispiel.** Mina hat einen allgemeinen Schild der Stufe 1. Ein Kiesel trifft sie mit 2 Extra-Erfolgen, das wären 2 + 2 = 4 Schaden. Der Schild nimmt 2 weg, also verliert sie 2 Lebenspunkte. Hätte sie Telekinese mindestens auf 2 und den Schild darauf ausgerichtet, würde der Kiesel abprallen. Ein Blitz käme dort aber voll durch.
 
@@ -312,7 +316,8 @@ Die Werte gelten für [Startfiguren](figuren.md#figur-bauen). Mehr dazu unter [W
 
 - [Figuren](figuren.md): eine Figur bauen, steigern und XP erhalten.
 - [Zaubern](zaubern.md): Magieströme, Gespür, Eigenfeld und magischer Widerstand.
-- [Optionale Kampfregeln](kampf-optionen.md): dazwischengehen, Nebeneffekte.
+- [Waffen](waffen.md): Nahkampf, Schusswaffen, Parade und Rüstung.
+- [Optionale Kampfregeln](kampf-optionen.md): dazwischengehen, Nebeneffekte, Manöver.
 - [Fertigkeiten](fertigkeiten.md): was jede Fertigkeit kann und wo sie aufhört.
 - [Schwierigkeiten](schwierigkeiten.md): Beispiele für 1 bis 8 Erfolge.
 - [Wahrscheinlichkeiten](../werkzeuge/wahrscheinlichkeiten.md): wie oft ein Wurf gelingt.
