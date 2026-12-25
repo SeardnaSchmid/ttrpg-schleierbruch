@@ -10,7 +10,7 @@ In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen T
 - **Horn für alles, was schützt.**
 - **Wolle und Fell für alles, was warm hält.**
 - **Herz für alles, was viel Kraft braucht und nie aussetzen darf.**
-- **Ein Zauberstab muss zu seinem Besitzer passen.** Gute Werkstätten lassen Kunden deshalb viele ausprobieren.
+- **Ein Zauberstab gewöhnt sich an seinen Besitzer,** wie ein Schuh, den man einläuft. Ein fremder Stab bockt am Anfang.
 
 Eine erfahrene Schmiedin hört am Klang, wie lange ein Kern noch hält, und tauscht ihn rechtzeitig aus.
 
@@ -18,7 +18,7 @@ Nur **warum** das alles so ist, weiß niemand sicher. Auch Stahl wurde geschmied
 
 ## Woher die Kerne kommen
 
-Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten und scheren, ein Drache nicht.
+Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten und beernten, ein Drache nicht.
 
 | Wer | Welche Tiere | Was sie liefern | Preis |
 | --- | --- | --- | --- |
@@ -26,15 +26,15 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 | **Hüter** | scheue Tiere, die im Stall eingehen, etwa Greife und Einhörner | Federn, Haar und etwas Horn | teuer |
 | **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Drachen | Herz, Knochen und Schuppen | sehr teuer |
 
-- **Farmen** scheren ihre Herden regelmäßig. Von ihnen stammen heute die meisten Kerne.
-- **Hüter** betreuen verborgene Reviere, oft seit Generationen in derselben Familie. Einmal im Jahr treiben sie die Tiere zusammen, scheren sie und lassen sie wieder frei. Dieser **Trieb** ist zugleich ein Fest.
+- **Farmen** ernten bei ihren Herden mehrmals im Jahr. Von ihnen stammen heute die meisten Kerne.
+- **Hüter** betreuen verborgene Reviere, oft seit Generationen in derselben Familie. Einmal im Jahr treiben sie die Tiere zusammen, nehmen ihnen etwas ab und lassen sie wieder frei. Dieser **Trieb** ist zugleich ein Fest. Von „Ernte“ zu sprechen, gilt hier als respektlos.
 - **Jäger** erlegen einzelne Tiere und verwerten alles. Ein Drachenherz kann eine Gruppe reich machen oder umbringen.
 
-Viele Hüter verachten die Farmen, weil dort zu oft geschoren wird. Die Farmen halten dagegen, dass sich ohne sie kaum jemand einen Kern leisten könnte.
+Viele Hüter verachten die Farmen, weil dort zu oft geerntet wird. Die Farmen halten dagegen, dass sich ohne sie kaum jemand einen Kern leisten könnte.
 
-## Das Schnittfieber
+## Der Erntewahn
 
-Jede Schur schwächt das Tier ein wenig. Wer zu oft geschoren wurde, kann an einer gefürchteten Seuche erkranken. Ihr Verlauf ist gut bekannt:
+Jede Ernte schwächt das Tier ein wenig. Nach zu vielen kann es an einer gefürchteten Seuche erkranken. Ihr Verlauf ist gut bekannt:
 
 1. **Schwach:** Das Tier frisst schlecht und schläft viel.
 2. **Plötzlich fit:** Es frisst wieder und wirkt gesünder als zuvor.
@@ -42,12 +42,12 @@ Jede Schur schwächt das Tier ein wenig. Wer zu oft geschoren wurde, kann an ein
 
 Ganze Farmen sind so schon untergegangen. Deshalb gibt es eine **Seuchenverordnung:**
 
-- Nach einer festen Zahl von Schuren wird ein Farmtier geschlachtet, bevor die Seuche ausbrechen kann.
+- Nach einer festen Zahl von Ernten wird ein Farmtier geschlachtet, bevor die Seuche ausbrechen kann.
 - Erholt sich ein geschwächtes Tier plötzlich, wird es sofort getötet.
 - Bricht die Seuche trotzdem aus, wird die ganze Herde getötet.
 - Kontrolleure prüfen die Farmen regelmäßig.
 
-In den Revieren ist das Schnittfieber selten, denn dort wird nur einmal im Jahr geschoren. Bricht es doch aus, läuft das Tier frei herum, und die Hüter rufen Jäger zu Hilfe.
+In den Revieren ist der Erntewahn selten, denn dort gibt es nur einen Trieb im Jahr. Bricht er doch aus, läuft das Tier frei herum, und die Hüter rufen Jäger zu Hilfe.
 
 Den Erreger sucht die Forschung bis heute.
 

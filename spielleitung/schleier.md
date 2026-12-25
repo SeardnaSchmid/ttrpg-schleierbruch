@@ -37,23 +37,23 @@ Die Regeln der Runenschmiede stimmen. Ihnen fehlt nur der Grund:
 | Die Magier wissen | Der Grund dahinter |
 | --- | --- |
 | Federn fliegen, Horn schützt, Wolle wärmt, ein Herz setzt nie aus. | Das Stück Seele erinnert sich, wofür das Tier diesen Teil gebraucht hat. |
-| Ein Stab muss zu seinem Besitzer passen. | Zwei Seelen müssen miteinander auskommen. |
+| Ein Stab gewöhnt sich an seinen Besitzer. | Zwei Seelen lernen, miteinander auszukommen. |
 | Ein Kern hält nur eine bestimmte Zeit. | Das Stück Seele kehrt langsam auf die andere Seite zurück. |
-| Nach zu vielen Schuren droht das Schnittfieber. | Es ist keine Krankheit. Aus dem Tier wird ein [Ungeheuer](#woher-die-ungeheuer-kommen). |
+| Nach zu vielen Ernten droht der Erntewahn. | Es ist keine Krankheit. Aus dem Tier wird ein [Ungeheuer](#woher-die-ungeheuer-kommen). |
 
 ## Woher die Ungeheuer kommen
 
-Offiziell gibt es nur eine Seuche, das [Schnittfieber](../welt/kerne.md#das-schnittfieber). Einen Erreger wird aber niemand finden, denn es ist keine Krankheit:
+Offiziell gibt es nur eine Seuche, den [Erntewahn](../welt/kerne.md#der-erntewahn). Einen Erreger wird aber niemand finden, denn es ist keine Krankheit:
 
 | Phase | Was alle sehen | Was wirklich geschieht |
 | --- | --- | --- |
-| 1 | Das Tier ist schwach. | Ihm fehlt Seele, und seine Aura wird mit jeder Schur dünner. |
+| 1 | Das Tier ist schwach. | Ihm fehlt Seele, und seine Aura wird mit jeder Ernte dünner. |
 | 2 | Es ist plötzlich wieder fit. | Etwas von der anderen Seite ist eingezogen. |
 | 3 | Es greift alles an, und die Nachbartiere kränkeln. | Das Ungeheuer zeigt sich. Was von drüben kommt, greift auf Tiere über, deren Aura auch schon dünn ist. |
 
 Die Seuchenverordnung wirkt trotzdem. Wer rechtzeitig schlachtet, verhindert, dass ein Ungeheuer entsteht. Alle Beteiligten handeln vernünftig und bekämpfen nur das Falsche.
 
-- **Auf den Farmen** entstehen die meisten Ungeheuer, weil dort am häufigsten geschoren wird.
+- **Auf den Farmen** entstehen die meisten Ungeheuer, weil dort am häufigsten geerntet wird.
 - **In den Revieren** sind sie selten, laufen aber frei herum.
 - **Durch die Jagd** entstehen keine. Ein erlegtes Tier hat keine Aura mehr, durch die etwas hereinkommt.
 
@@ -62,7 +62,7 @@ Die Seuchenverordnung wirkt trotzdem. Wer rechtzeitig schlachtet, verhindert, da
 Verrate nichts davon direkt, die Gruppe soll es sich selbst zusammensetzen. Mögliche Spuren:
 
 - Ein neuer Farmer erzählt stolz, dass sein krankes Tier endlich wieder frisst.
-- Eine alte Hüterin sagt, ihre Familie habe schon immer nur einmal im Jahr geschoren, sonst komme „der Fremde“.
+- Eine alte Hüterin sagt, in ihrer Familie habe es schon immer nur einen Trieb im Jahr gegeben, sonst komme „der Fremde“.
 - Eine Farm am Stadtrand hat einen Ausbruch nicht gemeldet, um ihre Herde zu retten.
-- Das Schnittfieber trifft nie Tiere, die noch nie geschoren wurden, auch wenn sie daneben stehen.
+- Der Erntewahn trifft nie Tiere, die noch nie beerntet wurden, auch wenn sie daneben stehen.
 - In einem alten Untersuchungsbericht ist die Stelle geschwärzt, an der der Erreger stehen müsste.
