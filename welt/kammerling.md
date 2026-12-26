@@ -1,6 +1,6 @@
 # Der Kammerling
 
-Ein [Tierwesen](tierwesen.md), das sich kleine Löcher zu großen Höhlen macht.
+Ein [Tierwesen](tierwesen.md), das mit [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) aus kleinen Löchern große Höhlen macht.
 
 ## Aussehen
 

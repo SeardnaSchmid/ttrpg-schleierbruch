@@ -1,6 +1,6 @@
 # Der Glimmer
 
-Ein [Tierwesen](tierwesen.md), das den Sommer im Fell speichert.
+Ein [Tierwesen](tierwesen.md), das mit [Thermik](../regeln/fertigkeiten.md#thermik) den Sommer im Fell speichert.
 
 ## Aussehen
 

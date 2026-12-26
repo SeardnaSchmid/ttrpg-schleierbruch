@@ -1,6 +1,6 @@
 # Das Wolkenhuhn
 
-Ein [Tierwesen](tierwesen.md), das Gefahren einfach nach oben entkommt.
+Ein [Tierwesen](tierwesen.md), das Gefahren mit [Telekinese](../regeln/fertigkeiten.md#telekinese) einfach nach oben entkommt.
 
 ## Aussehen
 

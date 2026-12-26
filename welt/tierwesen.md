@@ -2,18 +2,18 @@
 
 Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. Uneingeweihte kennen sie höchstens aus Märchen. Was man aus ihnen gewinnt, steht unter [Kerne und ihre Herkunft](kerne.md).
 
-| Wesen | Wo es lebt | Wozu es zaubert | Was man gewinnt |
-| --- | --- | --- | --- |
-| **[Kammerling](kammerling.md)** | in Erdhöhlen und auf Farmen | baut sich ein sicheres Versteck mit viel Platz | Haut der Kehltasche |
-| **[Glimmer](glimmer.md)** | auf Farmen und sonnigen Hängen | speichert Wärme für den Winterschlaf | Wolle |
-| **[Wolkenhuhn](wolkenhuhn.md)** | auf Wiesen und Farmen | steigt bei Gefahr nach oben | Daunen |
-| **Greif** | in den Revieren der Hüter | trägt seinen schweren Körper bei der Jagd in die Luft | Federn |
-| **Einhorn** | in den Revieren der Hüter | wehrt Räuber ab | Haar und etwas Horn |
-| **Drache** | wild und sehr selten | weiß niemand genau | Herz, Knochen und Schuppen |
+| Wesen | Disziplin | Wo es lebt | Wozu es zaubert | Was man gewinnt |
+| --- | --- | --- | --- | --- |
+| **[Kammerling](kammerling.md)** | [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) | in Erdhöhlen und auf Farmen | baut sich ein sicheres Versteck mit viel Platz | Haut der Kehltasche |
+| **[Glimmer](glimmer.md)** | [Thermik](../regeln/fertigkeiten.md#thermik) | auf Farmen und sonnigen Hängen | speichert Wärme für den Winterschlaf | Wolle |
+| **[Wolkenhuhn](wolkenhuhn.md)** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | auf Wiesen und Farmen | steigt bei Gefahr nach oben | Daunen |
+| **Greif** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | in den Revieren der Hüter | trägt seinen schweren Körper bei der Jagd in die Luft | Federn |
+| **Einhorn** | [Bannkunst](../regeln/fertigkeiten.md#bannkunst) | in den Revieren der Hüter | hebt die Magie von Raubtieren auf | Haar und etwas Horn |
+| **Drache** | unbekannt | wild und sehr selten | weiß niemand genau | Herz, Knochen und Schuppen |
 
 ## Wozu ein Tier zaubert
 
-Kein Tierwesen zaubert zum Spaß. Seine Magie hilft ihm beim Überleben, so wie anderen Tieren Krallen oder ein Tarnfell: Es versteckt sich damit, schafft sich einen Vorteil oder jagt.
+Jedes Tierwesen beherrscht eine Disziplin, und zu dieser Disziplin passt auch sein [Kern](kerne.md). Kein Tierwesen zaubert zum Spaß. Seine Magie hilft ihm beim Überleben, so wie anderen Tieren Krallen oder ein Tarnfell: Es versteckt sich damit, schafft sich einen Vorteil oder jagt.
 
 ## Der richtige Zeitpunkt
 
