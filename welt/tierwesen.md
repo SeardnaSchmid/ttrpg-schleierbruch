@@ -18,7 +18,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten, Stollen, Kellern und Tunneln | Haut | Jäger |
 | **[Trugwels](#der-trugwels)** | riesiger Wels, über dem tiefes Wasser flach aussieht | in Flüssen, Seen, Kanälen und Hafenbecken | Barteln | Jäger |
 | **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Pfotenhaar | Jäger |
-| **[Lockfuchs](#der-lockfuchs)** | ruft seine Beute mit vertrauter Stimme | auf Heiden und Wiesen | Stimmbänder | Jäger |
+| **[Lockfuchs](#der-lockfuchs)** | ruft seine Beute mit vertrauter Stimme | auf Heiden und Wiesen, in Parks und Hinterhöfen | Stimmbänder | Jäger |
 | **[Diebshäher](#der-diebshäher)** | sieht, wer hier was versteckt hat | in Laubwäldern | blaue Flügelfeder | Hüter |
 | **[Murmler](#der-murmler)** | erschrickt immer mit der ganzen Kolonie | auf Bergwiesen | Nackenhaar | Hüter |
 | **[Seerind](#das-seerind)** | grast am Seegrund und atmet unter Wasser | in klaren Seen und an ihren Ufern | Milch | Farmen |
@@ -490,6 +490,7 @@ Er ist sandfarben, hochbeinig und hat auffallend große Ohren. Beim Rufen bewegt
 #### Lebensweise
 
 - **Jagd:** Ein Wolkenhuhn in der Luft erreicht er nicht. Also liegt er im hohen Gras und piept wie ein verirrtes Küken, bis die Henne herunterkommt.
+- **In der Stadt** wohnt er in Parks, auf Friedhöfen und in Hinterhöfen und lockt Tauben, Ratten und Katzen an. Weil er dort ständig Menschen hört, kann er viele ihrer Stimmen.
 - **Lernen:** Er kann nur Stimmen, die er selbst gehört hat. Junge Füchse liegen deshalb nächtelang neben den Herden und lauschen.
 - **Zusammenleben:** Paare rufen einander mit der ersten Stimme, die sie gemeinsam gelernt haben.
 - **Menschen** jagt er nicht. Er probiert aber gern neue Stimmen aus, auch ihre.
