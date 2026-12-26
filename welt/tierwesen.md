@@ -4,25 +4,25 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 
 ## Übersicht
 
-| Wesen | Kurz gesagt | Lebt | Was man gewinnt | Wer es nimmt |
-| --- | --- | --- | --- | --- |
-| **[Kammerling](#der-kammerling)** | katzengroßer Gräber, dessen Höhle innen riesig ist | in der Erde und auf Farmen | Haut der Kehltasche, Tasthaare | Farmen |
-| **[Glimmer](#der-glimmer)** | zottelig wie ein Pony, speichert den Sommer im Fell | auf sonnigen Hängen und Farmen | Wolle, Ohrbüschel | Farmen |
-| **[Wolkenhuhn](#das-wolkenhuhn)** | flauschig und flügellos, steigt bei Gefahr auf | auf Wiesen und Farmen | Daunen, Eier | Farmen |
-| **[Greif](#der-greif)** | vorn Adler, hinten Löwe, legt sein Nest mit Gold aus | in Bergrevieren | Federn, etwas Krallenabrieb | Hüter |
-| **[Einhorn](#das-einhorn)** | scheu und silbergrau, hinterlässt keine Spuren | in alten Wäldern | Schweifhaar, etwas Horn, Hufspäne | Hüter |
-| **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Stirnknoten, Ohrpinsel | Jäger |
-| **[Regenunke](#die-regenunke)** | daumengroß, ruft einen Tag vor dem Unwetter | in Tümpeln und Bächen | Laich | Fischer und Bauern |
-| **[Britzel](#der-britzel)** | mausgroßer Kabelnager, der Strom im Schwanz sammelt | in Hauswänden und Kellern | Schwanzquaste | Farmen |
-| **[Gratbock](#der-gratbock)** | Steinbock, an dessen Bart jede Magie abprallt | auf Felsgraten im Hochgebirge | Barthaar | Hüter |
-| **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten, Stollen, Kellern und Tunneln | Haut | Jäger |
-| **[Trugwels](#der-trugwels)** | riesiger Wels, über dem tiefes Wasser flach aussieht | in Flüssen, Seen, Kanälen und Hafenbecken | Barteln | Jäger |
-| **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Pfotenhaar | Jäger |
-| **[Lockvogel](#der-lockvogel)** | grauer Vogel, der seine Beute mit vertrauter Stimme ruft | auf Heiden, in Parks und auf Friedhöfen | Stimmbänder | Jäger |
-| **[Diebshäher](#der-diebshäher)** | sieht, wer hier was versteckt hat | in Laubwäldern | blaue Flügelfeder | Hüter |
-| **[Murmler](#der-murmler)** | erschrickt immer mit der ganzen Kolonie | auf Bergwiesen | Nackenhaar | Hüter |
-| **[Seerind](#das-seerind)** | grast am Seegrund und atmet unter Wasser | in klaren Seen und an ihren Ufern | Milch | Farmen |
-| **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
+| Wesen | Kurz gesagt | Lebt | Frisst | Was man gewinnt | Wer es nimmt |
+| --- | --- | --- | --- | --- | --- |
+| **[Kammerling](#der-kammerling)** | katzengroßer Gräber, dessen Höhle innen riesig ist | in der Erde und auf Farmen | Wurzeln, Knollen, Nüsse, Käferlarven | Haut der Kehltasche, Tasthaare | Farmen |
+| **[Glimmer](#der-glimmer)** | zottelig wie ein Pony, speichert den Sommer im Fell | auf sonnigen Hängen und Farmen | Heu, Disteln, Heidekraut | Wolle, Ohrbüschel | Farmen |
+| **[Wolkenhuhn](#das-wolkenhuhn)** | flauschig und flügellos, steigt bei Gefahr auf | auf Wiesen und Farmen | Körner, Samen, Insekten, Unkenlaich | Daunen, Eier | Farmen |
+| **[Greif](#der-greif)** | vorn Adler, hinten Löwe, legt sein Nest mit Gold aus | in Bergrevieren | Hirsche, Wildschweine | Federn, etwas Krallenabrieb | Hüter |
+| **[Einhorn](#das-einhorn)** | scheu und silbergrau, hinterlässt keine Spuren | in alten Wäldern | Moos, Rinde, Giftpflanzen | Schweifhaar, etwas Horn, Hufspäne | Hüter |
+| **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Rehe, Hasen, müde Wolkenhühner | Stirnknoten, Ohrpinsel | Jäger |
+| **[Regenunke](#die-regenunke)** | daumengroß, ruft einen Tag vor dem Unwetter | in Tümpeln und Bächen | Mücken | Laich | Fischer und Bauern |
+| **[Britzel](#der-britzel)** | mausgroßer Kabelnager, der Strom im Schwanz sammelt | in Hauswänden und Kellern | Strom, Samen, Krümel | Schwanzquaste | Farmen |
+| **[Gratbock](#der-gratbock)** | Steinbock, an dessen Bart jede Magie abprallt | auf Felsgraten im Hochgebirge | Gräser, Flechten, Salz | Barthaar | Hüter |
+| **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten, Stollen, Kellern und Tunneln | Mäuse, Kröten, Britzel, junge Kammerlinge | Haut | Jäger |
+| **[Trugwels](#der-trugwels)** | riesiger Wels, über dem tiefes Wasser flach aussieht | in Flüssen, Seen, Kanälen und Hafenbecken | Fische, Enten, junge Seerinder | Barteln | Jäger |
+| **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Britzel, Tauben, Ratten | Pfotenhaar | Jäger |
+| **[Lockvogel](#der-lockvogel)** | grauer Vogel, der seine Beute mit vertrauter Stimme ruft | auf Heiden, in Parks und auf Friedhöfen | kleine Vögel, Mäuse, große Insekten | Stimmbänder | Jäger |
+| **[Diebshäher](#der-diebshäher)** | sieht, wer hier was versteckt hat | in Laubwäldern | Nüsse und Eicheln, am liebsten fremde | blaue Flügelfeder | Hüter |
+| **[Murmler](#der-murmler)** | erschrickt immer mit der ganzen Kolonie | auf Bergwiesen | Kräuter | Nackenhaar | Hüter |
+| **[Seerind](#das-seerind)** | grast am Seegrund und atmet unter Wasser | in klaren Seen und an ihren Ufern | Wasserpflanzen | Milch | Farmen |
+| **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | unbekannt | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
 
@@ -32,7 +32,7 @@ Nach diesen Regeln ist jedes Wesen gebaut:
 
 1. **Kein Tier zaubert zum Spaß.** Jede Fähigkeit hilft beim Überleben, etwa bei Flucht, Jagd, Nestbau, Partnersuche oder im Winter.
 2. **Die Magie sitzt in einem Körperteil** und gehört zu einer [Disziplin](../regeln/fertigkeiten.md#magische-fertigkeiten).
-3. **Erst das Tier, dann die Disziplin.** Ein Tier entsteht aus seinem Verhalten.
+3. **Erst das Tier, dann die Disziplin.** Zuerst steht fest, was es frisst. Daraus folgen Lebensraum und Verhalten und am Ende die Magie. Bei jedem Tier steht deshalb dabei, wovon es lebt.
 4. **Jedes Tierwesen ist älter als die moderne Technik.** Seine Magie half ihm schon in der Natur. Lebt es heute in der Stadt, hat es sich dort angepasst.
 
 **Zutaten**
@@ -344,6 +344,7 @@ Eine daumengroße Kröte mit goldenen Augen, die mit [Chronomantie](../regeln/fe
 
 Ein mausgroßer Nager mit abstehendem Fell, der mit [Galvanik](../regeln/fertigkeiten.md#galvanik) Strom sammelt.
 
+- **Nahrung:** Er lebt vor allem von Strom, dazu frisst er Samen und Krümel.
 - **Lebensweise:** Er wohnt in Hauswänden und knabbert Kabel an. Der Strom wandert in die Schwanzquaste. Packt ihn eine Katze, bekommt sie einen Schlag.
 - **Herkunft:** Früher lebte er in hohlen Bäumen auf Hügeln und lud sich bei Gewitter auf. Das reichte ihm oft wochenlang. Dann kamen die Stromleitungen, und er zog in die Häuser, weil es dort jeden Tag Strom gibt.
 - **Nachbarn:** Sein Nest polstert er mit gestohlener Glimmerwolle.
