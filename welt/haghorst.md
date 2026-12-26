@@ -19,7 +19,15 @@ Haghorst steht in der Uckermark, mitten auf einem riesigen ehemaligen Truppenüb
 
 **Der Name** ist alt. Ein Hag ist die Hecke zwischen Dorf und Wildnis, ein Horst ein Nest oder ein kleines Gehölz.
 
-**Die Tür** verbindet Haghorst mit Berlin. Raumfalter haben zwei Türen so verschränkt, dass sie direkt aneinanderliegen: Eine steht in einem Berliner Hinterhof, die andere auf dem Gutshof. Wer in Berlin hindurchgeht, steht mit dem nächsten Schritt in der Uckermark. Eine Rune mit einem Kern vom [Kammerling](tierwesen.md#der-kammerling) hält sie offen. So kommt man nur dorthin, wo jemand eine solche Tür gebaut hat.
+## Der Weg nach Berlin
+
+Der Zugang liegt im U-Bahnhof Alexanderplatz. Dort kreuzen sich mehrere Linien, und täglich laufen Tausende durch ein Gewirr aus Gängen. Niemandem fällt auf, wer wo abbiegt. Einer der Fußgängertunnel gilt seit Jahren als geschlossen.
+
+- **Was Uneingeweihte sehen:** eine gekachelte Wand. Eine Rune mit den Barteln vom [Trugwels](tierwesen.md#der-trugwels) hält dieses Trugbild.
+- **Was sie spüren:** Hier gibt es nichts, und hier wollen sie nicht hin. Sie gehen einfach weiter und achten auch nicht darauf, wer abbiegt. Das bewirkt eine zweite Rune mit dem Stirnknoten vom [Dämmerluchs](tierwesen.md#der-dämmerluchs). Beide wirken nur auf Menschen, deren Aura geschlossen ist.
+- **Was Begabte sehen:** einen offenen Gang nach rechts. An seinem Ende steht eine Tür.
+- **Die Tür:** Raumfalter haben zwei Türen so verschränkt, dass sie direkt aneinanderliegen. Mit dem nächsten Schritt steht man auf dem Gutshof in der Uckermark. Ein Kern vom [Kammerling](tierwesen.md#der-kammerling) hält sie offen. So kommt man nur dorthin, wo jemand eine solche Tür gebaut hat.
+- **Wenn ein Kern nachlässt,** steht plötzlich ein verwirrter Pendler in einem Gang, den es nicht geben dürfte. Dann kommt die [Wacht](wacht.md).
 
 ## Auf dem Campus
 

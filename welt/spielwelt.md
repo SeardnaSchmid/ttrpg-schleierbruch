@@ -6,7 +6,7 @@ Was alle am Tisch über die Welt wissen dürfen. Würfe und Zahlen stehen im [Re
 
 In unserer Gegenwart lebt eine verborgene magische Gesellschaft. Allein in Deutschland ist jeder tausendste Mensch begabt. Diese 84.000 Menschen haben eigene Schulen, Kliniken und Gerichte. Nur einige staatliche Stellen wissen davon, und ein Abkommen hält beide Seiten im Frieden.
 
-Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieht auf den Campus der Akademie Haghorst, versteckt in einem Sperrgebiet in der Uckermark, und studiert dort Magie. Eine Tür führt mit einem Schritt nach Berlin. Zu Hause glauben alle an ein Stipendium für Kulturmanagement.
+Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieht auf den Campus der Akademie Haghorst, versteckt in einem Sperrgebiet in der Uckermark, und studiert dort Magie. Ein verborgener Gang am Alexanderplatz verbindet beides. Zu Hause glauben alle an ein Stipendium für Kulturmanagement.
 
 ## Eure Figuren
 
