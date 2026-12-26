@@ -14,6 +14,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Stirnknoten, Ohrpinsel | Jäger |
 | **[Regenunke](#die-regenunke)** | daumengroß, ruft einen Tag vor dem Unwetter | in Tümpeln und Bächen | nichts | niemand |
 | **[Britzel](#der-britzel)** | mausgroßer Kabelnager, der Strom im Schwanz sammelt | in Hauswänden und Kellern | Schwanzquaste | Farmen |
+| **[Gratbock](#der-gratbock)** | Steinbock, an dessen Bart jede Magie abprallt | auf Felsgraten im Hochgebirge | Barthaar | Hüter |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -340,6 +341,37 @@ Ein mausgroßer Nager mit abstehendem Fell, der mit [Galvanik](../regeln/fertigk
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
 | --- | --- | --- | --- |
 | **Schwanzquaste** | nein | Man lockt ihn mit einer Batterie und stutzt die Quaste, wenn sie knistert. Danach ist er wehrlos, bis sie nachwächst. | Ladegeräte ohne Steckdose |
+
+### Der Gratbock
+
+Ein kräftiger Steinbock, der sich mit [Bannkunst](../regeln/fertigkeiten.md#bannkunst) gegen den Greif wehrt.
+
+#### Aussehen
+
+Er ist grau wie der Fels und trägt schwere, gebogene Hörner. Sein weißer Bart reicht fast bis zum Boden. Je älter das Tier, desto länger der Bart, auch bei den Weibchen.
+
+#### Lebensweise
+
+- **Nahrung:** Gräser, Flechten und Salz, das er vom Stein leckt.
+- **Zusammenleben:** Er lebt in Herden bis zu zwanzig Tieren. Bei Gefahr stellen sich die Alten nach außen.
+- **Der Greif** ist sein Feind. Stürzt der sich herab, verliert er kurz vor dem Ziel seine Telekinese und kracht mit vollem Gewicht auf den Grat. Erfahrene Greife jagen deshalb lieber Hirsche.
+
+| Teil | Disziplin | Was er kann | Was es dem Gratbock nützt |
+| --- | --- | --- | --- |
+| **Bart** | [Bannkunst](../regeln/fertigkeiten.md#bannkunst) | löscht Zauber in wenigen Schritten Umkreis | Magische Räuber verlieren im letzten Moment ihre Kraft. |
+
+#### Zutaten vom Gratbock
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Barthaar** | nein | Nach der Brunft im Winter kommen die Herden zu den Salzsteinen der Hüter. Während ein Tier leckt, schneidet man eine Handbreit ab. | Als [Kern](kerne.md) steckt es in Schutzrunen an Türen und Häusern. |
+
+**Wer zu viel nimmt:** Ein Bock ohne Bart ist für den Greif leichte Beute.
+
+#### Geschichten und Alltag
+
+- **Uneingeweihte** tragen in den Alpen einen Gamsbart am Hut und halten ihn für Schmuck.
+- **Begabte** wissen, woher der Brauch kommt. Ein echter Gratbart am Hut hält Flüche fern, verdirbt dem Träger aber auch die eigenen Zauber.
 
 ### Der Drache
 
