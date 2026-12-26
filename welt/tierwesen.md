@@ -1,6 +1,6 @@
 # Magische Tierwesen
 
-Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. Uneingeweihte kennen sie höchstens aus Märchen. Was man aus ihnen gewinnt, steht unter [Kerne und ihre Herkunft](kerne.md).
+Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, andere gleichen nichts, was man kennt. Uneingeweihte halten sie für Märchen. Was man aus ihnen gewinnt, steht unter [Kerne und ihre Herkunft](kerne.md).
 
 ## Übersicht
 
@@ -14,23 +14,30 @@ Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. 
 | **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Knoten unter der Stirn | Jäger |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
-## Wozu ein Tier zaubert
+## Regeln für Tierwesen
 
-Gewöhnliche Tierwesen beherrschen eine Disziplin, besondere auch mehrere. Dann gehört jede zu einem eigenen Körperteil, und der [Kern](kerne.md) daraus passt zu ihr. Kein Tierwesen zaubert zum Spaß. Seine Magie hilft ihm beim Überleben, so wie anderen Tieren Krallen oder ein Tarnfell: Es versteckt sich damit, flieht, wirbt um Partner, schafft sich einen Vorteil oder jagt.
+Nach diesen Regeln ist jedes Wesen gebaut:
 
-## So ist ein Tierwesen aufgebaut
+**Magie**
 
-Jedes neue Wesen beantwortet diese Fragen:
+1. **Kein Tier zaubert zum Spaß.** Jede Fähigkeit hilft beim Überleben, etwa bei Flucht, Jagd, Nestbau, Partnersuche oder im Winter.
+2. **Die Magie sitzt in einem Körperteil** und gehört zu einer [Disziplin](../regeln/fertigkeiten.md#magische-fertigkeiten).
+3. **Erst das Tier, dann die Disziplin.** Ein Tier entsteht aus seinem Verhalten.
 
-1. **Woher kommt es?** Entweder aus einer alten Sage oder frei erfunden. Es ist immer eine eigene Art, nie ein gewöhnliches Tier mit Zauberkraft.
-2. **Wie lebt es?** Aussehen, Größe, Lebensraum, Nahrung und Zusammenleben.
-3. **Welche Magie hat es?** Jede Fähigkeit gehört zu einer [Disziplin](../regeln/fertigkeiten.md#magische-fertigkeiten) und zu einem Körperteil. Gewöhnliche Wesen beherrschen meist nur eine Disziplin, besondere so viele, wie zu ihnen passen.
-4. **Wozu braucht es sie?** Jede Fähigkeit hilft ihm beim Überleben, etwa bei Flucht, Jagd, Nestbau oder Partnersuche.
-5. **Was gewinnt man daraus?** Der Kern kann dasselbe wie der Körperteil, von dem er stammt.
-6. **Wer nimmt es, und wann?** Farm, Hüter oder Jäger, und woran man den richtigen Zeitpunkt erkennt.
-7. **Was kostet es das Tier?** Was geschieht, wenn jemand zu viel nimmt.
+**Zutaten**
 
-Was sich am Tisch von selbst ergibt, bleibt offen.
+4. **Eine Zutat kann dasselbe wie der Körperteil,** wenn sie überhaupt etwas Eigenes kann.
+5. **Nicht jede Zutat braucht einen Nutzen.** Aus Wolle werden Socken, ein Drachenherz ist einfach ein [Kern](kerne.md) voller Kraft.
+6. **Nimmt man einem Tier zu viel, kann es krank werden.**
+7. **Der Zeitpunkt der Ernte folgt dem Leben des Tieres,** etwa wenn es Eier legt oder etwas nicht mehr braucht.
+8. **Das Wesen des Tieres bestimmt, wer es nimmt:** zahme die Farmen, scheue die Hüter, gefährliche die Jäger.
+
+**Geschichte**
+
+9. **Ein Tierwesen darf erfunden, aus einer Sage oder von einem echten Tier abgeleitet sein.** Ein Einhorn ist auch eine Art Pferd.
+10. **Es gibt zwei Blickwinkel:** Uneingeweihte erzählen eine Sage, Begabte haben Bräuche und Redensarten.
+11. **Ein Aufhänger fürs Spiel ist schön,** aber keine Pflicht.
+12. **Nicht zu genau.** Was sich am Tisch ergibt, bleibt offen.
 
 ## Der richtige Zeitpunkt
 
@@ -69,7 +76,7 @@ Unter dem Kinn sitzt die **Kehltasche**. Meist ist sie nur eine schlaffe Falte i
 
 #### Ernte
 
-Farmen ziehen die Haut einmal im Jahr ab, kurz bevor der Kammerling sie selbst abstreift. Die Farbe verrät den Zeitpunkt:
+Farmen ziehen die Haut einmal im Jahr nach dem Winter ab. Dann braucht der Kammerling seinen großen Bau nicht mehr und würde sie bald selbst abstreifen. Die Farbe verrät den Zeitpunkt:
 
 | Farbe | Bedeutung |
 | --- | --- |
