@@ -12,7 +12,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Greif](#der-greif)** | vorn Adler, hinten Löwe, legt sein Nest mit Gold aus | in Bergrevieren | Federn, etwas Krallenabrieb | Hüter |
 | **[Einhorn](#das-einhorn)** | scheu und silbergrau, hinterlässt keine Spuren | in alten Wäldern | Schweifhaar, etwas Horn, Hufspäne | Hüter |
 | **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Stirnknoten, Ohrpinsel | Jäger |
-| **[Regenunke](#die-regenunke)** | daumengroß, ruft einen Tag vor dem Unwetter | in Tümpeln und Bächen | nichts | niemand |
+| **[Regenunke](#die-regenunke)** | daumengroß, ruft einen Tag vor dem Unwetter | in Tümpeln und Bächen | Laich | Fischer und Bauern |
 | **[Britzel](#der-britzel)** | mausgroßer Kabelnager, der Strom im Schwanz sammelt | in Hauswänden und Kellern | Schwanzquaste | Farmen |
 | **[Gratbock](#der-gratbock)** | Steinbock, an dessen Bart jede Magie abprallt | auf Felsgraten im Hochgebirge | Barthaar | Hüter |
 | **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten und alten Stollen | Haut | Jäger |
@@ -329,12 +329,15 @@ Der Dämmerluchs ist Sache der Jäger. Sie suchen ihn mittags, wenn er schläft,
 
 Eine daumengroße Kröte mit goldenen Augen, die mit [Chronomantie](../regeln/fertigkeiten.md#chronomantie) das Wetter von morgen sieht.
 
-- **Lebensweise:** Regenunken leben zu Hunderten in Tümpeln und Bächen und fressen Mücken. Vor einem Unwetter tragen sie ihren Laich ans höhere Ufer und rufen dabei laut.
-- **Magie:** Sie sitzt in den Augen. Ohne sie würde jedes Hochwasser den Laich fortspülen.
+- **Lebensweise:** Regenunken leben zu Hunderten in Tümpeln und Bächen und fressen Mücken. Sie laichen nur kurz vor einem Unwetter, am höheren Ufer, und rufen dabei laut.
+- **Magie:** Sie sitzt in den Augen und im Laich. Ohne sie würde jedes Hochwasser den Laich fortspülen.
 - **Nachbarn:** Glimmer verlassen ihre Mulde, sobald die Unken rufen. Wolkenhühner fressen gern den Laich.
-- **Zutaten:** keine. Die Augen verlieren ihre Kraft, sobald man das Tier aus dem Wasser nimmt.
 - **Uneingeweihte** kennen den Wetterfrosch und lachen darüber.
 - **Begabte** Bauern pflegen ihren Tümpel. Wer immer schwarzsieht, ist eine „alte Regenunke“.
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Laich** | nein | Man folgt vor dem Unwetter den Rufen und schöpft etwas Laich mit Tümpelwasser ab. Wer zu viel nimmt, hat bald keine Unken mehr. | ein Wetterglas fürs Fenster: Der Laich trübt sich, wenn das Wetter umschlägt |
 
 ### Der Britzel
 
