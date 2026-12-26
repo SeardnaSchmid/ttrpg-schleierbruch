@@ -18,6 +18,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten und alten Stollen | Haut | Jäger |
 | **[Strudelwels](#der-strudelwels)** | riesiger Wels, der seine Beute in einen Strudel zieht | in tiefen Flüssen und Seen | Barteln | Jäger |
 | **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Pfotenhaar | Jäger |
+| **[Lockfuchs](#der-lockfuchs)** | ruft seine Beute mit vertrauter Stimme | auf Heiden und Wiesen | Stimmbänder | Jäger |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -467,6 +468,36 @@ Er ist dunkelbraun, mit hellem Kehlfleck und breiten, dicht behaarten Pfoten. Be
 
 - **Uneingeweihte** ärgern sich über Marder im Motorraum und Aufzüge, die leer in den Keller fahren.
 - **Begabte** zünden bei Stromausfall eine Kerze an und wünschen dem Marder guten Appetit.
+
+### Der Lockfuchs
+
+Ein magerer Fuchs, der mit [Illusion](../regeln/fertigkeiten.md#illusion) jede Stimme nachmacht.
+
+#### Aussehen
+
+Er ist sandfarben, hochbeinig und hat auffallend große Ohren. Beim Rufen bewegt er das Maul nicht.
+
+#### Lebensweise
+
+- **Jagd:** Ein Wolkenhuhn in der Luft erreicht er nicht. Also liegt er im hohen Gras und piept wie ein verirrtes Küken, bis die Henne herunterkommt.
+- **Lernen:** Er kann nur Stimmen, die er selbst gehört hat. Junge Füchse liegen deshalb nächtelang neben den Herden und lauschen.
+- **Zusammenleben:** Paare rufen einander mit der ersten Stimme, die sie gemeinsam gelernt haben.
+- **Menschen** jagt er nicht. Er probiert aber gern neue Stimmen aus, auch ihre.
+
+| Teil | Disziplin | Was er kann | Was es dem Lockfuchs nützt |
+| --- | --- | --- | --- |
+| **Stimmbänder** | [Illusion](../regeln/fertigkeiten.md#illusion) | geben jeden gehörten Klang wieder, auch aus einer anderen Richtung | Die Beute kommt von selbst und sucht an der falschen Stelle. |
+
+#### Zutaten vom Lockfuchs
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Stimmbänder** | **ja** | Gejagt wird im Winter, wenn keine Jungen im Bau sind. Der Jäger verstopft sich die Ohren, schneidet die Stimmbänder heraus und spannt sie feucht auf einen Rahmen. | Flöten und Puppen, die mit fremder Stimme sprechen |
+
+#### Geschichten und Alltag
+
+- **Uneingeweihte** hören nachts auf der Heide ein Kind weinen und finden niemanden.
+- **Begabte** Hirten vereinbaren ein geheimes Wort. Wer ruft und es nicht kennt, bekommt keine Antwort.
 
 ### Der Drache
 
