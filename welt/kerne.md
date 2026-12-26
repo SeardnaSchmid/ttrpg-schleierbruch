@@ -4,7 +4,7 @@ Wie Begabte verzauberte Dinge bauen, was sie dabei glauben und woher das Materia
 
 ## Das Handwerk
 
-In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen Tier. Runenschmiede lernen jahrelang, den richtigen auszuwählen und die Rune darauf abzustimmen. Ihre Regeln stammen aus Jahrhunderten voller Versuche, und sie stimmen:
+In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen Tier. Der Kern ist der Treibstoff, die Rune bestimmt, was daraus wird. Eine Greifenfeder in der Schublade tut nichts, im Besen lässt die Rune sie fliegen. Runenschmiede lernen jahrelang, den richtigen auszuwählen und die Rune darauf abzustimmen. Ihre Regeln stammen aus Jahrhunderten voller Versuche, und sie stimmen:
 
 - **Die Federn des [Greifs](tierwesen.md#der-greif) für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
 - **Die Krallen des Greifs für alles, was Stein und Metall formt.**

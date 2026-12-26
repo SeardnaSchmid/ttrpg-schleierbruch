@@ -37,7 +37,7 @@ Nach diesen Regeln ist jedes Wesen gebaut:
 
 **Zutaten**
 
-5. **Eine Zutat kann dasselbe wie der Körperteil,** wenn sie überhaupt etwas Eigenes kann.
+5. **Eine Zutat ist nur Treibstoff.** Von sich aus zaubert sie nicht. Erst eine Rune oder die Alchemie macht Magie daraus und bestimmt, was geschieht. Je nach Tier eignet sie sich für manche Zauber besser als für andere.
 6. **Nicht jede Zutat braucht einen Nutzen.** Aus Wolle werden Socken, ein Drachenherz ist einfach ein [Kern](kerne.md) voller Kraft.
 7. **Nimmt man einem Tier zu viel, kann es krank werden.**
 8. **Zu jeder Zutat steht dabei, wie man sie erntet** und ob das Tier dafür sterben muss.
