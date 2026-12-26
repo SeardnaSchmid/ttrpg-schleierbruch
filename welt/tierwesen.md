@@ -293,12 +293,12 @@ Er ist so groß wie ein gewöhnlicher Luchs und hat graues Fell, das in der Däm
 
 #### Zutaten
 
-Beides gibt es nur vom toten Tier, deshalb ist er Sache der Jäger. Sie suchen ihn mittags, wenn er schläft, und schießen aus großer Entfernung. Gefährlich sind weniger die Krallen als der Wunsch, sich kurz hinzusetzen und die Augen zu schließen. Deshalb geht niemand allein.
+Der Dämmerluchs ist Sache der Jäger. Sie suchen ihn mittags, wenn er schläft, und schießen aus großer Entfernung. Gefährlich sind weniger die Krallen als der Wunsch, sich kurz hinzusetzen und die Augen zu schließen. Deshalb geht niemand allein.
 
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
 | --- | --- | --- | --- |
 | **Stirnknoten** | **ja** | Man löst ihn noch in der ersten Stunde mit einem schmalen Messer heraus. Er kommt sofort in eine Dose voll Wachs, sonst schläft der Träger auf dem Heimweg ein. | Als [Kern](kerne.md) steckt er in Amuletten gegen Angst und in Lampen, bei deren Licht man einschläft. Aurapraxen beruhigen damit Patienten, und Alchemisten brauen daraus Schlafmittel. |
-| **Ohrpinsel** | **ja** | Man schneidet sie mit einem Stück Haut ab und lässt sie an der Luft trocknen. | Anhänger, mit denen Heiler merken, wie es einem Patienten wirklich geht. Ob die [Wacht](wacht.md) sie bei Verhören tragen darf, ist umstritten. |
+| **Ohrpinsel** | nein, aber sonst lebensgefährlich | Meist schneidet man sie dem toten Tier ab. Mutige nehmen sie einem schlafenden, doch er hört ihre Angst auch im Schlaf. | Anhänger, mit denen Heiler merken, wie es einem Patienten wirklich geht. Ob die [Wacht](wacht.md) sie bei Verhören tragen darf, ist umstritten. |
 
 #### Geschichten und Alltag
 
