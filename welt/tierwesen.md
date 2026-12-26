@@ -447,7 +447,7 @@ Er wird so lang wie ein Kleinbus und ist schlammbraun. Um sein breites Maul steh
 
 ### Der Schlossmarder
 
-Ein schlanker Marder, dem mit [Technomantie](../regeln/fertigkeiten.md#technomantie) jede elektrische Tür aufgeht.
+Ein schlanker Marder, der mit [Galvanik](../regeln/fertigkeiten.md#galvanik) Strom spürt, abschaltet und fließen lässt.
 
 #### Aussehen
 
@@ -457,18 +457,18 @@ Er ist dunkelbraun, mit hellem Kehlfleck und breiten, dicht behaarten Pfoten. Be
 
 - **Jagd:** Er frisst vor allem Britzel. Weil die ihm einen Schlag versetzen würden, legt er eine Pfote auf den Sicherungskasten und schaltet das Haus ab. Dann wartet er, bis sie ihren Strom verbraucht haben.
 - **Nahrung:** Auch Tauben, Ratten und Pausenbrote.
-- **Flucht:** Aufzüge und Schiebetüren öffnen sich für ihn und schließen sich hinter ihm.
-- **Herkunft:** Vor hundert Jahren hat ihn niemand beschrieben. Forscher streiten, was er vorher getan hat.
+- **Flucht:** Legt er die Pfote auf eine Schiebetür, springt ihr Motor an. Aufzüge fahren mit ihm los, aber wohin, bestimmt er nicht.
+- **Herkunft:** Er ist viel älter als die Stadt. Früher spürte er im Wald den Herzschlag von Mäusen unter der Erde und nahm Britzeln vor dem Biss den Strom. Dass ihm heute auch Sicherungen und Türen gehorchen, ist Zufall. So wurde aus einem seltenen Waldtier ein häufiges Stadttier.
 
 | Teil | Disziplin | Was er kann | Was es dem Schlossmarder nützt |
 | --- | --- | --- | --- |
-| **Pfoten** | [Technomantie](../regeln/fertigkeiten.md#technomantie) | steuern Geräte, solange sie sie berühren | Er entlädt seine Beute und kommt überall hinein und hinaus. |
+| **Pfoten** | [Galvanik](../regeln/fertigkeiten.md#galvanik) | spüren Strom, halten ihn an und lassen ihn fließen | Er findet und entlädt seine Beute und kommt fast überall hinein und hinaus. |
 
 #### Zutaten vom Schlossmarder
 
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
 | --- | --- | --- | --- |
-| **Pfotenhaar** | nein | Im Frühling, kurz vor dem Fellwechsel, fängt man ihn in einer Kastenfalle mit altem Vorhängeschloss. Elektrische Fallen öffnet er. Dann schert man die Haare zwischen den Zehen. | Handschuhe, die Kartenschlösser öffnen. Ohne Erlaubnis der [Wacht](wacht.md) sind sie verboten. |
+| **Pfotenhaar** | nein | Im Frühling, kurz vor dem Fellwechsel, fängt man ihn in einer Kastenfalle mit altem Vorhängeschloss. Elektrische Fallen öffnet er. Dann schert man die Haare zwischen den Zehen. | Handschuhe, die elektrische Schlösser aufspringen lassen. Gegen ein einfaches Vorhängeschloss helfen sie nicht. Ohne Erlaubnis der [Wacht](wacht.md) sind sie verboten. |
 
 **Wer zu viel nimmt,** lässt ihn vor verschlossenen Türen verhungern.
 
