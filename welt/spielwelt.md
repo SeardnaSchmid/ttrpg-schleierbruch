@@ -13,7 +13,7 @@ Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieh
 - [Die Spätentdeckten](spaetentdeckte.md): wer ihr seid und wie alles anfängt.
 - [Die Akademie Haghorst](haghorst.md): Lage, Campus, Wohnheim, Lehrkräfte und die Tarnung nach außen.
 - [Das Faltviertel](faltviertel.md): das verborgene Wohnviertel in Berlin.
-- [Die magischen Schulen](magische-schulen.md): wo die Kinder der alten Familien lernen.
+- [Die magischen Schulen](magische-schulen.md): wo die Kinder der alten Familien lernen, allen voran auf Schloss Runenberg.
 - [Das Studium](studium.md): Semester, Wahlfächer, Prüfungen und Abschlüsse.
 
 ## Magie
