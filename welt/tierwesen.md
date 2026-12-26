@@ -16,6 +16,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Britzel](#der-britzel)** | mausgroßer Kabelnager, der Strom im Schwanz sammelt | in Hauswänden und Kellern | Schwanzquaste | Farmen |
 | **[Gratbock](#der-gratbock)** | Steinbock, an dessen Bart jede Magie abprallt | auf Felsgraten im Hochgebirge | Barthaar | Hüter |
 | **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten und alten Stollen | Haut | Jäger |
+| **[Strudelwels](#der-strudelwels)** | riesiger Wels, der seine Beute in einen Strudel zieht | in tiefen Flüssen und Seen | Barteln | Jäger |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -404,6 +405,35 @@ Sie ist so lang wie ein Arm, dünn und mattschwarz. Wo Augen sein müssten, lieg
 
 - **Uneingeweihte** Bergleute klopften früher dreimal an den Stollen, bevor sie hineingingen. Warum, wusste keiner mehr.
 - **Begabte** Farmer halten Igel, weil die sich vor nichts fürchten. Wer heimlich lauscht, ist „eine Otter im Vorrat“.
+
+### Der Strudelwels
+
+Ein riesiger Raubfisch, der mit [Telekinese](../regeln/fertigkeiten.md#telekinese) das Wasser drehen lässt.
+
+#### Aussehen
+
+Er wird so lang wie ein Kleinbus und ist schlammbraun. Um sein breites Maul stehen acht Barteln, jede so lang wie ein Mensch.
+
+#### Lebensweise
+
+- **Jagd:** Er liegt reglos am Grund und lässt seine Barteln kreisen. Darüber entsteht ein Strudel, der Fische, Enten und Regenunken zu ihm hinunterzieht. Zum Schwimmen ist er zu träge.
+- **Nachbarn:** Verstummen die Regenunken an einem Ufer, liegt oft ein Strudelwels davor.
+- **Fortpflanzung:** Im Frühsommer hält das Männchen mit einem sanften Strudel frisches Wasser über den Eiern.
+
+| Teil | Disziplin | Was er kann | Was es dem Strudelwels nützt |
+| --- | --- | --- | --- |
+| **Barteln** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | drehen das Wasser um sich herum | Beute kommt zu ihm, und die Eier bekommen Luft. |
+
+#### Zutaten vom Strudelwels
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Barteln** | **ja** | Jäger werfen im Herbst einen beschwerten Köder in den Strudel und ziehen den Wels mit Seilwinden an Land. Vor dem Frühsommer ist die Jagd verboten, sonst sterben auch die Eier. | Als [Kern](kerne.md) treiben sie Brunnen, Mühlen und Boote ohne Motor an. |
+
+#### Geschichten und Alltag
+
+- **Uneingeweihte** erzählen von Nixen, die Schwimmer in die Tiefe ziehen.
+- **Begabte** Kinder lernen: Schwimm nie, wo die Unken schweigen. Wer andere in seinen Ärger hineinzieht, „macht den Wels“.
 
 ### Der Drache
 
