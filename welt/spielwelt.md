@@ -22,13 +22,7 @@ Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieh
 
 ## Magische Tierwesen
 
-- [Magische Tierwesen](tierwesen.md): welche es gibt und wann man erntet.
-- [Der Kammerling](kammerling.md): macht aus kleinen Löchern große Höhlen.
-- [Der Glimmer](glimmer.md): speichert den Sommer im Fell.
-- [Das Wolkenhuhn](wolkenhuhn.md): entkommt Gefahren nach oben.
-- [Der Dämmerluchs](daemmerluchs.md): macht seine Beute müde.
-- [Der Greif](greif.md): fliegt mit Telekinese, dazu der jährliche Trieb der Hüter.
-- [Das Einhorn](einhorn.md): flieht, ohne Spuren zu hinterlassen.
+- [Magische Tierwesen](tierwesen.md): Übersicht aller Wesen und jedes im Einzelnen.
 
 ## Gesellschaft
 

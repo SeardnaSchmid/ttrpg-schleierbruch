@@ -2,15 +2,17 @@
 
 Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. Uneingeweihte kennen sie höchstens aus Märchen. Was man aus ihnen gewinnt, steht unter [Kerne und ihre Herkunft](kerne.md).
 
-| Wesen | Disziplin | Wo es lebt | Wozu es zaubert | Was man gewinnt |
+## Übersicht
+
+| Wesen | Kurz gesagt | Lebt | Was man gewinnt | Wer es nimmt |
 | --- | --- | --- | --- | --- |
-| **[Kammerling](kammerling.md)** | [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) | in Erdhöhlen und auf Farmen | baut sich ein sicheres Versteck mit viel Platz | Haut der Kehltasche |
-| **[Glimmer](glimmer.md)** | [Thermik](../regeln/fertigkeiten.md#thermik) | auf Farmen und sonnigen Hängen | speichert Wärme für den Winterschlaf | Wolle |
-| **[Wolkenhuhn](wolkenhuhn.md)** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | auf Wiesen und Farmen | steigt bei Gefahr nach oben | Daunen |
-| **[Greif](greif.md)** | [Telekinese](../regeln/fertigkeiten.md#telekinese), [Transmutation](../regeln/fertigkeiten.md#transmutation), [Vitalurgie](../regeln/fertigkeiten.md#vitalurgie) | in den Revieren der Hüter | fliegt trotz seines Gewichts, gräbt Nester in den Fels, sieht scharf | Federn, etwas Krallenabrieb |
-| **[Einhorn](einhorn.md)** | [Telekinese](../regeln/fertigkeiten.md#telekinese), [Vitalurgie](../regeln/fertigkeiten.md#vitalurgie), [Illusion](../regeln/fertigkeiten.md#illusion) | in den Revieren der Hüter | flieht ohne Spuren, verträgt Gift, täuscht Verfolger | Schweifhaar, etwas Horn, Hufspäne |
-| **[Dämmerluchs](daemmerluchs.md)** | [Telepathie](../regeln/fertigkeiten.md#telepathie) | in dichten Wäldern | macht seine Beute müde | Knoten unter der Stirn |
-| **Drache** | unbekannt | wild und sehr selten | weiß niemand genau | Herz, Knochen und Schuppen |
+| **[Kammerling](#der-kammerling)** | katzengroßer Gräber, dessen Höhle innen riesig ist | in der Erde und auf Farmen | Haut der Kehltasche | Farmen |
+| **[Glimmer](#der-glimmer)** | zottelig wie ein Pony, speichert den Sommer im Fell | auf sonnigen Hängen und Farmen | Wolle | Farmen |
+| **[Wolkenhuhn](#das-wolkenhuhn)** | flauschig und flügellos, steigt bei Gefahr auf | auf Wiesen und Farmen | Daunen | Farmen |
+| **[Greif](#der-greif)** | vorn Adler, hinten Löwe, legt sein Nest mit Gold aus | in Bergrevieren | Federn, etwas Krallenabrieb | Hüter |
+| **[Einhorn](#das-einhorn)** | scheu und silbergrau, hinterlässt keine Spuren | in alten Wäldern | Schweifhaar, etwas Horn, Hufspäne | Hüter |
+| **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Knoten unter der Stirn | Jäger |
+| **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Wozu ein Tier zaubert
 
@@ -40,3 +42,208 @@ Viele Tierwesen werfen regelmäßig etwas ab, so wie ein Baum im Herbst seine Bl
 - **Aus Gier** geerntet, bringt es kurz mehr ein und wird dann matt.
 
 Einen guten Betrieb erkennt man deshalb an alten Tieren.
+
+## Die Tierwesen im Einzelnen
+
+### Der Kammerling
+
+Ein Tierwesen, das mit [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) aus kleinen Löchern große Höhlen macht.
+
+#### Aussehen
+
+Er ist so groß wie eine Hauskatze, aber rund und kompakt wie ein Dachs, und wiegt fünf bis sechs Kilo. Er hat dichtes Fell, sechs kurze Beine und große dunkle Augen.
+
+Unter dem Kinn sitzt die **Kehltasche**. Meist ist sie nur eine schlaffe Falte im Fell. Bläht er sie auf, wird sie zu einer dünnen, halb durchsichtigen Blase, größer als sein Kopf. Wer hineinschaut, glaubt in einen langen Flur zu blicken.
+
+#### Lebensweise
+
+- **Nahrung:** Wurzeln, Knollen, Nüsse und Käferlarven. Auf der Farm genügen Rüben und Kartoffeln, das macht ihn billig zu halten.
+- **Herbst:** Er gräbt ein kleines Loch, drückt die geblähte Kehltasche an die Wand und atmet langsam aus. Die Wand weicht zurück, ohne dass Erde fehlt. Nach vielen Nächten liegt hinter dem Loch eine Höhle so groß wie ein Zimmer.
+- **Winter:** In der Höhle lagert er Vorräte und zieht seine Jungen groß. Ein Fuchs, der die Schnauze hineinsteckt, findet nur ein leeres Loch.
+- **Frühling:** Er wirft die Haut der Kehltasche ab, und die Höhle schrumpft langsam zusammen. Danach wächst eine neue Haut nach.
+
+#### Ernte
+
+Farmen ziehen die Haut einmal im Jahr ab, kurz bevor der Kammerling sie selbst abstreift. Die Farbe verrät den Zeitpunkt:
+
+| Farbe | Bedeutung |
+| --- | --- |
+| blass | zu früh |
+| pflaumenfarben und schimmernd | reif |
+| fahl | zu spät |
+
+Als [Kern](kerne.md) steckt die Haut in allem, was innen größer ist als außen, von der Reisetasche bis zu den Grenzsteinen im [Faltviertel](faltviertel.md#die-grenzsteine).
+
+### Der Glimmer
+
+Ein Tierwesen, das mit [Thermik](../regeln/fertigkeiten.md#thermik) den Sommer im Fell speichert.
+
+#### Aussehen
+
+Er ist so groß wie ein Pony, träge und so zottelig, dass man seine Beine kaum sieht. Im Herbst glüht sein Fell in der Dämmerung, wie Glut unter Asche.
+
+#### Lebensweise
+
+- **Sommer:** Er liegt stundenlang in der Sonne, und sein Fell nimmt die Wärme auf.
+- **Herbst:** Nur jetzt glüht er. Je heller, desto mehr Wärme trägt er, und damit wirbt er um Partner.
+- **Winter:** Er schläft bis zum Frühling und zehrt dabei von der Wärme im Fell.
+- **Frühling:** Das Fell ist kalt und stumpf. Er wirft es ab, und ein neues wächst nach.
+
+#### Ernte
+
+Geschoren wird im Spätherbst, wenn das Fell am hellsten glüht. Dann braucht der Glimmer es aber selbst für den Winter. Gute Farmen nehmen deshalb nur einen Teil und heizen den Stall. Wer alles nimmt, hat im Frühling matte Tiere.
+
+#### Was man aus der Wolle macht
+
+Schon ohne Rune wärmt sie einen Winter lang. Mit Rune wird sie zum [Kern](kerne.md) und hält Jahrzehnte.
+
+| Ohne Rune | Mit Rune |
+| --- | --- |
+| Decken, Socken und Handschuhe | Öfen, die ohne Holz und Strom heizen |
+| Polster für Kranke und Neugeborene | Kisten, in denen Essen warm bleibt |
+| | Wege und Dächer, auf denen kein Schnee liegen bleibt |
+
+Für die Bäckerei im [Faltviertel](faltviertel.md) werden die Brotkörbe damit ausgekleidet. Vor Uneingeweihten ist die Wolle heikel: Ein Schal, der im Dunkeln glüht, ist schwer zu erklären.
+
+### Das Wolkenhuhn
+
+Ein Tierwesen, das Gefahren mit [Telekinese](../regeln/fertigkeiten.md#telekinese) einfach nach oben entkommt.
+
+#### Aussehen
+
+Es ist so groß wie ein Huhn, rund und flauschig und hat keine Flügel. Wenn es will, hängt es in der Luft wie eine kleine Wolke.
+
+#### Lebensweise
+
+- **Am Boden** sucht es Körner, Samen und Insekten.
+- **Bei Gefahr** steigt es lautlos auf, bis kein Fuchs mehr herankommt. Steuern kann es kaum, der Wind treibt es davon.
+- **Nachts** schläft es in der Luft, oft mehrere dicht aneinander.
+- **Im Spätsommer** wechselt es die Daunen und bleibt einige Tage am Boden.
+
+#### Ernte
+
+Man nimmt die Daunen kurz vor dem Wechsel. Wer zu viele nimmt, hat Tiere, die nicht mehr aufsteigen und leichte Beute sind. Auf der Farm trägt jedes Wolkenhuhn eine Schnur am Bein, sonst ist es beim ersten Schreck fort.
+
+#### Was man aus den Daunen macht
+
+Als [Kern](kerne.md) machen sie Dinge leicht, etwa Koffer, Möbel und Rucksäcke. Zum Fliegen reicht das nicht, dafür braucht man die Federn eines Greifs.
+
+### Der Greif
+
+Ein Tierwesen, das für seine Flügel viel zu schwer ist und trotzdem fliegt, dank [Telekinese](../regeln/fertigkeiten.md#telekinese).
+
+#### Aussehen
+
+Vorn ist er ein Adler, hinten ein Löwe, und er ist so schwer wie ein Pferd. Beim Abheben drückt es das Gras unter ihm platt, noch bevor er mit den Flügeln schlägt.
+
+| Merkmal | Greif |
+| --- | --- |
+| Schulterhöhe | 1,60 Meter |
+| Spannweite | 7 Meter |
+| Gewicht | 400 bis 500 Kilo |
+| Alter | bis 60 Jahre |
+| Farbe | vorn goldbraun, hinten sandfarben, im Alter fast weiß |
+| Ruf | ein heller Schrei, den man im ganzen Tal hört |
+
+#### Lebensweise
+
+- **Jagd:** Er stürzt sich aus großer Höhe auf Hirsche und Wildschweine und packt sie mit den Klauen.
+- **Zusammenleben:** Greife bleiben ein Leben lang als Paar zusammen und brüten auf Felsen. Fremde vertreiben sie aus ihrem Tal.
+- **Junge:** Alle drei Jahre legt das Weibchen ein bis zwei Eier. Fliegen lernen die Küken erst mit zwei Jahren, bis dahin bewachen die Eltern sie abwechselnd.
+- **Nest:** Es ist mit Gold ausgelegt, das er selbst aus dem Fels gräbt. Damit wirbt er um seine Partnerin, und beide verteidigen es gegen jeden.
+- **Nach dem Fressen** ist er träge und kommt etwa eine Stunde lang nicht vom Boden hoch.
+- **Im Sommer** wechselt er die Schwungfedern und fliegt einige Wochen schlecht.
+
+Im Stall geht er ein. Deshalb leben Greife nur in den Revieren der [Hüter](kerne.md#woher-die-kerne-kommen).
+
+| Teil | Disziplin | Was er kann | Was es dem Greif nützt |
+| --- | --- | --- | --- |
+| **Schwungfedern** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | machen ihn leicht genug zum Fliegen | Er jagt aus der Luft, obwohl er so schwer ist. |
+| **Krallen** | [Transmutation](../regeln/fertigkeiten.md#transmutation) | formen Stein und Metall wie weichen Ton | Er gräbt Nisthöhlen in Felswände und formt das Gold für sein Nest. |
+| **Kopffedern** | [Vitalurgie](../regeln/fertigkeiten.md#vitalurgie) | halten seine Augen gesund und scharf | Er erkennt noch im Alter einen Hasen aus zwei Kilometern Höhe. |
+
+#### Woran man seine Laune erkennt
+
+| Zeichen | Bedeutung |
+| --- | --- |
+| Er putzt sich und schaut weg. | Er duldet dich. |
+| Er legt den Kopf schief. | Er ist neugierig. |
+| Die Nackenfedern stehen auf. | Geh langsam zurück. |
+| Kiesel um ihn herum beginnen zu schweben. | Gleich hebt er ab. Lauf. |
+
+#### Der Trieb der Greife
+
+Einmal im Jahr, kurz vor dem Federwechsel, kommen die Hüterfamilien mit Helfern und Gästen ins Revier.
+
+1. **Locken:** Am Morgen legen sie auf einer Bergwiese Wild aus. Gejagt oder gehetzt wird kein Greif.
+2. **Warten:** Die Greife fressen und werden träge. Jetzt bleibt eine Stunde.
+3. **Singen:** Jede Familie hat eine eigene Melodie, die ihre Greife schon als Küken gehört haben. Wer sie summt, darf nahe heran.
+4. **Nehmen:** Ein Hüter zieht höchstens zwei Schwungfedern aus jedem Flügel. Mehr würde das Tier am Boden halten, und dann verhungert es. Dazu kommen eine Kopffeder und etwas Abrieb von den Krallen. Das Gold im Nest rührt niemand an.
+5. **Feiern:** Abends gibt es Musik und Essen, und Runenschmiede kaufen die besten Federn direkt vom Feuer weg.
+
+Wer eine falsche Melodie summt oder zu lange braucht, sollte schnell laufen können.
+
+#### Was man daraus macht
+
+- **Schwungfedern:** Als [Kern](kerne.md) lassen sie Dinge fliegen, vor allem Besen. Eine Feder reicht für einen Besen. Weil es im Jahr nur wenige gibt, ist ein guter Besen teuer.
+- **Kopffedern:** Brillen und Augenbinden, die trübe Augen heilen
+- **Krallenabrieb:** Meißel und Messer, die Stein und Metall wie Ton schneiden
+
+### Das Einhorn
+
+Ein scheues Tierwesen, das keine Spuren hinterlässt.
+
+#### Aussehen
+
+Es ist so groß wie ein Reh, schlank und silbergrau. Im Zwielicht wirkt es, als käme ein wenig Licht aus ihm selbst. Der Schweif schimmert bei jeder Bewegung in einer anderen Farbe.
+
+#### Lebensweise
+
+Einhörner leben in kleinen Herden in alten Wäldern. Sie fressen Moos, Rinde und auch Giftpflanzen, an die kein anderes Tier geht. Bei Gefahr fliehen sie.
+
+| Teil | Disziplin | Was er kann | Was es dem Einhorn nützt |
+| --- | --- | --- | --- |
+| **Hufe** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | machen es leicht oder geben einem Tritt volle Wucht | Kein Halm knickt, keine Spur bleibt. Wird es gestellt, tritt es zu. |
+| **Horn** | [Vitalurgie](../regeln/fertigkeiten.md#vitalurgie) | macht Gift unschädlich | Es kann fast alles fressen und aus jeder Quelle trinken. |
+| **Schweif** | [Illusion](../regeln/fertigkeiten.md#illusion) | schimmert und flimmert | Im Frühjahr wirbt der Hengst damit. Auf der Flucht sieht der Verfolger nicht genau, wo das Tier ist. |
+
+Seine Tränen schließen kleine Wunden.
+
+#### Der Trieb der Einhörner
+
+Ein Tier ohne Spuren kann niemand suchen. Die [Hüter](kerne.md#woher-die-kerne-kommen) setzen sich deshalb still in den Wald und warten, oft tagelang, bis ein Einhorn von selbst kommt. Dann kämmen sie ein paar Haare aus dem Schweif und feilen etwas vom Horn ab.
+
+Im Märchen kommt es nur zu Jungfrauen. Die Hüter sagen: Es kommt zu jedem, der lange genug still sitzt.
+
+#### Was man daraus macht
+
+- **Horn:** Becher, die Gift unschädlich machen, und Filter für Brunnen
+- **Schweifhaar:** Mäntel, die im Wald kaum zu sehen sind
+- **Hufspäne:** Sohlen, die keine Spuren hinterlassen
+- **Tränen:** Man kann sie nicht ernten. Wer eine bekommt, hat Glück gehabt.
+
+### Der Dämmerluchs
+
+Ein Tierwesen, das seine Beute mit [Telepathie](../regeln/fertigkeiten.md#telepathie) müde macht.
+
+#### Aussehen
+
+Er ist so groß wie ein gewöhnlicher Luchs und hat graues Fell, das in der Dämmerung fast verschwindet. Unter der Stirn sitzt ein kleiner Knoten, der wie Perlmutt schimmert. Man sieht ihn erst, wenn das Tier tot ist.
+
+#### Lebensweise
+
+- **Jagd:** Er jagt allein in der Abenddämmerung. Seiner Beute schickt er ein Gefühl von Müdigkeit und Frieden in den Kopf. Das Reh hört auf zu fliehen, legt sich hin, und er muss nur noch zugreifen.
+- **Nahrung:** Rehe, Hasen und manchmal ein Wolkenhuhn, das zu müde zum Aufsteigen ist.
+- **Menschen** greift er selten an. Wer ihm zu nahe kommt, spürt aber dieselbe Ruhe.
+
+#### Jagd auf den Dämmerluchs
+
+Der Knoten wächst nicht nach, deshalb ist er Sache der Jäger. Gefährlich sind weniger die Krallen als der Wunsch, sich kurz hinzusetzen und die Augen zu schließen. Erfahrene Jäger gehen nie allein und kneifen sich gegenseitig.
+
+#### Was man aus dem Knoten macht
+
+Als [Kern](kerne.md) steckt er in Dingen, die den Geist beruhigen, etwa in Amuletten gegen Angst und in Lampen, bei deren Licht man einschläft. Auch Aurapraxen kaufen ihn, um aufgewühlte Patienten zu beruhigen. Alchemisten brauen daraus Schlafmittel.
+
+### Der Drache
+
+Über Drachen weiß kaum jemand Genaues. Sie leben wild und sind sehr selten, und niemand kann sie halten. Nur Jäger wagen sich an sie heran. Ein Drachenherz kann eine Gruppe reich machen oder umbringen.

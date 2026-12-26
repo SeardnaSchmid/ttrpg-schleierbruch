@@ -6,13 +6,13 @@ Wie Begabte verzauberte Dinge bauen, was sie dabei glauben und woher das Materia
 
 In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen Tier. Runenschmiede lernen jahrelang, den richtigen auszuwählen und die Rune darauf abzustimmen. Ihre Regeln stammen aus Jahrhunderten voller Versuche, und sie stimmen:
 
-- **Die Federn des [Greifs](greif.md) für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
+- **Die Federn des [Greifs](tierwesen.md#der-greif) für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
 - **Die Krallen des Greifs für alles, was Stein und Metall formt.**
-- **Das Horn des [Einhorns](einhorn.md) für alles, was reinigt und Gift abhält.**
-- **Die Kehlhaut des [Kammerlings](kammerling.md) für alles, was innen größer ist als außen.**
-- **Die Wolle des [Glimmers](glimmer.md) für alles, was warm hält.**
-- **Die Daunen des [Wolkenhuhns](wolkenhuhn.md) für alles, was leicht sein soll.**
-- **Der Stirnknoten des [Dämmerluchses](daemmerluchs.md) für alles, was den Geist beruhigt.**
+- **Das Horn des [Einhorns](tierwesen.md#das-einhorn) für alles, was reinigt und Gift abhält.**
+- **Die Kehlhaut des [Kammerlings](tierwesen.md#der-kammerling) für alles, was innen größer ist als außen.**
+- **Die Wolle des [Glimmers](tierwesen.md#der-glimmer) für alles, was warm hält.**
+- **Die Daunen des [Wolkenhuhns](tierwesen.md#das-wolkenhuhn) für alles, was leicht sein soll.**
+- **Der Stirnknoten des [Dämmerluchses](tierwesen.md#der-dämmerluchs) für alles, was den Geist beruhigt.**
 - **Herz für alles, was viel Kraft braucht und nie aussetzen darf.**
 - **Ein Zauberstab gewöhnt sich an seinen Besitzer,** wie ein Schuh, den man einläuft. Ein fremder Stab bockt am Anfang.
 
@@ -31,7 +31,7 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 | **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Dämmerluchse und Drachen | Stirnknoten, Herz, Knochen und Schuppen | sehr teuer |
 
 - **Farmen** ernten bei ihren Herden mehrmals im Jahr. Die meisten Kerne stammen heute von Farmen.
-- **Hüter** betreuen verborgene Reviere, oft seit Generationen in derselben Familie. Einmal im Jahr treiben sie die Tiere zusammen, nehmen ihnen etwas ab und lassen sie wieder frei. Dieser **[Trieb](greif.md#der-trieb)** ist zugleich ein Fest. Von „Ernte“ zu sprechen, gilt hier als respektlos.
+- **Hüter** betreuen verborgene Reviere, oft seit Generationen in derselben Familie. Einmal im Jahr treiben sie die Tiere zusammen, nehmen ihnen etwas ab und lassen sie wieder frei. Dieser **[Trieb](tierwesen.md#der-trieb-der-greife)** ist zugleich ein Fest. Von „Ernte“ zu sprechen, gilt hier als respektlos.
 - **Jäger** erlegen einzelne Tiere und verwerten alles. Ein Drachenherz kann eine Gruppe reich machen oder umbringen.
 
 Viele Hüter verachten die Farmen, weil dort zu oft geerntet wird. Die Farmen halten dagegen, dass sich ohne sie kaum jemand einen Kern leisten könnte.

@@ -12,7 +12,7 @@ Die Einfahrt ist Tag und Nacht offen. Zwischen Vorlesung und U-Bahn liegen drei 
 
 Was das Viertel offen hält, steht an seinem Rand: Hunderte Grenzsteine, jeder mit Rune und [Kern](kerne.md). Jeder hält nur ein kleines Stück Raum, zusammen halten sie das ganze Viertel. Es ist über Generationen gewachsen, Stein für Stein, und so groß wie ein paar Häuserblocks.
 
-In den Steinen steckt die Kehlhaut von [Kammerlingen](kammerling.md). So ein Kern hält Jahrzehnte, aber bei Hunderten Steinen ist jedes Jahr einer fällig. Dafür zahlen alle Bewohner eine kleine Abgabe. Lässt ein Stein nach, stürzt nichts ein, aber der Raum schrumpft dort: Eine Gasse ist plötzlich drei Schritte kürzer, oder eine Tür geht nicht mehr ganz auf.
+In den Steinen steckt die Kehlhaut von [Kammerlingen](tierwesen.md#der-kammerling). So ein Kern hält Jahrzehnte, aber bei Hunderten Steinen ist jedes Jahr einer fällig. Dafür zahlen alle Bewohner eine kleine Abgabe. Lässt ein Stein nach, stürzt nichts ein, aber der Raum schrumpft dort: Eine Gasse ist plötzlich drei Schritte kürzer, oder eine Tür geht nicht mehr ganz auf.
 
 ## Was man hier sieht
 
