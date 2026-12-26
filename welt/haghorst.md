@@ -1,6 +1,6 @@
-# Die Übergangsakademie
+# Die Akademie Haghorst
 
-Kinder aus magischen Familien besuchen eigene Schulen. Wer seine Begabung erst als Erwachsener entdeckt, studiert an der Übergangsakademie: drei Jahre Vollzeit bis zum Bachelor. Während des Semesters wohnt man auf dem Campus. Was man wann lernt, steht unter [Studium](studium.md). Wie viele hier studieren, steht unter [Magische Bevölkerung](bevoelkerung.md#schulen-und-akademie).
+Kinder aus magischen Familien besuchen eigene Schulen. Wer seine Begabung erst als Erwachsener entdeckt, studiert auf Haghorst, der Übergangsakademie für Spätentdeckte: drei Jahre Vollzeit bis zum Bachelor. Während des Semesters wohnt man auf dem Campus. Was man wann lernt, steht unter [Studium](studium.md). Wie viele hier studieren, steht unter [Magische Bevölkerung](bevoelkerung.md#schulen-und-akademie).
 
 ## Eine Woche
 
@@ -13,12 +13,18 @@ Kinder aus magischen Familien besuchen eigene Schulen. Wer seine Begabung erst a
 
 In einer Klasse sitzt die 19-jährige Abiturientin neben dem 45-jährigen Elektriker. Einer hat seit 25 Jahren keine Prüfung mehr geschrieben, eine telefoniert jeden Abend mit ihrem Kind und erfindet dabei Geschichten aus dem Kulturmanagement.
 
-## Mitten in Berlin
+## Wo sie liegt
 
-Der Campus liegt im [Faltviertel](faltviertel.md), einem verborgenen Stadtviertel in Berlin. Die Studierenden kommen aus ganz Deutschland und ziehen dafür um. Vor der Einfahrt beginnt die mundane Welt: U-Bahn, Nebenjob, alte Bekannte und Menschen, die Fragen stellen.
+Haghorst steht in der Uckermark, mitten auf einem riesigen ehemaligen Truppenübungsplatz. Offiziell ist er Sperrgebiet, weil noch Munition im Boden liegt. Deshalb geht dort niemand spazieren. Das Gelände hat der Staat gestellt, siehe [Abkommen](abkommen.md#haghorst-als-kompromiss).
+
+**Der Name** ist alt. Ein Hag ist die Hecke zwischen Dorf und Wildnis, ein Horst ein Nest oder ein kleines Gehölz.
+
+**Die Tür** verbindet Haghorst mit Berlin. Raumfalter haben zwei Türen so verschränkt, dass sie direkt aneinanderliegen: Eine steht in einem Berliner Hinterhof, die andere auf dem Gutshof. Wer in Berlin hindurchgeht, steht mit dem nächsten Schritt in der Uckermark. Eine Rune mit einem Kern vom [Kammerling](tierwesen.md#der-kammerling) hält sie offen. So kommt man nur dorthin, wo jemand eine solche Tür gebaut hat.
 
 ## Auf dem Campus
 
+- **Gutshaus:** das alte Hauptgebäude am See, ringsum Wald.
+- **Gehege:** Hier landen die Tiere, die die [Wildwacht](wacht.md#die-wildwacht) eingefangen hat, bis sie in ein Revier umziehen.
 - **Wohnheim:** Jede Klasse von 20 Leuten hat ihren eigenen Flur mit Gemeinschaftsküche, meist zu zweit im Zimmer.
 - **Mensa:** Ein Koch kann Alchemie, der andere kochen. Vor dem Anstehen fragt man, wer heute Dienst hat.
 - **Bibliothek:** hat die ganze Nacht offen. Manche Bücher wollen vor dem Ausleihen überredet werden.
@@ -39,6 +45,8 @@ Der Campus liegt im [Faltviertel](faltviertel.md), einem verborgenen Stadtvierte
 
 Für Familie, Freunde und Arbeitgeber habt ihr ein Vollstipendium für Kulturmanagement an einer kleinen privaten Hochschule in Berlin. Die Akademie stellt dafür echte Bescheinigungen aus, und das Stipendium gibt es wirklich: Es bezahlt Zimmer, Mensa und ein Taschengeld. Das Fach ist mit Bedacht gewählt: Kaum jemand fragt nach. Für Besuch gibt es in einem gewöhnlichen Bürohaus ein Klingelschild und einen einzigen Seminarraum. Schwierig wird es, wenn die Eltern mehr sehen wollen oder jemand aus der Branche am Tisch sitzt.
 
-## Schnellkursler
+## Zaunreiter und Schnellkursler
 
-So nennen Schulabsolventen die Studierenden der Akademie. Sie selbst hatten sieben Jahre Zeit und kennen einander seit der Kindheit. Dafür wissen die Schnellkursler, wie ein Mietvertrag, ein Sicherungskasten und ein Vorstellungsgespräch funktionieren.
+**Zaunreiter** ist ein Spottwort der alten Zauberfamilien für Spätentdeckte. Es bedeutet ursprünglich „Hexe“: jemand, der auf der Hecke zwischen zwei Welten sitzt. Viele auf Haghorst tragen den Namen inzwischen mit Stolz.
+
+**Schnellkursler** nennen Schulabsolventen die Studierenden der Akademie. Sie selbst hatten sieben Jahre Zeit und kennen einander seit der Kindheit. Dafür wissen die Schnellkursler, wie ein Mietvertrag, ein Sicherungskasten und ein Vorstellungsgespräch funktionieren.

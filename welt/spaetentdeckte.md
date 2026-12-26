@@ -8,7 +8,7 @@ Ein gemeinsamer Vorfall weckt eure Begabung. Unter Stress löst jede Figur einma
 
 ## Die Wahl
 
-Wer seine Erinnerungen an den Vorfall behalten will, bekommt einen Platz an der [Übergangsakademie](uebergangsakademie.md) und zieht für drei Jahre auf den Campus. Das alte Leben ruht so lange, und wer dazugehört, bekommt nur die [Tarnung](uebergangsakademie.md#die-tarnung) zu hören. Die Alternative ist eine gezielte Erinnerungsbereinigung. Warum der Staat die Geheimhaltung mitträgt, erklärt das [Abkommen](abkommen.md).
+Wer seine Erinnerungen an den Vorfall behalten will, bekommt einen Platz an der [Akademie Haghorst](haghorst.md) und zieht für drei Jahre auf den Campus. Das alte Leben ruht so lange, und wer dazugehört, bekommt nur die [Tarnung](haghorst.md#die-tarnung) zu hören. Die Alternative ist eine gezielte Erinnerungsbereinigung. Warum der Staat die Geheimhaltung mitträgt, erklärt das [Abkommen](abkommen.md).
 
 ## Was ihr schon zu wissen glaubt
 

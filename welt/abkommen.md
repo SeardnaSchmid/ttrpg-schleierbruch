@@ -33,11 +33,18 @@ Umgekehrt kann die magische Seite keine dauerhafte Herrschaft über Millionen Me
 | Schutz der Geheimhaltung und zivile Deckung für Ausbildung und Einsätze | Meldung grenzüberschreitender Gefahren und Hilfe für mundane Betroffene |
 | Verzicht auf pauschale Erfassung aller Begabten | Untersuchung konkreter Übergriffe und überprüfbare Grenzen für Eingriffe in Erinnerungen |
 | Keine einseitigen Einsätze in geschützten Einrichtungen | Gemeinsames Mandat für [AEGIS](aegis.md) bei akuter Überforderung der örtlichen Kräfte |
+| Gelände und Geld für die [Akademie Haghorst](haghorst.md) | Mitsprache und staatliche Mitarbeiter an der Akademie |
 | Zugang zu den Tresoren großer Banken | Eingeweihte Goldprüfer, die [verwandeltes Gold](../regeln/fertigkeiten.md#transmutation-im-detail) erkennen |
+
+### Haghorst als Kompromiss
+
+Beide Seiten brauchen die Spätentdeckten. Für die magische Gesellschaft sind sie ohne Ausbildung eine Gefahr, danach ein Gewinn. Für den Staat sind sie Menschen, die beide Welten verstehen. Deshalb tragen beide die Akademie gemeinsam, und beide werben dort um die Studierenden.
+
+Der Staat kennt alle, die auf Haghorst studieren. Wer in einer magischen Familie geboren wird, taucht in seinen Akten nicht auf.
 
 ### Der teuerste Verzicht
 
-Die mundane Regierung kennt nicht alle Personen, von denen Gefahr ausgehen könnte. Die magische Regierung muss sich bei Eingriffen in das Leben Außenstehender einer gemeinsamen Untersuchung stellen. Wer eine Erinnerung verändert hat, darf nicht allein darüber entscheiden, welche Darstellung anschließend als Beweis gilt.
+Die mundane Regierung kennt nicht alle Personen, von denen Gefahr ausgehen könnte. Am liebsten hätte sie ein Register aller Begabten. Genau das fürchten die magischen Familien am meisten, denn sie haben die Hexenjagden nicht vergessen. Die magische Regierung muss sich bei Eingriffen in das Leben Außenstehender einer gemeinsamen Untersuchung stellen. Wer eine Erinnerung verändert hat, darf nicht allein darüber entscheiden, welche Darstellung anschließend als Beweis gilt.
 
 ## Nach einem Zwischenfall
 

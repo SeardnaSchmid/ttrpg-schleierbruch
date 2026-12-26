@@ -1,6 +1,6 @@
 # Das Studium
 
-Der Weg vom ersten Schweben einer Münze bis zum Abschluss. Den Alltag beschreibt die [Übergangsakademie](uebergangsakademie.md).
+Der Weg vom ersten Schweben einer Münze bis zum Abschluss. Den Alltag beschreibt die [Akademie Haghorst](haghorst.md).
 
 | Abschnitt | Dauer | Worum es geht |
 | --- | --- | --- |

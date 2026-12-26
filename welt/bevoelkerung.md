@@ -31,7 +31,7 @@ Eine der zehn Gemeinden ist das [Faltviertel](faltviertel.md) in Berlin. Die Hau
 Jeder Jahrgang zählt rund 1.000 Begabte.
 
 - **Schulen:** 900 von ihnen werden als Kinder entdeckt und besuchen sieben Jahre lang eine magische Schule. Die 6.300 Plätze verteilen sich auf sechs Schulen.
-- **[Übergangsakademie](uebergangsakademie.md):** 100 werden erst als Erwachsene entdeckt. In den drei Jahren bis zum Bachelor sind das 300 Studierende, je Jahrgang fünf Klassen zu 20.
+- **[Akademie Haghorst](haghorst.md):** 100 werden erst als Erwachsene entdeckt. In den drei Jahren bis zum Bachelor sind das 300 Studierende, je Jahrgang fünf Klassen zu 20.
 - **Universität:** Hier studieren Schulabsolventen. Wer an der Akademie den Bachelor gemacht hat, kann hier den [Master](studium.md#master) anschließen.
 
 ## Andere Länder

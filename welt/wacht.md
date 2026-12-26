@@ -13,9 +13,9 @@ Die Wacht ist die Polizei der Begabten. Sie kümmert sich um den Alltag, für H�
 Macht ein [Tierwesen](tierwesen.md) Ärger, kommt die Wildwacht. Diese Abteilung der Wacht ist Kammerjäger und Tierrettung in einem.
 
 - **Einfangen:** Sie fängt das Tier lebend und steckt es in eine Falttasche, die innen so groß ist wie ein Stall.
-- **Aussiedeln:** Sie bringt es in ein Revier, wo es niemanden stört. Dort kümmern sich [Hüter](kerne.md#woher-die-kerne-kommen) darum.
+- **Aussiedeln:** Sie bringt es zuerst ins Gehege der [Akademie Haghorst](haghorst.md) und dann in ein Revier, wo es niemanden stört. Dort kümmern sich [Hüter](kerne.md#woher-die-kerne-kommen) darum.
 - **Vertuschen:** Wer etwas gesehen hat, bekommt eine harmlose Erklärung, etwa einen Kurzschluss oder einen entlaufenen Hund.
-- **Aushilfen:** Weil Leute fehlen, nimmt sie gern Studierende der [Übergangsakademie](uebergangsakademie.md) mit.
+- **Aushilfen:** Weil Leute fehlen, nimmt sie gern Studierende von dort mit.
 
 ## Wie man sie erlebt
 
