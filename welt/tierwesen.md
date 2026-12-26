@@ -33,22 +33,23 @@ Nach diesen Regeln ist jedes Wesen gebaut:
 1. **Kein Tier zaubert zum Spaß.** Jede Fähigkeit hilft beim Überleben, etwa bei Flucht, Jagd, Nestbau, Partnersuche oder im Winter.
 2. **Die Magie sitzt in einem Körperteil** und gehört zu einer [Disziplin](../regeln/fertigkeiten.md#magische-fertigkeiten).
 3. **Erst das Tier, dann die Disziplin.** Ein Tier entsteht aus seinem Verhalten.
+4. **Jedes Tierwesen ist älter als die moderne Technik.** Seine Magie half ihm schon in der Natur. Lebt es heute in der Stadt, hat es sich dort angepasst.
 
 **Zutaten**
 
-4. **Eine Zutat kann dasselbe wie der Körperteil,** wenn sie überhaupt etwas Eigenes kann.
-5. **Nicht jede Zutat braucht einen Nutzen.** Aus Wolle werden Socken, ein Drachenherz ist einfach ein [Kern](kerne.md) voller Kraft.
-6. **Nimmt man einem Tier zu viel, kann es krank werden.**
-7. **Zu jeder Zutat steht dabei, wie man sie erntet** und ob das Tier dafür sterben muss.
-8. **Der Zeitpunkt der Ernte folgt dem Leben des Tieres,** etwa wenn es Eier legt oder etwas nicht mehr braucht.
-9. **Das Wesen des Tieres bestimmt, wer es nimmt:** zahme die Farmen, scheue die Hüter, gefährliche die Jäger.
+5. **Eine Zutat kann dasselbe wie der Körperteil,** wenn sie überhaupt etwas Eigenes kann.
+6. **Nicht jede Zutat braucht einen Nutzen.** Aus Wolle werden Socken, ein Drachenherz ist einfach ein [Kern](kerne.md) voller Kraft.
+7. **Nimmt man einem Tier zu viel, kann es krank werden.**
+8. **Zu jeder Zutat steht dabei, wie man sie erntet** und ob das Tier dafür sterben muss.
+9. **Der Zeitpunkt der Ernte folgt dem Leben des Tieres,** etwa wenn es Eier legt oder etwas nicht mehr braucht.
+10. **Das Wesen des Tieres bestimmt, wer es nimmt:** zahme die Farmen, scheue die Hüter, gefährliche die Jäger.
 
 **Geschichte**
 
-10. **Ein Tierwesen darf erfunden, aus einer Sage oder von einem echten Tier abgeleitet sein.** Ein Einhorn ist auch eine Art Pferd.
-11. **Es gibt zwei Blickwinkel:** Uneingeweihte erzählen eine Sage, Begabte haben Bräuche und Redensarten.
-12. **Ein Aufhänger fürs Spiel ist schön,** aber keine Pflicht.
-13. **Nicht zu genau.** Was sich am Tisch ergibt, bleibt offen.
+11. **Ein Tierwesen darf erfunden, aus einer Sage oder von einem echten Tier abgeleitet sein.** Ein Einhorn ist auch eine Art Pferd.
+12. **Es gibt zwei Blickwinkel:** Uneingeweihte erzählen eine Sage, Begabte haben Bräuche und Redensarten.
+13. **Ein Aufhänger fürs Spiel ist schön,** aber keine Pflicht.
+14. **Nicht zu genau.** Was sich am Tisch ergibt, bleibt offen.
 
 ## Der richtige Zeitpunkt
 
@@ -344,6 +345,7 @@ Eine daumengroße Kröte mit goldenen Augen, die mit [Chronomantie](../regeln/fe
 Ein mausgroßer Nager mit abstehendem Fell, der mit [Galvanik](../regeln/fertigkeiten.md#galvanik) Strom sammelt.
 
 - **Lebensweise:** Er wohnt in Hauswänden und knabbert Kabel an. Der Strom wandert in die Schwanzquaste. Packt ihn eine Katze, bekommt sie einen Schlag.
+- **Herkunft:** Früher lebte er in hohlen Bäumen auf Hügeln und lud sich bei Gewitter auf. Das reichte ihm oft wochenlang. Dann kamen die Stromleitungen, und er zog in die Häuser, weil es dort jeden Tag Strom gibt.
 - **Nachbarn:** Sein Nest polstert er mit gestohlener Glimmerwolle.
 - **Uneingeweihte** schimpfen auf alte Leitungen.
 - **Begabte** sagen „Es britzelt“, wenn sich zwei verlieben.
@@ -455,7 +457,7 @@ Er ist dunkelbraun, mit hellem Kehlfleck und breiten, dicht behaarten Pfoten. Be
 
 #### Lebensweise
 
-- **Jagd:** Er frisst vor allem Britzel. Weil die ihm einen Schlag versetzen würden, legt er eine Pfote auf den Sicherungskasten und schaltet das Haus ab. Dann wartet er, bis sie ihren Strom verbraucht haben.
+- **Jagd:** Er frisst vor allem Britzel. Er lässt Strom durch eine Leitung fließen, bis sie zum Knabbern kommen. Weil sie ihm einen Schlag versetzen würden, legt er dann eine Pfote auf den Sicherungskasten und schaltet das Haus ab. Nun wartet er, bis sie ihren Strom verbraucht haben.
 - **Nahrung:** Auch Tauben, Ratten und Pausenbrote.
 - **Flucht:** Legt er die Pfote auf eine Schiebetür, springt ihr Motor an. Aufzüge fahren mit ihm los, aber wohin, bestimmt er nicht.
 - **Herkunft:** Er ist viel älter als die Stadt. Früher spürte er im Wald den Herzschlag von Mäusen unter der Erde und nahm Britzeln vor dem Biss den Strom. Dass ihm heute auch Sicherungen und Türen gehorchen, ist Zufall. So wurde aus einem seltenen Waldtier ein häufiges Stadttier.
