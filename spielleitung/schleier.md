@@ -42,7 +42,7 @@ In jedem Kern steckt ein Stück Seele. Es gehört weiter zur anderen Seite, desh
 | Hüter | 4 Erfolge | mit Hütern verhandeln oder beim Trieb helfen |
 | Jäger | 5 oder mehr | selbst jagen oder sehr viel bezahlen |
 
-- **Beispiele:** Für eine Laterne, die immer leuchtet, genügt bei 1 Erfolg eine Gänsefeder von der Farm. Ein Besen mit 3 Erfolgen braucht eine Greifenfeder.
+- **Beispiele:** Für eine Laterne, die immer leuchtet, genügt bei 1 Erfolg ein Büschel Glimmerwolle von der Farm. Ein Besen mit 3 Erfolgen braucht eine Greifenfeder.
 - **Haltbarkeit:** Ein Kern hält Jahrzehnte. Zähl nichts mit: Leer ist einer nur, wenn es zur Geschichte passt, etwa in einem alten Erbstück.
 - **Am Tisch:** Die Gruppe erfährt die Werte von Händlern, Hütern und Runenschmieden.
 

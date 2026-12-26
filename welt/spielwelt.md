@@ -25,6 +25,7 @@ Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieh
 - [Magische Tierwesen](tierwesen.md): welche es gibt und wann man erntet.
 - [Der Kammerling](kammerling.md): macht aus kleinen Löchern große Höhlen.
 - [Der Glimmer](glimmer.md): speichert den Sommer im Fell.
+- [Das Wolkenhuhn](wolkenhuhn.md): entkommt Gefahren nach oben.
 
 ## Gesellschaft
 

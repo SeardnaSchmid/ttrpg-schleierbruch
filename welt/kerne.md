@@ -6,10 +6,11 @@ Wie Begabte verzauberte Dinge bauen, was sie dabei glauben und woher das Materia
 
 In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen Tier. Runenschmiede lernen jahrelang, den richtigen auszuwählen und die Rune darauf abzustimmen. Ihre Regeln stammen aus Jahrhunderten voller Versuche, und sie stimmen:
 
-- **Federn für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
+- **Greifenfedern für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
 - **Horn für alles, was schützt.**
 - **Die Kehlhaut des [Kammerlings](kammerling.md) für alles, was innen größer ist als außen.**
 - **Die Wolle des [Glimmers](glimmer.md) für alles, was warm hält.**
+- **Die Daunen des [Wolkenhuhns](wolkenhuhn.md) für alles, was leicht sein soll.**
 - **Herz für alles, was viel Kraft braucht und nie aussetzen darf.**
 - **Ein Zauberstab gewöhnt sich an seinen Besitzer,** wie ein Schuh, den man einläuft. Ein fremder Stab bockt am Anfang.
 
@@ -23,7 +24,7 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 
 | Wer | Welche Tiere | Was sie liefern | Preis |
 | --- | --- | --- | --- |
-| **Farmen** | zahme [Tierwesen](tierwesen.md), etwa Kammerlinge, Glimmer und magische Gänse | Kehlhaut, Wolle und Federn für den Alltag | günstig |
+| **Farmen** | zahme [Tierwesen](tierwesen.md), etwa Kammerlinge, Glimmer und Wolkenhühner | Kehlhaut, Wolle und Daunen für den Alltag | günstig |
 | **Hüter** | scheue Tiere, die im Stall eingehen, etwa Greife und Einhörner | Federn, Haar und etwas Horn | teuer |
 | **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Drachen | Herz, Knochen und Schuppen | sehr teuer |
 

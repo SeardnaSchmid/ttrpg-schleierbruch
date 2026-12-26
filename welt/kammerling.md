@@ -10,8 +10,8 @@ Unter dem Kinn sitzt die **Kehltasche**. Meist ist sie nur eine schlaffe Falte i
 
 ## Lebensweise
 
-- **Herbst:** Er gräbt ein kleines Loch, drückt die geblähte Kehltasche an die Wand und atmet langsam aus. Die Wand weicht zurück, ohne dass Erde fehlt. Nach vielen Nächten liegt hinter dem Loch eine Höhle so groß wie ein Zimmer.
 - **Nahrung:** Wurzeln, Knollen, Nüsse und Käferlarven. Auf der Farm genügen Rüben und Kartoffeln, das macht ihn billig zu halten.
+- **Herbst:** Er gräbt ein kleines Loch, drückt die geblähte Kehltasche an die Wand und atmet langsam aus. Die Wand weicht zurück, ohne dass Erde fehlt. Nach vielen Nächten liegt hinter dem Loch eine Höhle so groß wie ein Zimmer.
 - **Winter:** In der Höhle lagert er Vorräte und zieht seine Jungen groß. Ein Fuchs, der die Schnauze hineinsteckt, findet nur ein leeres Loch.
 - **Frühling:** Er wirft die Haut der Kehltasche ab, und die Höhle schrumpft langsam zusammen. Danach wächst eine neue Haut nach.
 

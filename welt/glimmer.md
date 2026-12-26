@@ -4,11 +4,12 @@ Ein [Tierwesen](tierwesen.md), das den Sommer im Fell speichert.
 
 ## Aussehen
 
-Er ist so groß wie ein Pony, träge und so zottelig, dass man seine Beine kaum sieht. In der Dämmerung glüht sein Fell leicht, wie Glut unter Asche.
+Er ist so groß wie ein Pony, träge und so zottelig, dass man seine Beine kaum sieht. Im Herbst glüht sein Fell in der Dämmerung, wie Glut unter Asche.
 
 ## Lebensweise
 
 - **Sommer:** Er liegt stundenlang in der Sonne, und sein Fell nimmt die Wärme auf.
+- **Herbst:** Nur jetzt glüht er. Je heller, desto mehr Wärme trägt er, und damit wirbt er um Partner.
 - **Winter:** Er schläft bis zum Frühling und zehrt dabei von der Wärme im Fell.
 - **Frühling:** Das Fell ist kalt und stumpf. Er wirft es ab, und ein neues wächst nach.
 
