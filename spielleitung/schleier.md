@@ -11,6 +11,10 @@ Die Seele gehört auf die andere Seite des Schleiers. Dort ist viel Kraft, in de
 - **Flüche und Segen** zapfen die Seele dessen an, der sie trägt. Für zwei reicht es nicht.
 - **[Arkane Entgrenzung](entgrenzung.md)** beginnt, wenn die Aura reißt und mehr hindurchströmt, als jemand lenken kann.
 
+## Hinter dem Schleier
+
+Was hinter dem Schleier ist, ist noch nicht erforscht.
+
 ## Quelle und Lenkung
 
 Jeder Zauber braucht eine Quelle, aus der die Ströme kommen, und etwas, das sie lenkt.
