@@ -5,7 +5,7 @@ Die Wacht ist die Polizei der Begabten. Sie kümmert sich um den Alltag, für H�
 ## Was sie tut
 
 - **Streife:** Sie kommt, wenn sich Nachbarn im [Faltviertel](faltviertel.md) streiten oder jemand vor Uneingeweihten gezaubert hat.
-- **Geheimhaltung:** Sie spricht mit Zeugen und findet eine glaubwürdige Erklärung. Erinnerungen darf sie nicht nach Belieben ändern, das regelt das [Abkommen](abkommen.md).
+- **Geheimhaltung:** Sie spricht mit Zeugen und findet eine glaubwürdige Erklärung. Reicht das nicht, löscht sie die Erinnerung, aber nur mit [Protokoll](abkommen.md#erinnerungen-löschen).
 - **Ermittlung:** Ihre Ermittler übernehmen gefährliche Straftaten.
 
 ## Die Wildwacht

@@ -49,7 +49,7 @@ Wer die Zwischenprüfung besteht, wählt ein Hauptfach und jedes Semester zwei M
 
 ## Master
 
-Den Master macht man auf Haghorst, zusammen mit dem Bachelor sind das fünf Jahre. Besonders stark ist die Akademie in Technomantie. Wer lieber an die Universität in der magischen Hauptstadt wechselt, trifft dort auf Schulabsolventen und bewirbt sich um dieselben Plätze.
+Den Master macht man auf Haghorst, zusammen mit dem Bachelor sind das fünf Jahre. Besonders stark ist die Akademie in Technomantie. Dafür kommen sogar Absolventen von [Runenberg](magische-schulen.md#runenberg) her. Wer lieber an die Universität in der magischen Hauptstadt wechselt, trifft dort auf Schulabsolventen und bewirbt sich um dieselben Plätze.
 
 - **Schwerpunkt:** ein Fach, dafür gründlich.
 - **Praktikum:** ein Semester in Klinik, Werkstatt, Ministerium oder Forschung.

@@ -31,7 +31,7 @@ Umgekehrt kann die magische Seite keine dauerhafte Herrschaft über Millionen Me
 | --- | --- |
 | Anerkennung eigener Schulen, Berufsabschlüsse und innerer Selbstverwaltung | Ausbildung und erreichbare Hilfe für neu erwachte Begabte unabhängig von ihrer Herkunft |
 | Schutz der Geheimhaltung und zivile Deckung für Ausbildung und Einsätze | Meldung grenzüberschreitender Gefahren und Hilfe für mundane Betroffene |
-| Verzicht auf pauschale Erfassung aller Begabten | Untersuchung konkreter Übergriffe und überprüfbare Grenzen für Eingriffe in Erinnerungen |
+| Verzicht auf pauschale Erfassung aller Begabten | Untersuchung konkreter Übergriffe und ein [Protokoll für jede gelöschte Erinnerung](#erinnerungen-löschen) |
 | Keine einseitigen Einsätze in geschützten Einrichtungen | Gemeinsames Mandat für [AEGIS](aegis.md) bei akuter Überforderung der örtlichen Kräfte |
 | Gelände und Geld für die [Akademie Haghorst](haghorst.md) | Mitsprache und staatliche Mitarbeiter an der Akademie |
 | Zugang zu den Tresoren großer Banken | Eingeweihte Goldprüfer, die [verwandeltes Gold](../regeln/fertigkeiten.md#transmutation-im-detail) erkennen |
@@ -45,6 +45,17 @@ Der Staat kennt alle, die auf Haghorst studieren. Wer in einer magischen Familie
 ### Der teuerste Verzicht
 
 Die mundane Regierung kennt nicht alle Personen, von denen Gefahr ausgehen könnte. Am liebsten hätte sie ein Register aller Begabten. Genau das fürchten die magischen Familien am meisten, denn sie haben die Hexenjagden nicht vergessen. Die magische Regierung muss sich bei Eingriffen in das Leben Außenstehender einer gemeinsamen Untersuchung stellen. Wer eine Erinnerung verändert hat, darf nicht allein darüber entscheiden, welche Darstellung anschließend als Beweis gilt.
+
+### Erinnerungen löschen
+
+Zeugen dürfen vergessen, was sie gesehen haben, aber nur mit Formular:
+
+1. **Herausziehen:** Die Erinnerung wird nicht vernichtet, sondern herausgezogen und gespeichert.
+2. **Protokollieren:** Wer, wann, wo und warum, in dreifacher Ausfertigung.
+3. **Prüfen:** Eine gemeinsame Stelle beider Regierungen bewertet den Fall und kontrolliert, ob die Erinnerung wirklich weg ist.
+4. **Aufbewahren:** Die Erinnerung kommt in ein gemeinsames Archiv. Dort liegen inzwischen Tausende.
+
+Wer ohne Protokoll löscht, bricht das Abkommen. Dann kommt die [Wacht](wacht.md), und wenn es eilt, [AEGIS](aegis.md).
 
 ## Nach einem Zwischenfall
 
