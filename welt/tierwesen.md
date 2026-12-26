@@ -523,7 +523,7 @@ Ein pummeliges Murmeltier, dessen Kolonie durch [Telepathie](../regeln/fertigkei
 - **Magie:** Sie sitzt im Nackenfell, das sich bei allen zugleich sträubt.
 - **Nachbarn:** Gratböcke grasen gern neben ihnen und fliehen mit.
 - **Uneingeweihte** wundern sich über leere Wiesen.
-- **Begabte** nennen Panik im Hörsaal „gemurmelt“.
+- **Begabte** sagen „Da murmelt es“, wenn eine Gruppe grundlos in Panik gerät.
 
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
 | --- | --- | --- | --- |
