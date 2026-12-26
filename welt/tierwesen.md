@@ -16,7 +16,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Britzel](#der-britzel)** | mausgroßer Kabelnager, der Strom im Schwanz sammelt | in Hauswänden und Kellern | Schwanzquaste | Farmen |
 | **[Gratbock](#der-gratbock)** | Steinbock, an dessen Bart jede Magie abprallt | auf Felsgraten im Hochgebirge | Barthaar | Hüter |
 | **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten, Stollen, Kellern und Tunneln | Haut | Jäger |
-| **[Strudelwels](#der-strudelwels)** | riesiger Wels, der seine Beute in einen Strudel zieht | in tiefen Flüssen und Seen | Barteln | Jäger |
+| **[Trugwels](#der-trugwels)** | riesiger Wels, über dem tiefes Wasser flach aussieht | in Flüssen, Seen, Kanälen und Hafenbecken | Barteln | Jäger |
 | **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Pfotenhaar | Jäger |
 | **[Lockfuchs](#der-lockfuchs)** | ruft seine Beute mit vertrauter Stimme | auf Heiden und Wiesen | Stimmbänder | Jäger |
 | **[Diebshäher](#der-diebshäher)** | sieht, wer hier was versteckt hat | in Laubwäldern | blaue Flügelfeder | Hüter |
@@ -415,34 +415,35 @@ Sie ist so lang wie ein Arm, dünn und mattschwarz. Wo Augen sein müssten, lieg
 - **Uneingeweihte** Bergleute klopften früher dreimal an den Stollen, bevor sie hineingingen. Warum, wusste keiner mehr.
 - **Begabte** Farmer halten Igel, weil die sich vor nichts fürchten. Wer heimlich lauscht, ist „eine Otter im Vorrat“.
 
-### Der Strudelwels
+### Der Trugwels
 
-Ein riesiger Raubfisch, der mit [Telekinese](../regeln/fertigkeiten.md#telekinese) das Wasser drehen lässt.
+Ein riesiger Raubfisch, der mit [Illusion](../regeln/fertigkeiten.md#illusion) tiefes Wasser flach aussehen lässt.
 
 #### Aussehen
 
-Er wird so lang wie ein Kleinbus und ist schlammbraun. Um sein breites Maul stehen acht Barteln, jede so lang wie ein Mensch.
+Er wird so lang wie ein Kleinbus und ist schlammbraun. Um sein breites Maul stehen acht Barteln, jede so lang wie ein Mensch. Ihre Spitzen leuchten schwach, wie kleine Fische.
 
 #### Lebensweise
 
-- **Jagd:** Er liegt reglos am Grund und lässt seine Barteln kreisen. Darüber entsteht ein Strudel, der Fische, Enten und Regenunken zu ihm hinunterzieht. Zum Schwimmen ist er zu träge.
-- **Nachbarn:** Verstummen die Regenunken an einem Ufer, liegt oft ein Strudelwels davor.
-- **Fortpflanzung:** Im Frühsommer hält das Männchen mit einem sanften Strudel frisches Wasser über den Eiern.
+- **Fundorte:** Tiefe Flüsse und Seen, in der Stadt auch Kanäle und Hafenbecken.
+- **Jagd:** Er liegt reglos am Grund. Das Wasser über ihm sieht klar und flach aus, als könnte man darin stehen. Enten landen, Hunde springen hinein, und die leuchtenden Barteln locken Fische an. Dann schnappt er zu. Zum Schwimmen ist er zu träge.
+- **Nachbarn:** Verstummen die Regenunken an einem Ufer, liegt oft ein Trugwels davor.
+- **Fortpflanzung:** Im Frühsommer bewacht das Männchen die Eier und lässt die Stelle wie leeren Schlamm aussehen.
 
-| Teil | Disziplin | Was er kann | Was es dem Strudelwels nützt |
+| Teil | Disziplin | Was er kann | Was es dem Trugwels nützt |
 | --- | --- | --- | --- |
-| **Barteln** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | drehen das Wasser um sich herum | Beute kommt zu ihm, und die Eier bekommen Luft. |
+| **Barteln** | [Illusion](../regeln/fertigkeiten.md#illusion) | zeigen einen falschen Grund und leuchten | Beute kommt von selbst zu ihm, und niemand findet seine Eier. |
 
-#### Zutaten vom Strudelwels
+#### Zutaten vom Trugwels
 
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
 | --- | --- | --- | --- |
-| **Barteln** | **ja** | Jäger werfen im Herbst einen beschwerten Köder in den Strudel und ziehen den Wels mit Seilwinden an Land. Vor dem Frühsommer ist die Jagd verboten, sonst sterben auch die Eier. | Als [Kern](kerne.md) treiben sie Brunnen, Mühlen und Boote ohne Motor an. |
+| **Barteln** | **ja** | Jäger loten im Herbst die Tiefe aus, bis Bild und Grund nicht zusammenpassen. Dort lassen sie einen beschwerten Köder hinab und ziehen den Wels mit Seilwinden an Land. Vor dem Frühsommer ist die Jagd verboten, sonst sterben auch die Eier. | Als [Kern](kerne.md) tarnen sie, was niemand sehen soll, etwa einen versteckten Eingang am Ufer. |
 
 #### Geschichten und Alltag
 
-- **Uneingeweihte** erzählen von Nixen, die Schwimmer in die Tiefe ziehen.
-- **Begabte** Kinder lernen: Schwimm nie, wo die Unken schweigen. Wer andere in seinen Ärger hineinzieht, „macht den Wels“.
+- **Uneingeweihte** erzählen von Nixen, die Schwimmer in die Tiefe ziehen. Am Kanal heißt so ein Platz einfach „die falsche Stelle“.
+- **Begabte** Kinder lernen: Schwimm nie, wo die Unken schweigen. Wer harmlos tut und es nicht ist, „macht den Wels“.
 
 ### Der Schlossmarder
 
@@ -545,7 +546,7 @@ Es ist blaugrau, kurzbeinig und hat breite, gespreizte Hufe. Am Hals liegen weic
 
 - **Nahrung:** Es wandert in Herden über den Seegrund und weidet Wasserpflanzen ab. Nachts schläft es am Ufer.
 - **Magie:** So erreicht es Weiden, die ihm kein anderes Tier streitig macht. An Land schließen sich die Falten wieder.
-- **Der Strudelwels** ist für ausgewachsene Tiere zu schwach, sie stemmen sich einfach in den Grund. Kälber zieht er mit. Deshalb bleiben sie im ersten Jahr im flachen Wasser.
+- **Der Trugwels** ist für ausgewachsene Tiere zu schwach. Kälber fallen auf seinen falschen Grund herein. Deshalb gehen sie im ersten Jahr nur dort ins Wasser, wo die Mutter schon steht.
 - **Kälber** können noch keine Kiemen bilden. Das lernt ihr Körper erst durch die Milch der Mutter.
 
 | Teil | Disziplin | Was er kann | Was es dem Seerind nützt |
