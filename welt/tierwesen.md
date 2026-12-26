@@ -7,7 +7,7 @@ Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. 
 | Wesen | Kurz gesagt | Lebt | Was man gewinnt | Wer es nimmt |
 | --- | --- | --- | --- | --- |
 | **[Kammerling](#der-kammerling)** | katzengroßer Gräber, dessen Höhle innen riesig ist | in der Erde und auf Farmen | Haut der Kehltasche, Tasthaare | Farmen |
-| **[Glimmer](#der-glimmer)** | zottelig wie ein Pony, speichert den Sommer im Fell | auf sonnigen Hängen und Farmen | Wolle | Farmen |
+| **[Glimmer](#der-glimmer)** | zottelig wie ein Pony, speichert den Sommer im Fell | auf sonnigen Hängen und Farmen | Wolle, Ohrbüschel | Farmen |
 | **[Wolkenhuhn](#das-wolkenhuhn)** | flauschig und flügellos, steigt bei Gefahr auf | auf Wiesen und Farmen | Daunen | Farmen |
 | **[Greif](#der-greif)** | vorn Adler, hinten Löwe, legt sein Nest mit Gold aus | in Bergrevieren | Federn, etwas Krallenabrieb | Hüter |
 | **[Einhorn](#das-einhorn)** | scheu und silbergrau, hinterlässt keine Spuren | in alten Wäldern | Schweifhaar, etwas Horn, Hufspäne | Hüter |
@@ -99,30 +99,41 @@ Ein Tierwesen, das mit [Thermik](../regeln/fertigkeiten.md#thermik) den Sommer i
 
 #### Aussehen
 
-Er ist so groß wie ein Pony, träge und so zottelig, dass man seine Beine kaum sieht. Im Herbst glüht sein Fell in der Dämmerung, wie Glut unter Asche.
+Er ist so groß wie ein Pony, träge und so zottelig, dass man seine Beine kaum sieht. Von den Ohren hängen lange, bläuliche Haarbüschel, die immer kühl sind. Im Herbst glüht sein Fell in der Dämmerung, wie Glut unter Asche.
 
 #### Lebensweise
 
+- **Nahrung:** Heu, Disteln und Heidekraut, das sonst kaum ein Tier mag. Vor dem Winterschlaf frisst er sich rund.
+- **Zusammenleben:** Glimmer leben in kleinen Herden und schlafen im Winter dicht aneinander in einer Mulde. Dort bleibt kein Schnee liegen.
 - **Sommer:** Er liegt stundenlang in der Sonne, und sein Fell nimmt die Wärme auf.
 - **Herbst:** Nur jetzt glüht er. Je heller, desto mehr Wärme trägt er, und damit wirbt er um Partner.
 - **Winter:** Er schläft bis zum Frühling und zehrt dabei von der Wärme im Fell.
 - **Frühling:** Das Fell ist kalt und stumpf. Er wirft es ab, und ein neues wächst nach.
 
+| Teil | Disziplin | Was er kann | Was es dem Glimmer nützt |
+| --- | --- | --- | --- |
+| **Wolle** | [Thermik](../regeln/fertigkeiten.md#thermik) | speichert Wärme | Er übersteht den Winter im Schlaf. |
+| **Ohrbüschel** | [Thermik](../regeln/fertigkeiten.md#thermik) | geben Hitze ab und bleiben kühl | Er überhitzt nicht, obwohl er im dicken Fell in der Sonne liegt. |
+
 #### Ernte
 
-Geschoren wird im Spätherbst, wenn das Fell am hellsten glüht. Dann braucht der Glimmer es aber selbst für den Winter. Gute Farmen nehmen deshalb nur einen Teil und heizen den Stall. Wer alles nimmt, hat im Frühling matte Tiere.
+- **Wolle:** Geschoren wird im Spätherbst, wenn das Fell am hellsten glüht. Dann braucht der Glimmer es aber selbst für den Winter. Gute Farmen nehmen deshalb nur einen Teil und heizen den Stall. Wer alles nimmt, hat im Frühling matte Tiere.
+- **Ohrbüschel:** Man schneidet sie nach dem Sommer, danach wachsen sie nach. Wer sie im Sommer nimmt, zwingt das Tier in den Schatten, und es geht mit zu wenig Wärme in den Winter.
 
-#### Was man aus der Wolle macht
+#### Was man daraus macht
 
-Schon ohne Rune wärmt sie einen Winter lang. Mit Rune wird sie zum [Kern](kerne.md) und hält Jahrzehnte.
+- **Wolle ohne Rune** wärmt einen Winter lang: Decken, Socken, Handschuhe und Polster für Kranke und Neugeborene.
+- **Wolle mit Rune** wird zum [Kern](kerne.md) und hält Jahrzehnte: Öfen ohne Holz und Strom, Kisten, in denen Essen warm bleibt, und Wege, auf denen kein Schnee liegen bleibt. Auch die Brotkörbe der Bäckerei im [Faltviertel](faltviertel.md) sind damit ausgekleidet.
+- **Ohrbüschel** kühlen: Kühltaschen, Sommerhüte und Umschläge gegen Fieber.
 
-| Ohne Rune | Mit Rune |
-| --- | --- |
-| Decken, Socken und Handschuhe | Öfen, die ohne Holz und Strom heizen |
-| Polster für Kranke und Neugeborene | Kisten, in denen Essen warm bleibt |
-| | Wege und Dächer, auf denen kein Schnee liegen bleibt |
+Vor Uneingeweihten ist die Wolle heikel: Ein Schal, der im Dunkeln glüht, ist schwer zu erklären.
 
-Für die Bäckerei im [Faltviertel](faltviertel.md) werden die Brotkörbe damit ausgekleidet. Vor Uneingeweihten ist die Wolle heikel: Ein Schal, der im Dunkeln glüht, ist schwer zu erklären.
+#### Geschichten und Alltag
+
+- **Unter Uneingeweihten** hält man Glimmer für Irrlichter auf der Heide. Wer im Herbst einem Leuchten folgt, findet am Ende nur eine warme Kuhle im Gras.
+- **Unter Begabten** feiert man den Beginn der kalten Zeit, wenn die ersten Glimmer leuchten, und verschenkt Glimmersocken. Neugeborene bekommen eine Decke aus der ersten Wolle des Jahres.
+- **Redensart:** Wer morgens nicht aus dem Bett kommt, „glimmt noch“.
+- **Rettung im Schnee:** Eine schlafende Herde hat schon manchen verirrten Wanderer durch die Nacht gebracht. Wecken sollte man sie nicht, denn dann verbrauchen die Tiere ihre Wärme zu schnell.
 
 ### Das Wolkenhuhn
 
