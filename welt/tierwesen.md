@@ -8,13 +8,13 @@ Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. 
 | **[Glimmer](glimmer.md)** | [Thermik](../regeln/fertigkeiten.md#thermik) | auf Farmen und sonnigen Hängen | speichert Wärme für den Winterschlaf | Wolle |
 | **[Wolkenhuhn](wolkenhuhn.md)** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | auf Wiesen und Farmen | steigt bei Gefahr nach oben | Daunen |
 | **[Greif](greif.md)** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | in den Revieren der Hüter | trägt seinen schweren Körper bei der Jagd in die Luft | Federn |
-| **Einhorn** | [Bannkunst](../regeln/fertigkeiten.md#bannkunst) | in den Revieren der Hüter | hebt die Magie von Raubtieren auf | Haar und etwas Horn |
+| **[Einhorn](einhorn.md)** | [Telekinese](../regeln/fertigkeiten.md#telekinese), [Vitalurgie](../regeln/fertigkeiten.md#vitalurgie), [Illusion](../regeln/fertigkeiten.md#illusion) | in den Revieren der Hüter | flieht ohne Spuren, verträgt Gift, täuscht Verfolger | Schweifhaar, etwas Horn, Hufspäne |
 | **[Dämmerluchs](daemmerluchs.md)** | [Telepathie](../regeln/fertigkeiten.md#telepathie) | in dichten Wäldern | macht seine Beute müde | Knoten unter der Stirn |
 | **Drache** | unbekannt | wild und sehr selten | weiß niemand genau | Herz, Knochen und Schuppen |
 
 ## Wozu ein Tier zaubert
 
-Jedes Tierwesen beherrscht eine Disziplin, und zu dieser Disziplin passt auch sein [Kern](kerne.md). Kein Tierwesen zaubert zum Spaß. Seine Magie hilft ihm beim Überleben, so wie anderen Tieren Krallen oder ein Tarnfell: Es versteckt sich damit, schafft sich einen Vorteil oder jagt.
+Gewöhnliche Tierwesen beherrschen eine Disziplin, besondere auch mehrere. Dann gehört jede zu einem eigenen Körperteil, und der [Kern](kerne.md) daraus passt zu ihr. Kein Tierwesen zaubert zum Spaß. Seine Magie hilft ihm beim Überleben, so wie anderen Tieren Krallen oder ein Tarnfell: Es versteckt sich damit, flieht, wirbt um Partner, schafft sich einen Vorteil oder jagt.
 
 ## Der richtige Zeitpunkt
 

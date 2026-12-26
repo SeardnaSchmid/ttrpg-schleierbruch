@@ -7,7 +7,7 @@ Wie Begabte verzauberte Dinge bauen, was sie dabei glauben und woher das Materia
 In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen Tier. Runenschmiede lernen jahrelang, den richtigen auszuwählen und die Rune darauf abzustimmen. Ihre Regeln stammen aus Jahrhunderten voller Versuche, und sie stimmen:
 
 - **Die Federn des [Greifs](greif.md) für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
-- **Horn für alles, was schützt.**
+- **Das Horn des [Einhorns](einhorn.md) für alles, was reinigt und Gift abhält.**
 - **Die Kehlhaut des [Kammerlings](kammerling.md) für alles, was innen größer ist als außen.**
 - **Die Wolle des [Glimmers](glimmer.md) für alles, was warm hält.**
 - **Die Daunen des [Wolkenhuhns](wolkenhuhn.md) für alles, was leicht sein soll.**
@@ -26,7 +26,7 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 | Wer | Welche Tiere | Was sie liefern | Preis |
 | --- | --- | --- | --- |
 | **Farmen** | zahme [Tierwesen](tierwesen.md), etwa Kammerlinge, Glimmer und Wolkenhühner | Kehlhaut, Wolle und Daunen für den Alltag | günstig |
-| **Hüter** | scheue Tiere, die im Stall eingehen, etwa Greife und Einhörner | Federn, Haar und etwas Horn | teuer |
+| **Hüter** | scheue Tiere, die im Stall eingehen, etwa Greife und Einhörner | Federn, Schweifhaar und etwas Horn | teuer |
 | **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Dämmerluchse und Drachen | Stirnknoten, Herz, Knochen und Schuppen | sehr teuer |
 
 - **Farmen** ernten bei ihren Herden mehrmals im Jahr. Die meisten Kerne stammen heute von Farmen.

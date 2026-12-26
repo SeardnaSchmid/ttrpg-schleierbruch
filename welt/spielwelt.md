@@ -28,6 +28,7 @@ Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieh
 - [Das Wolkenhuhn](wolkenhuhn.md): entkommt Gefahren nach oben.
 - [Der Dämmerluchs](daemmerluchs.md): macht seine Beute müde.
 - [Der Greif](greif.md): fliegt mit Telekinese, dazu der jährliche Trieb der Hüter.
+- [Das Einhorn](einhorn.md): flieht, ohne Spuren zu hinterlassen.
 
 ## Gesellschaft
 

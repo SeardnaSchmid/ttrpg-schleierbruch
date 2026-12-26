@@ -17,10 +17,10 @@ Vorn ist er ein Adler, hinten ein Löwe, und er ist so schwer wie ein Pferd. Bei
 
 ## Lebensweise
 
-- **Jagd:** Er stürzt sich aus großer Höhe auf Hirsche und Wildschweine und trägt sie im Flug davon.
+- **Jagd:** Er stürzt sich aus großer Höhe auf Hirsche und Wildschweine und packt sie mit den Klauen.
 - **Zusammenleben:** Greife bleiben ein Leben lang als Paar zusammen und brüten auf Felsen. Fremde vertreiben sie aus ihrem Tal.
 - **Junge:** Alle drei Jahre legt das Weibchen ein bis zwei Eier. Fliegen lernen die Küken erst mit zwei Jahren, bis dahin bewachen die Eltern sie abwechselnd.
-- **Magie:** Mit Telekinese macht er sich leicht und hält im Flug seine Beute fest. Im Zorn schleudert er damit auch Steine.
+- **Magie:** Mit Telekinese macht er sich leicht genug zum Fliegen.
 - **Nach dem Fressen** ist er träge und kommt etwa eine Stunde lang nicht vom Boden hoch.
 - **Im Sommer** wechselt er die Schwungfedern und fliegt einige Wochen schlecht.
 
@@ -33,7 +33,7 @@ Im Stall geht er ein. Deshalb leben Greife nur in den Revieren der [Hüter](kern
 | Er putzt sich und schaut weg. | Er duldet dich. |
 | Er legt den Kopf schief. | Er ist neugierig. |
 | Die Nackenfedern stehen auf. | Geh langsam zurück. |
-| Kiesel um ihn herum beginnen zu schweben. | Lauf. |
+| Kiesel um ihn herum beginnen zu schweben. | Gleich hebt er ab. Lauf. |
 
 ## Der Trieb
 

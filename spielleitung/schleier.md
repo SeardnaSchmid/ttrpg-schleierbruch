@@ -52,7 +52,7 @@ Die Regeln der Runenschmiede stimmen. Ihnen fehlt nur der Grund:
 
 | Die Magier wissen | Der Grund dahinter |
 | --- | --- |
-| Federn fliegen, Horn schützt, Kehlhaut schafft Platz, Wolle wärmt, ein Herz setzt nie aus. | Das Stück Seele erinnert sich, wofür das Tier diesen Teil gebraucht hat. |
+| Federn fliegen, Horn reinigt, Kehlhaut schafft Platz, Wolle wärmt, ein Herz setzt nie aus. | Das Stück Seele erinnert sich, wofür das Tier diesen Teil gebraucht hat. |
 | Ein Stab gewöhnt sich an seinen Besitzer. | Zwei Seelen lernen, miteinander auszukommen. |
 | Ein Kern hält nur eine bestimmte Zeit. | Das Stück Seele kehrt langsam auf die andere Seite zurück. |
 | Von selbst verlorene Federn taugen kaum als Kern. | Das Tier zieht seine Seele vorher zurück, wie ein Baum im Herbst die Kraft aus den Blättern. |
