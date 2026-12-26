@@ -8,7 +8,7 @@ In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen T
 
 - **Federn für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
 - **Horn für alles, was schützt.**
-- **Haar vom Falthamster für alles, was innen größer ist als außen.** In den Backen dieses Tieres verschwindet ein ganzer Kürbis.
+- **Hamsterbacken für alles, was innen größer ist als außen.** Sie stammen vom Falthamster, in dessen Backen ein ganzer Kürbis verschwindet.
 - **Wolle und Fell für alles, was warm hält.**
 - **Herz für alles, was viel Kraft braucht und nie aussetzen darf.**
 - **Ein Zauberstab gewöhnt sich an seinen Besitzer,** wie ein Schuh, den man einläuft. Ein fremder Stab bockt am Anfang.
@@ -23,11 +23,11 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 
 | Wer | Welche Tiere | Was sie liefern | Preis |
 | --- | --- | --- | --- |
-| **Farmen** | zahme Tiere, etwa magische Schafe, Gänse und Falthamster | Wolle, Haar und Federn für den Alltag | günstig |
+| **Farmen** | zahme Tiere, etwa magische Schafe, Gänse und Falthamster | Wolle, Federn und Hamsterbacken für den Alltag | günstig |
 | **Hüter** | scheue Tiere, die im Stall eingehen, etwa Greife und Einhörner | Federn, Haar und etwas Horn | teuer |
 | **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Drachen | Herz, Knochen und Schuppen | sehr teuer |
 
-- **Farmen** ernten bei ihren Herden mehrmals im Jahr. Von ihnen stammen heute die meisten Kerne.
+- **Farmen** ernten bei ihren Herden mehrmals im Jahr. Nur Falthamster werden geschlachtet, denn Backen wachsen nicht nach. Von ihnen stammen heute die meisten Kerne.
 - **Hüter** betreuen verborgene Reviere, oft seit Generationen in derselben Familie. Einmal im Jahr treiben sie die Tiere zusammen, nehmen ihnen etwas ab und lassen sie wieder frei. Dieser **Trieb** ist zugleich ein Fest. Von „Ernte“ zu sprechen, gilt hier als respektlos.
 - **Jäger** erlegen einzelne Tiere und verwerten alles. Ein Drachenherz kann eine Gruppe reich machen oder umbringen.
 
