@@ -6,9 +6,9 @@ Ihr seid zwischen 20 und 30, habt Berufe, Hobbys und Menschen, die sich auf euch
 
 Ein gemeinsamer Vorfall weckt eure Begabung. Unter Stress löst jede Figur einmal spontan eine kleine Wirkung aus und kann sie danach noch nicht wiederholen.
 
-## Die Wahl
+## Der Weg nach Haghorst
 
-Wer seine Erinnerungen an den Vorfall behalten will, bekommt einen Platz an der [Akademie Haghorst](haghorst.md) und zieht für drei Jahre auf den Campus. Das alte Leben ruht so lange, und wer dazugehört, bekommt nur die [Tarnung](haghorst.md#die-tarnung) zu hören. Die Alternative ist eine gezielte Erinnerungsbereinigung. Warum der Staat die Geheimhaltung mitträgt, erklärt das [Abkommen](abkommen.md).
+Andere Zeugen vergessen den Vorfall. Bei euch klappt das nicht, denn eure erwachte Aura wehrt sich. Weil ungelenkte Magie gefährlich ist, bekommt ihr einen Platz an der [Akademie Haghorst](haghorst.md) und zieht für drei Jahre auf den Campus. Das alte Leben ruht so lange, und wer dazugehört, bekommt nur die [Tarnung](haghorst.md#die-tarnung) zu hören. Warum der Staat die Geheimhaltung mitträgt, erklärt das [Abkommen](abkommen.md).
 
 ## Was ihr schon zu wissen glaubt
 
