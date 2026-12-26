@@ -29,7 +29,7 @@ Nach diesen Regeln ist jedes Wesen gebaut:
 4. **Eine Zutat kann dasselbe wie der Körperteil,** wenn sie überhaupt etwas Eigenes kann.
 5. **Nicht jede Zutat braucht einen Nutzen.** Aus Wolle werden Socken, ein Drachenherz ist einfach ein [Kern](kerne.md) voller Kraft.
 6. **Nimmt man einem Tier zu viel, kann es krank werden.**
-7. **Zu jeder Zutat steht dabei, wie man sie erntet.**
+7. **Zu jeder Zutat steht dabei, wie man sie erntet** und ob das Tier dafür sterben muss.
 8. **Der Zeitpunkt der Ernte folgt dem Leben des Tieres,** etwa wenn es Eier legt oder etwas nicht mehr braucht.
 9. **Das Wesen des Tieres bestimmt, wer es nimmt:** zahme die Farmen, scheue die Hüter, gefährliche die Jäger.
 
@@ -77,10 +77,10 @@ Unter dem Kinn sitzt die **Kehltasche**. Meist ist sie nur eine schlaffe Falte i
 
 #### Zutaten
 
-| Zutat | Wie man sie erntet | Was man daraus macht |
-| --- | --- | --- |
-| **Kehlhaut** | Einmal im Jahr nach dem Winter, wenn der Kammerling seinen großen Bau nicht mehr braucht. Einer hält ihn im Arm und krault ihm das Kinn, bis er die Tasche aufbläht. Dann löst man die alte Haut vom Rand her ab wie einen nassen Handschuh und trocknet sie im Dunkeln. | Als [Kern](kerne.md) steckt sie in allem, was innen größer ist als außen, von der Reisetasche bis zu den Grenzsteinen im [Faltviertel](faltviertel.md#die-grenzsteine). |
-| **Tasthaare** | Man kürzt sie alle paar Monate mit der Schere um die Hälfte. | **Spürstäbe**, die bei verborgenem Raum zittern. Die [Wacht](wacht.md) findet damit am Zoll geschmuggelte Falttaschen, und bei den Grenzsteinen prüft man, wo der Raum schrumpft. Einbrecher suchen damit Geheimfächer. |
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Kehlhaut** | nein | Einmal im Jahr nach dem Winter, wenn der Kammerling seinen großen Bau nicht mehr braucht. Einer hält ihn im Arm und krault ihm das Kinn, bis er die Tasche aufbläht. Dann löst man die alte Haut vom Rand her ab wie einen nassen Handschuh und trocknet sie im Dunkeln. | Als [Kern](kerne.md) steckt sie in allem, was innen größer ist als außen, von der Reisetasche bis zu den Grenzsteinen im [Faltviertel](faltviertel.md#die-grenzsteine). |
+| **Tasthaare** | nein | Man kürzt sie alle paar Monate mit der Schere um die Hälfte. | **Spürstäbe**, die bei verborgenem Raum zittern. Die [Wacht](wacht.md) findet damit am Zoll geschmuggelte Falttaschen, und bei den Grenzsteinen prüft man, wo der Raum schrumpft. Einbrecher suchen damit Geheimfächer. |
 
 Ob die Kehlhaut reif ist, verrät ihre Farbe: Blass ist zu früh, pflaumenfarben und schimmernd ist reif, fahl ist zu spät.
 
@@ -117,10 +117,10 @@ Er ist so groß wie ein Pony, träge und so zottelig, dass man seine Beine kaum 
 
 #### Zutaten
 
-| Zutat | Wie man sie erntet | Was man daraus macht |
-| --- | --- | --- |
-| **Wolle** | Im Spätherbst, wenn das Fell am hellsten glüht. Man schert in der Dämmerung, weil man dann sieht, welche Strähnen reif sind, und trägt dicke Handschuhe. Gute Farmen nehmen nur einen Teil und heizen danach den Stall. | **Ohne Rune** wärmt sie einen Winter lang: Decken, Socken, Handschuhe und Polster für Kranke und Neugeborene. **Mit Rune** wird sie zum [Kern](kerne.md) und hält Jahrzehnte: Öfen ohne Holz und Strom, warme Brotkörbe und Wege, auf denen kein Schnee liegen bleibt. |
-| **Ohrbüschel** | Nach dem Sommer mit der Schere, zwei Fingerbreit über dem Ohr. Man bewahrt sie in einer Blechdose auf, sonst wird es im ganzen Raum kühl. | Kühltaschen, Sommerhüte und Umschläge gegen Fieber |
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Wolle** | nein | Im Spätherbst, wenn das Fell am hellsten glüht. Man schert in der Dämmerung, weil man dann sieht, welche Strähnen reif sind, und trägt dicke Handschuhe. Gute Farmen nehmen nur einen Teil und heizen danach den Stall. | **Ohne Rune** wärmt sie einen Winter lang: Decken, Socken, Handschuhe und Polster für Kranke und Neugeborene. **Mit Rune** wird sie zum [Kern](kerne.md) und hält Jahrzehnte: Öfen ohne Holz und Strom, warme Brotkörbe und Wege, auf denen kein Schnee liegen bleibt. |
+| **Ohrbüschel** | nein | Nach dem Sommer mit der Schere, zwei Fingerbreit über dem Ohr. Man bewahrt sie in einer Blechdose auf, sonst wird es im ganzen Raum kühl. | Kühltaschen, Sommerhüte und Umschläge gegen Fieber |
 
 **Wer zu viel nimmt:** Der Glimmer braucht die Wolle selbst für den Winter. Wer alles schert, hat im Frühling matte Tiere. Wer die Ohrbüschel schon im Sommer nimmt, zwingt das Tier in den Schatten, und es geht mit zu wenig Wärme in den Winter.
 
@@ -156,10 +156,10 @@ Es ist so groß wie ein Huhn, rund und flauschig und hat keine Flügel. Wenn es 
 
 #### Zutaten
 
-| Zutat | Wie man sie erntet | Was man daraus macht |
-| --- | --- | --- |
-| **Daunen** | Im Spätsommer kurz vor dem Wechsel. Nachts, wenn das Huhn schlafend in der Luft hängt, zieht man es an der Schnur herunter und kämmt die lockeren Daunen aus. Den Sack bindet man fest, sonst fliegt er davon. | Als [Kern](kerne.md) machen sie Dinge leicht, etwa Koffer, Möbel und Rucksäcke. Zum Fliegen reicht das nicht, dafür braucht man die Federn eines Greifs. |
-| **Eier** | Im Frühling. Man klettert zum Nest oder rüttelt am Ast und fängt die Eier auf, die langsam herabsinken. In jedem Nest bleiben zwei liegen. | Aus den **Schalen** werden Kletterhelme, Fallschutz und Verpackungen für Zerbrechliches. Mit dem **Inneren** backt man Kuchen, die so locker werden, dass man sie festhalten muss. |
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Daunen** | nein | Im Spätsommer kurz vor dem Wechsel. Nachts, wenn das Huhn schlafend in der Luft hängt, zieht man es an der Schnur herunter und kämmt die lockeren Daunen aus. Den Sack bindet man fest, sonst fliegt er davon. | Als [Kern](kerne.md) machen sie Dinge leicht, etwa Koffer, Möbel und Rucksäcke. Zum Fliegen reicht das nicht, dafür braucht man die Federn eines Greifs. |
+| **Eier** | nein | Im Frühling. Man klettert zum Nest oder rüttelt am Ast und fängt die Eier auf, die langsam herabsinken. In jedem Nest bleiben zwei liegen. | Aus den **Schalen** werden Kletterhelme, Fallschutz und Verpackungen für Zerbrechliches. Mit dem **Inneren** backt man Kuchen, die so locker werden, dass man sie festhalten muss. |
 
 **Wer zu viel nimmt:** Ohne genug Daunen steigen die Tiere nicht mehr auf und sind leichte Beute. Ohne Eier gibt es im nächsten Jahr keine Küken.
 
@@ -229,11 +229,11 @@ Wer eine falsche Melodie summt oder zu lange braucht, sollte schnell laufen kön
 
 #### Zutaten vom Greif
 
-| Zutat | Wie man sie erntet | Was man daraus macht |
-| --- | --- | --- |
-| **Schwungfedern** | Man streicht den Flügel auf und zieht die Feder mit einem Ruck in Wuchsrichtung heraus, höchstens zwei je Flügel. | Als [Kern](kerne.md) lassen sie Dinge fliegen, vor allem Besen. Eine Feder reicht für einen Besen. Weil es im Jahr nur wenige gibt, ist ein guter Besen teuer. |
-| **Kopffedern** | Man wartet, bis der Greif beim Summen den Kopf senkt, und zupft eine einzige. | Brillen und Augenbinden, die trübe Augen heilen |
-| **Krallenabrieb** | Ein zweiter Hüter feilt die Krallenspitzen, solange der Greif frisst, und fängt den Staub in einem Tuch auf. | Meißel und Messer, die Stein und Metall wie Ton schneiden |
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Schwungfedern** | nein | Man streicht den Flügel auf und zieht die Feder mit einem Ruck in Wuchsrichtung heraus, höchstens zwei je Flügel. | Als [Kern](kerne.md) lassen sie Dinge fliegen, vor allem Besen. Eine Feder reicht für einen Besen. Weil es im Jahr nur wenige gibt, ist ein guter Besen teuer. |
+| **Kopffedern** | nein | Man wartet, bis der Greif beim Summen den Kopf senkt, und zupft eine einzige. | Brillen und Augenbinden, die trübe Augen heilen |
+| **Krallenabrieb** | nein | Ein zweiter Hüter feilt die Krallenspitzen, solange der Greif frisst, und fängt den Staub in einem Tuch auf. | Meißel und Messer, die Stein und Metall wie Ton schneiden |
 
 **Wer zu viel nimmt:** Fehlen mehr als zwei Schwungfedern je Flügel, kommt der Greif nicht mehr vom Boden hoch und verhungert.
 
@@ -263,12 +263,12 @@ Im Märchen kommt es nur zu Jungfrauen. Die Hüter sagen: Es kommt zu jedem, der
 
 #### Zutaten vom Einhorn
 
-| Zutat | Wie man sie erntet | Was man daraus macht |
-| --- | --- | --- |
-| **Schweifhaar** | Man kämmt den Schweif mit einem Holzkamm und behält, was darin hängen bleibt. | Mäntel, die im Wald kaum zu sehen sind |
-| **Horn** | Man streicht mit einer feinen Feile einige Male über die Spitze und fängt den Staub in einer Schale auf. | Becher, die Gift unschädlich machen, und Filter für Brunnen |
-| **Hufspäne** | Hebt das Einhorn von selbst den Fuß, schneidet man den Huf nach wie ein Hufschmied. | Sohlen, die keine Spuren hinterlassen |
-| **Tränen** | Man kann sie nicht ernten. Wer eine bekommt, hat Glück gehabt. | Sie schließen kleine Wunden. |
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Schweifhaar** | nein | Man kämmt den Schweif mit einem Holzkamm und behält, was darin hängen bleibt. | Mäntel, die im Wald kaum zu sehen sind |
+| **Horn** | nein | Man streicht mit einer feinen Feile einige Male über die Spitze und fängt den Staub in einer Schale auf. | Becher, die Gift unschädlich machen, und Filter für Brunnen |
+| **Hufspäne** | nein | Hebt das Einhorn von selbst den Fuß, schneidet man den Huf nach wie ein Hufschmied. | Sohlen, die keine Spuren hinterlassen |
+| **Tränen** | nein | Man kann sie nicht ernten. Wer eine bekommt, hat Glück gehabt. | Sie schließen kleine Wunden. |
 
 **Wer zu viel nimmt:** Wird das Horn zu kurz, verträgt das Einhorn seine giftige Nahrung nicht mehr und wird krank.
 
@@ -295,10 +295,10 @@ Er ist so groß wie ein gewöhnlicher Luchs und hat graues Fell, das in der Däm
 
 Beides gibt es nur vom toten Tier, deshalb ist er Sache der Jäger. Sie suchen ihn mittags, wenn er schläft, und schießen aus großer Entfernung. Gefährlich sind weniger die Krallen als der Wunsch, sich kurz hinzusetzen und die Augen zu schließen. Deshalb geht niemand allein.
 
-| Zutat | Wie man sie erntet | Was man daraus macht |
-| --- | --- | --- |
-| **Stirnknoten** | Man löst ihn noch in der ersten Stunde mit einem schmalen Messer heraus. Er kommt sofort in eine Dose voll Wachs, sonst schläft der Träger auf dem Heimweg ein. | Als [Kern](kerne.md) steckt er in Amuletten gegen Angst und in Lampen, bei deren Licht man einschläft. Aurapraxen beruhigen damit Patienten, und Alchemisten brauen daraus Schlafmittel. |
-| **Ohrpinsel** | Man schneidet sie mit einem Stück Haut ab und lässt sie an der Luft trocknen. | Anhänger, mit denen Heiler merken, wie es einem Patienten wirklich geht. Ob die [Wacht](wacht.md) sie bei Verhören tragen darf, ist umstritten. |
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Stirnknoten** | **ja** | Man löst ihn noch in der ersten Stunde mit einem schmalen Messer heraus. Er kommt sofort in eine Dose voll Wachs, sonst schläft der Träger auf dem Heimweg ein. | Als [Kern](kerne.md) steckt er in Amuletten gegen Angst und in Lampen, bei deren Licht man einschläft. Aurapraxen beruhigen damit Patienten, und Alchemisten brauen daraus Schlafmittel. |
+| **Ohrpinsel** | **ja** | Man schneidet sie mit einem Stück Haut ab und lässt sie an der Luft trocknen. | Anhänger, mit denen Heiler merken, wie es einem Patienten wirklich geht. Ob die [Wacht](wacht.md) sie bei Verhören tragen darf, ist umstritten. |
 
 #### Geschichten und Alltag
 
@@ -309,4 +309,4 @@ Beides gibt es nur vom toten Tier, deshalb ist er Sache der Jäger. Sie suchen i
 
 ### Der Drache
 
-Über Drachen weiß kaum jemand Genaues. Sie leben wild und sind sehr selten, und niemand kann sie halten. Nur Jäger wagen sich an sie heran. Ein Drachenherz kann eine Gruppe reich machen oder umbringen. Wie man Herz, Knochen und Schuppen gewinnt, wissen nur wenige, und die reden nicht darüber.
+Über Drachen weiß kaum jemand Genaues. Sie leben wild und sind sehr selten, und niemand kann sie halten. Nur Jäger wagen sich an sie heran. Ein Drachenherz kann eine Gruppe reich machen oder umbringen. Für Herz und Knochen muss der Drache sterben. Ob man anders an seine Schuppen kommt, ist nicht bekannt. Wie man das alles gewinnt, wissen nur wenige, und die reden nicht darüber.
