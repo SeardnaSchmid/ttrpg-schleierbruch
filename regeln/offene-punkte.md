@@ -6,6 +6,8 @@ Was in den Regeln noch fehlt, unsicher oder ungeprüft ist. Ist ein Punkt geklä
 - **Prüfen:** Die Regel steht, aber niemand hat sie durchgerechnet oder gespielt.
 - **Entscheiden:** Es gibt mehrere Wege, einer muss gewählt werden.
 
+Neue Zeilen beginnen unter „Worum es geht“ mit dem Datum, seit dem sie offen sind.
+
 Die Spalte „Empfehlung“ ist nur ein Vorschlag. Sie gilt erst, wenn sie in der passenden Regel steht.
 
 ## Kampf
@@ -35,4 +37,4 @@ Die Spalte „Empfehlung“ ist nur ein Vorschlag. Sie gilt erst, wenn sie in de
 
 | Punkt | Art | Worum es geht | Empfehlung |
 | --- | --- | --- | --- |
-| [Stärke der Kerne](zaubern.md#magie-binden) | Entscheiden | Wie stark ein Kern ist, hängt bisher nur daran, woher er kommt. Das ist zu grob, denn so sind alle Kerne gleicher Herkunft gleich gut. | Die Herkunft bestimmt nur, wie stark ein Kern höchstens sein kann. Wie stark er wirklich ist, hängt an seiner Qualität: Alter des Tieres, Zeitpunkt der Ernte und Menge. |
+| [Stärke der Kerne](zaubern.md#magie-binden) | Entscheiden | Seit 26.12.2026: Wie stark ein Kern ist, hängt bisher nur daran, woher er kommt. Das ist zu grob, denn so sind alle Kerne gleicher Herkunft gleich gut. | Die Herkunft bestimmt nur, wie stark ein Kern höchstens sein kann. Wie stark er wirklich ist, hängt an seiner Qualität: Alter des Tieres, Zeitpunkt der Ernte und Menge. |

@@ -16,6 +16,10 @@
 - [Das Geheimnis von AEGIS](aegis.md): woher die Einsatzkräfte wirklich kommen.
 - [Was die Akademie verschweigt](akademie.md): die späte Entdeckung, die Berichte an das Ministerium und der Kampf um die Zaunreiter.
 
+## Noch nicht entschieden
+
+- [Offene Fragen zur Welt](offene-fragen.md): was offen ist, seit wann, und was schon geklärt wurde.
+
 ## Gefahren
 
 - [Arkane Entgrenzung](entgrenzung.md): fünf Phasen des Kontrollverlusts und die Rettung.
