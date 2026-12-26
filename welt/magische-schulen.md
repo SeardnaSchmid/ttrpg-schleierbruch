@@ -1,0 +1,22 @@
+# Die magischen Schulen
+
+Wer in einer magischen Familie aufwächst, geht mit elf Jahren auf eine magische Schule und bleibt dort, bis er 18 ist. Sechs solcher Schulen gibt es, alle sind Internate. Danach gehen die meisten direkt in den Beruf, einige an die Universität. Wie viele Kinder das sind, steht unter [Magische Bevölkerung](bevoelkerung.md#schulen-und-akademie).
+
+## Die alte Schule im Chiemgau
+
+Die älteste und angesehenste der sechs liegt tief im Süden, in den Bergen des Chiemgaus. Sie nimmt auch die Kinder aus Österreich und der Schweiz auf.
+
+- **Wer dort ist:** vor allem Kinder der alten Zauberfamilien. Oft waren schon die Großeltern in derselben Schlafstube.
+- **Der Ton:** elitär, traditionsbewusst und sehr alpenländisch. Auf dem Gang mischen sich Bairisch, Tirolerisch und Schweizerdeutsch. Zu Festen trägt man Tracht.
+- **Der Blick auf [Haghorst](haghorst.md):** freundlich von oben herab. Drei Jahre Akademie, das kann ja nichts Rechtes sein.
+
+## Zwei Arten von Begabten
+
+| | Absolventen der Schulen | [Spätentdeckte](spaetentdeckte.md) |
+| --- | --- | --- |
+| **Können** | Magie von klein auf, Traditionen, Beziehungen | fangen mit Magie bei null an |
+| **Leben** | meist unter sich, in magischen Städten und Gemeinden | hatten schon Beruf, Freunde und Alltag draußen |
+| **Fehlt ihnen** | Smartphone, Steuererklärung, normale Nachbarn | Verwandte und Bekannte, die Türen öffnen |
+| **Bringen mit** | altes Wissen | mundane Technik und frische Ideen |
+
+**Technomantie** ist deshalb die jüngste Disziplin: Spätentdeckte haben sie erfunden. Die alten Familien halten sie für Spielerei, bis sie sie brauchen.

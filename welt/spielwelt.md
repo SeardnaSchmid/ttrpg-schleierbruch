@@ -6,13 +6,14 @@ Was alle am Tisch über die Welt wissen dürfen. Würfe und Zahlen stehen im [Re
 
 In unserer Gegenwart lebt eine verborgene magische Gesellschaft. Allein in Deutschland ist jeder tausendste Mensch begabt. Diese 84.000 Menschen haben eigene Schulen, Kliniken und Gerichte. Nur einige staatliche Stellen wissen davon, und ein Abkommen hält beide Seiten im Frieden.
 
-Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieht auf den Campus der Akademie Haghorst, versteckt in einem Sperrgebiet in der Uckermark, und studiert dort Magie. Ein verborgener Gang am Alexanderplatz verbindet beides. Zu Hause glauben alle an ein Stipendium für Kulturmanagement.
+Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieht auf den Campus der Akademie Haghorst, versteckt in einem Sperrgebiet in der Uckermark, und studiert dort Magie. Eine verborgene Halle am Alexanderplatz verbindet die Akademie mit Berlin. Zu Hause glauben alle an ein Stipendium für Kulturmanagement.
 
 ## Eure Figuren
 
 - [Die Spätentdeckten](spaetentdeckte.md): wer ihr seid und wie alles anfängt.
 - [Die Akademie Haghorst](haghorst.md): Lage, Campus, Wohnheim, Lehrkräfte und die Tarnung nach außen.
 - [Das Faltviertel](faltviertel.md): das verborgene Wohnviertel in Berlin.
+- [Die magischen Schulen](magische-schulen.md): wo die Kinder der alten Familien lernen.
 - [Das Studium](studium.md): Semester, Wahlfächer, Prüfungen und Abschlüsse.
 
 ## Magie

@@ -1,6 +1,6 @@
 # Die Akademie Haghorst
 
-Kinder aus magischen Familien besuchen eigene Schulen. Wer seine Begabung erst als Erwachsener entdeckt, studiert auf Haghorst, der Übergangsakademie für Spätentdeckte: drei Jahre Vollzeit bis zum Bachelor. Während des Semesters wohnt man auf dem Campus. Was man wann lernt, steht unter [Studium](studium.md). Wie viele hier studieren, steht unter [Magische Bevölkerung](bevoelkerung.md#schulen-und-akademie).
+Kinder aus magischen Familien besuchen [eigene Schulen](magische-schulen.md). Wer seine Begabung erst als Erwachsener entdeckt, studiert auf Haghorst, der einzigen Akademie für Spätentdeckte im deutschsprachigen Raum: drei Jahre Vollzeit bis zum Bachelor. Während des Semesters wohnt man auf dem Campus. Was man wann lernt, steht unter [Studium](studium.md). Wie viele hier studieren, steht unter [Magische Bevölkerung](bevoelkerung.md#schulen-und-akademie).
 
 ## Eine Woche
 
@@ -25,9 +25,17 @@ Der Zugang liegt im U-Bahnhof Alexanderplatz. Dort kreuzen sich mehrere Linien, 
 
 - **Was Uneingeweihte sehen:** eine gekachelte Wand. Eine Rune mit den Barteln vom [Trugwels](tierwesen.md#der-trugwels) hält dieses Trugbild.
 - **Was sie spüren:** Hier gibt es nichts, und hier wollen sie nicht hin. Sie gehen einfach weiter und achten auch nicht darauf, wer abbiegt. Das bewirkt eine zweite Rune mit dem Stirnknoten vom [Dämmerluchs](tierwesen.md#der-dämmerluchs). Beide wirken nur auf Menschen, deren Aura geschlossen ist.
-- **Was Begabte sehen:** einen offenen Gang nach rechts. An seinem Ende steht eine Tür.
-- **Die Tür:** Raumfalter haben zwei Türen so verschränkt, dass sie direkt aneinanderliegen. Mit dem nächsten Schritt steht man auf dem Gutshof in der Uckermark. Ein Kern vom [Kammerling](tierwesen.md#der-kammerling) hält sie offen. So kommt man nur dorthin, wo jemand eine solche Tür gebaut hat.
+- **Was Begabte sehen:** einen offenen Gang nach rechts. Er führt in die [Halle](#die-halle).
+- **Wer nicht begabt ist,** kommt nur hinein, wenn ihn ein Begabter an der Hand führt. Das gilt auch für Leute vom Staat.
 - **Wenn ein Kern nachlässt,** steht plötzlich ein verwirrter Pendler in einem Gang, den es nicht geben dürfte. Dann kommt die [Wacht](wacht.md).
+
+### Die Halle
+
+Hinter der Wand liegt ein zweiter Bahnhof, nur für Begabte. Statt Gleisen gibt es Türen. Pendler, Händler, Wacht und Wildwacht laufen hier durcheinander.
+
+- **Wohin die Türen führen:** nach Haghorst, ins [Faltviertel](faltviertel.md), in andere magische Städte und Gemeinden und in einige Reviere.
+- **Wie sie funktionieren:** Raumfalter haben je zwei Türen so verschränkt, dass sie direkt aneinanderliegen. Mit dem nächsten Schritt steht man am Ziel, etwa auf dem Gutshof in der Uckermark. Ein Kern vom [Kammerling](tierwesen.md#der-kammerling) hält jede Tür offen.
+- **Grenzen:** Man kommt nur dorthin, wo jemand eine solche Tür gebaut hat. Bau und Wartung sind teuer, deshalb gibt es nur wenige.
 
 ## Auf dem Campus
 

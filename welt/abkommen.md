@@ -38,7 +38,7 @@ Umgekehrt kann die magische Seite keine dauerhafte Herrschaft über Millionen Me
 
 ### Haghorst als Kompromiss
 
-Beide Seiten brauchen die Spätentdeckten. Für die magische Gesellschaft sind sie ohne Ausbildung eine Gefahr, danach ein Gewinn. Für den Staat sind sie Menschen, die beide Welten verstehen. Deshalb tragen beide die Akademie gemeinsam, und beide werben dort um die Studierenden.
+Beide Seiten brauchen die Spätentdeckten. Für die magische Gesellschaft sind sie ohne Ausbildung eine Gefahr, danach ein Gewinn. Für den Staat sind sie Menschen, die beide Welten verstehen. Deshalb tragen beide die Akademie gemeinsam, und beide werben dort um die Studierenden. Eines ärgert den Staat: Er zahlt mit, aber durch den [Zugang in Berlin](haghorst.md#der-weg-nach-berlin) kommen seine Leute nur an der Hand eines Begabten.
 
 Der Staat kennt alle, die auf Haghorst studieren. Wer in einer magischen Familie geboren wird, taucht in seinen Akten nicht auf.
 
