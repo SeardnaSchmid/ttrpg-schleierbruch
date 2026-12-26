@@ -19,6 +19,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Strudelwels](#der-strudelwels)** | riesiger Wels, der seine Beute in einen Strudel zieht | in tiefen Flüssen und Seen | Barteln | Jäger |
 | **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Pfotenhaar | Jäger |
 | **[Lockfuchs](#der-lockfuchs)** | ruft seine Beute mit vertrauter Stimme | auf Heiden und Wiesen | Stimmbänder | Jäger |
+| **[Diebshäher](#der-diebshäher)** | sieht, wer hier was versteckt hat | in Laubwäldern | blaue Flügelfeder | Hüter |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -498,6 +499,19 @@ Er ist sandfarben, hochbeinig und hat auffallend große Ohren. Beim Rufen bewegt
 
 - **Uneingeweihte** hören nachts auf der Heide ein Kind weinen und finden niemanden.
 - **Begabte** Hirten vereinbaren ein geheimes Wort. Wer ruft und es nicht kennt, bekommt keine Antwort.
+
+### Der Diebshäher
+
+Ein bunter Rabenvogel, der mit [Chronomantie](../regeln/fertigkeiten.md#chronomantie) sieht, was an einem Ort geschehen ist.
+
+- **Lebensweise:** Er frisst Nüsse und Eicheln, am liebsten fremde. Mit den blauen Flügelfedern streift er den Boden und sieht, wer dort etwas vergraben hat.
+- **Nachbarn:** Sein Kreischen verrät jeden Dämmerluchs. Kammerlinge vertreibt er vom Eingang ihrer Vorräte.
+- **Uneingeweihte** nennen Elstern diebisch und meinen den Falschen.
+- **Begabte** verstecken Geschenke nie im Garten.
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Blaue Feder** | nein | Man lockt ihn im Sommer vor der Mauser mit Nüssen und zieht eine je Flügel. Fehlen alle, findet er im Winter nichts. | Ermittler der [Wacht](wacht.md) sehen damit die letzte Stunde eines Ortes. |
 
 ### Der Drache
 
