@@ -15,7 +15,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Regenunke](#die-regenunke)** | daumengroß, ruft einen Tag vor dem Unwetter | in Tümpeln und Bächen | Laich | Fischer und Bauern |
 | **[Britzel](#der-britzel)** | mausgroßer Kabelnager, der Strom im Schwanz sammelt | in Hauswänden und Kellern | Schwanzquaste | Farmen |
 | **[Gratbock](#der-gratbock)** | Steinbock, an dessen Bart jede Magie abprallt | auf Felsgraten im Hochgebirge | Barthaar | Hüter |
-| **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten und alten Stollen | Haut | Jäger |
+| **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten, Stollen, Kellern und Tunneln | Haut | Jäger |
 | **[Strudelwels](#der-strudelwels)** | riesiger Wels, der seine Beute in einen Strudel zieht | in tiefen Flüssen und Seen | Barteln | Jäger |
 | **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Pfotenhaar | Jäger |
 | **[Lockfuchs](#der-lockfuchs)** | ruft seine Beute mit vertrauter Stimme | auf Heiden und Wiesen | Stimmbänder | Jäger |
@@ -393,8 +393,9 @@ Sie ist so lang wie ein Arm, dünn und mattschwarz. Wo Augen sein müssten, lieg
 
 #### Lebensweise
 
+- **Fundorte:** Auf dem Land lebt sie in Tierbauten und alten Stollen. In der Stadt findet man sie in Kellern, U-Bahn-Tunneln, Leitungsschächten, der Kanalisation, alten Luftschutzbunkern und den Hohlräumen von Abbruchhäusern. Am liebsten zieht sie dort ein, wo Kammerlinge oder Britzel wohnen.
 - **Jagd:** Tierwesen spüren einander an der Aura, die Stollenotter spürt keiner. Sie gräbt nie selbst, denn das würde ein Kammerling mit seinen Tasthaaren merken. Sie kriecht durch fremde Gänge und wartet neben den Vorräten.
-- **Nahrung:** Mäuse, Kröten und junge Kammerlinge. Eine Mahlzeit reicht für Wochen.
+- **Nahrung:** Mäuse, Kröten, Britzel und junge Kammerlinge. Eine Mahlzeit reicht für Wochen.
 - **Winter:** Sie überwintert im Bau ihrer Beute und verlässt ihn, bevor er im Frühling schrumpft.
 
 | Teil | Disziplin | Was er kann | Was es der Stollenotter nützt |
