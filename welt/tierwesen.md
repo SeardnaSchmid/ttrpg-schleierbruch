@@ -19,7 +19,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Trugwels](#der-trugwels)** | riesiger Wels, über dem tiefes Wasser flach aussieht | in Flüssen, Seen, Kanälen und Hafenbecken | Fische, Enten, junge Seerinder | Barteln | Jäger |
 | **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Britzel, Tauben, Ratten | Pfotenhaar | Jäger |
 | **[Lockvogel](#der-lockvogel)** | grauer Vogel, der seine Beute mit vertrauter Stimme ruft | auf Heiden, in Parks und auf Friedhöfen | kleine Vögel, Mäuse, große Insekten | Stimmbänder | Jäger |
-| **[Diebshäher](#der-diebshäher)** | sieht, wer hier was versteckt hat | in Laubwäldern | Nüsse und Eicheln, am liebsten fremde | blaue Flügelfeder | Hüter |
+| **[Spitzel](#der-spitzel)** | sieht, wer hier was versteckt hat | in Laubwäldern, Parks und auf Friedhöfen | Nüsse und Eicheln, am liebsten fremde | blaue Flügelfeder | Hüter |
 | **[Murmler](#der-murmler)** | erschrickt immer mit der ganzen Kolonie | auf Bergwiesen | Kräuter | Nackenhaar | Hüter |
 | **[Seerind](#das-seerind)** | grast am Seegrund und atmet unter Wasser | in klaren Seen und an ihren Ufern | Wasserpflanzen | Milch | Farmen |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | unbekannt | Herz, Knochen und Schuppen | Jäger |
@@ -511,18 +511,18 @@ Er ist so groß wie eine Amsel, grau und unscheinbar, mit einem kleinen Hakensch
 - **Uneingeweihte** hören nachts im Park ein Kind weinen und finden niemanden. Das Wort „Lockvogel“ benutzen sie, ohne zu wissen, woher es kommt.
 - **Begabte** Familien vereinbaren ein geheimes Wort. Wer ruft und es nicht kennt, bekommt keine Antwort.
 
-### Der Diebshäher
+### Der Spitzel
 
 Ein bunter Rabenvogel, der mit [Chronomantie](../regeln/fertigkeiten.md#chronomantie) sieht, was an einem Ort geschehen ist.
 
 - **Lebensweise:** Er frisst Nüsse und Eicheln, am liebsten fremde. Mit den blauen Flügelfedern streift er den Boden und sieht, wer dort etwas vergraben hat.
 - **Nachbarn:** Sein Kreischen verrät jeden Dämmerluchs. Kammerlinge vertreibt er vom Eingang ihrer Vorräte.
-- **Uneingeweihte** nennen Elstern diebisch und meinen den Falschen.
+- **Uneingeweihte** nennen Elstern diebisch und meinen den Falschen. Auch das Wort „Spitzel“ kommt von ihm, aber das weiß keiner mehr.
 - **Begabte** verstecken Geschenke nie im Garten.
 
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
 | --- | --- | --- | --- |
-| **Blaue Feder** | nein | Man lockt ihn im Sommer vor der Mauser mit Nüssen und zieht eine je Flügel. Fehlen alle, findet er im Winter nichts. | Ermittler der [Wacht](wacht.md) sehen damit die letzte Stunde eines Ortes. |
+| **Blaue Feder** | nein | Man lockt ihn im Sommer vor der Mauser mit Nüssen und zieht eine je Flügel. Fehlen alle, findet er im Winter nichts. | Als [Kern](kerne.md) steckt sie in Lupen der [Wacht](wacht.md). Sie zeigen, wer in der letzten Stunde an einem Ort etwas versteckt hat. |
 
 ### Der Murmler
 
