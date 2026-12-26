@@ -27,6 +27,7 @@ Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieh
 - [Der Glimmer](glimmer.md): speichert den Sommer im Fell.
 - [Das Wolkenhuhn](wolkenhuhn.md): entkommt Gefahren nach oben.
 - [Der Dämmerluchs](daemmerluchs.md): macht seine Beute müde.
+- [Der Greif](greif.md): fliegt mit Telekinese, dazu der jährliche Trieb der Hüter.
 
 ## Gesellschaft
 

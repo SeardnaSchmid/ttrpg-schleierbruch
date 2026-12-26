@@ -7,7 +7,7 @@ Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. 
 | **[Kammerling](kammerling.md)** | [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) | in Erdhöhlen und auf Farmen | baut sich ein sicheres Versteck mit viel Platz | Haut der Kehltasche |
 | **[Glimmer](glimmer.md)** | [Thermik](../regeln/fertigkeiten.md#thermik) | auf Farmen und sonnigen Hängen | speichert Wärme für den Winterschlaf | Wolle |
 | **[Wolkenhuhn](wolkenhuhn.md)** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | auf Wiesen und Farmen | steigt bei Gefahr nach oben | Daunen |
-| **Greif** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | in den Revieren der Hüter | trägt seinen schweren Körper bei der Jagd in die Luft | Federn |
+| **[Greif](greif.md)** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | in den Revieren der Hüter | trägt seinen schweren Körper bei der Jagd in die Luft | Federn |
 | **Einhorn** | [Bannkunst](../regeln/fertigkeiten.md#bannkunst) | in den Revieren der Hüter | hebt die Magie von Raubtieren auf | Haar und etwas Horn |
 | **[Dämmerluchs](daemmerluchs.md)** | [Telepathie](../regeln/fertigkeiten.md#telepathie) | in dichten Wäldern | macht seine Beute müde | Knoten unter der Stirn |
 | **Drache** | unbekannt | wild und sehr selten | weiß niemand genau | Herz, Knochen und Schuppen |
