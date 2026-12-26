@@ -10,8 +10,10 @@ Was in Welt und Abenteuern noch nicht entschieden ist. Offenes aus den Regeln st
 
 | Seit | Frage | Ideen bisher |
 | --- | --- | --- |
-| 26.12.2026 | Ist ein [Entgleister](entgrenzung.md) von der anderen Seite besessen? | Er ist ein Mensch, der nur die Kontrolle verloren hat. |
-| 26.12.2026 | Wie wird der erste Tag auf [Haghorst](../welt/haghorst.md) ein Wow-Moment? | Ein alter Bus fährt durch das graue Sperrgebiet, und am Tor lüftet sich der Schleier. Das Flair stimmt noch nicht. |
+| 26.12.2026 | Wie wird der erste Tag auf [Haghorst](../welt/haghorst.md) ein Wow-Moment? | Ein alter Bus fährt durch das graue Sperrgebiet, und am Tor lüftet sich der Schleier. Oder in der Wand am Alexanderplatz ist plötzlich ein Gang. Dahinter liegen der laute Bahnhof voller Türen und dann ein stiller Abend am See. Das Flair stimmt noch nicht. |
+| 26.12.2026 | Wie sieht [Haghorst](../welt/haghorst.md) aus? | Zusammengewürfelt statt prächtig: eine haushohe Hecke, umgebaute Kasernen, Brücken zwischen den Dächern. |
+| 26.12.2026 | Wie geht es nach dem [Vorfall](abenteuer/bahnhofshalle.md#6-verdacht-auf-begabung) weiter? | Noch am selben Abend nach Haghorst, oder erst nach Hause und Tage später anreisen. Eine Lehrkraft könnte die Gruppe für die Akademie gewinnen. |
+| 26.12.2026 | Wie heißt das Institut für magische Krankheiten, und wo liegt es? | Nach außen klingt alles nach Vorsorge, etwa „Schutzaufenthalt“. |
 | 26.12.2026 | Bleiben [Murmler](../welt/tierwesen.md#der-murmler) und [Seerind](../welt/tierwesen.md#das-seerind) so? | Beide sind noch nicht durchgesprochen. |
 | 26.12.2026 | Welche [Zutaten](../welt/tierwesen.md) wirken noch von allein, obwohl sie nur Treibstoff sind? | Seerindmilch, Unkenlaich und Einhorntränen. Aus der Milch müsste ein Alchemist erst einen Trank brauen. |
 | 26.12.2026 | Kann Auramagie Zutaten als Treibstoff nutzen? | Bisher kann ein [Kern](schleier.md#was-ein-kern-wirklich-ist) keinen Menschen versorgen. |
@@ -32,4 +34,6 @@ Was in Welt und Abenteuern noch nicht entschieden ist. Offenes aus den Regeln st
 | 26.12.2026 | Woher kommen die Tierwesen? | von gewöhnlichen Tieren an Orten mit [dünnem Schleier](schleier.md#woher-die-tierwesen-kommen) |
 | 26.12.2026 | Warum bemerkt sie kaum jemand, und wie häufig sind sie? | siehe [Tierwesen](../welt/tierwesen.md#warum-kaum-jemand-sie-bemerkt); den Rest erledigt die [Wildwacht](../welt/wacht.md#die-wildwacht) |
 | 26.12.2026 | Was kann eine Zutat? | Sie ist nur [Treibstoff](../welt/kerne.md#das-handwerk), die Rune bestimmt die Wirkung. |
+| 26.12.2026 | Ist ein [Entgleister](entgrenzung.md#wie-ein-entgleister-ist) von der anderen Seite besessen? | Nein, er ist ein Mensch, der die Kontrolle verloren hat. Ab Phase 3 ist er nicht mehr zu retten. |
+| 26.12.2026 | Warum kommt niemand aus der Halle hinaus? | Der Entgleiste ist [Raumfalter](abenteuer/bahnhofshalle.md#was-er-kann) und hat die Ausgänge miteinander verbunden. |
 | 26.12.2026 | Wie erwachen die Figuren? | beim [Vorfall in der Bahnhofshalle](abenteuer/bahnhofshalle.md) |

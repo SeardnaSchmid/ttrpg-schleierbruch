@@ -22,4 +22,4 @@
 
 ## Gefahren
 
-- [Arkane Entgrenzung](entgrenzung.md): fünf Phasen des Kontrollverlusts und die Rettung.
+- [Arkane Entgrenzung](entgrenzung.md): fünf Phasen, und ab wann es keinen Weg zurück gibt.
