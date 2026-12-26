@@ -4,9 +4,18 @@ Die Wacht ist die Polizei der Begabten. Sie kümmert sich um den Alltag, für H�
 
 ## Was sie tut
 
-- **Streife:** Sie kommt, wenn sich Nachbarn im [Faltviertel](faltviertel.md) streiten, ein magisches Tier entlaufen ist oder jemand vor Uneingeweihten gezaubert hat.
+- **Streife:** Sie kommt, wenn sich Nachbarn im [Faltviertel](faltviertel.md) streiten oder jemand vor Uneingeweihten gezaubert hat.
 - **Geheimhaltung:** Sie spricht mit Zeugen und findet eine glaubwürdige Erklärung. Erinnerungen darf sie nicht nach Belieben ändern, das regelt das [Abkommen](abkommen.md).
 - **Ermittlung:** Ihre Ermittler übernehmen gefährliche Straftaten.
+
+## Die Wildwacht
+
+Macht ein [Tierwesen](tierwesen.md) Ärger, kommt die Wildwacht. Diese Abteilung der Wacht ist Kammerjäger und Tierrettung in einem.
+
+- **Einfangen:** Sie fängt das Tier lebend und steckt es in eine Falttasche, die innen so groß ist wie ein Stall.
+- **Aussiedeln:** Sie bringt es in ein Revier, wo es niemanden stört. Dort kümmern sich [Hüter](kerne.md#woher-die-kerne-kommen) darum.
+- **Vertuschen:** Wer etwas gesehen hat, bekommt eine harmlose Erklärung, etwa einen Kurzschluss oder einen entlaufenen Hund.
+- **Aushilfen:** Weil Leute fehlen, nimmt sie gern Studierende der [Übergangsakademie](uebergangsakademie.md) mit.
 
 ## Wie man sie erlebt
 

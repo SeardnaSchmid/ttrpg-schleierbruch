@@ -62,6 +62,18 @@ Viele Tierwesen werfen regelmäßig etwas ab, so wie ein Baum im Herbst seine Bl
 
 Einen guten Betrieb erkennt man deshalb an alten Tieren.
 
+## Warum kaum jemand sie bemerkt
+
+Menschen haben jahrhundertelang alles gejagt, was ihnen seltsam vorkam. In ihrer Nähe überlebten vor allem Tiere, die nicht auffielen. Ein Britzel ist für die meisten einfach eine struppige Maus.
+
+Scheu sind trotzdem nicht alle:
+
+- **Fluchttiere** wie das Einhorn verschwinden, bevor man sie sieht.
+- **Raubtiere** wie der Greif oder der Trugwels fliehen nicht. Sie leben abgelegen oder lauern gut versteckt.
+- **Stadttiere** wie der Schlossmarder haben sich an Menschen gewöhnt und werden manchmal frech.
+
+Den Rest erklären sich die Leute selbst: Fällt der Strom aus, sind es die alten Leitungen. Reicht das nicht mehr, kommt die [Wildwacht](wacht.md#die-wildwacht).
+
 ## Die Tierwesen im Einzelnen
 
 ### Der Kammerling
