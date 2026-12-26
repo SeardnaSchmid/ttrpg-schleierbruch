@@ -55,11 +55,12 @@ Die Regeln der Runenschmiede stimmen. Ihnen fehlt nur der Grund:
 | Federn fliegen, Horn schützt, Wolle wärmt, ein Herz setzt nie aus. | Das Stück Seele erinnert sich, wofür das Tier diesen Teil gebraucht hat. |
 | Ein Stab gewöhnt sich an seinen Besitzer. | Zwei Seelen lernen, miteinander auszukommen. |
 | Ein Kern hält nur eine bestimmte Zeit. | Das Stück Seele kehrt langsam auf die andere Seite zurück. |
-| Nach zu vielen Ernten droht der Erntewahn. | Es ist keine Krankheit. Aus dem Tier wird ein [Ungeheuer](#woher-die-ungeheuer-kommen). |
+| Von selbst verlorene Federn taugen kaum als Kern. | Das Tier zieht seine Seele vorher zurück, wie ein Baum im Herbst die Kraft aus den Blättern. |
+| Nach zu vielen Ernten droht die Hohlsucht. | Es ist keine Krankheit. Aus dem Tier wird ein [Ungeheuer](#woher-die-ungeheuer-kommen). |
 
 ## Woher die Ungeheuer kommen
 
-Offiziell gibt es nur eine Seuche, den [Erntewahn](../welt/kerne.md#der-erntewahn). Einen Erreger wird aber niemand finden, denn es ist keine Krankheit:
+Nimmt man einem Tier zu oft etwas, wächst seine Seele nicht schnell genug nach. Meist wird es davon nur matt. In seltenen Fällen kommt es zur [Hohlsucht](../welt/kerne.md#was-die-ernte-mit-den-tieren-macht). Sie gilt als Krankheit, doch das alte Wort „Wechselbalg“ trifft es genau:
 
 | Phase | Was alle sehen | Was wirklich geschieht |
 | --- | --- | --- |
@@ -67,7 +68,7 @@ Offiziell gibt es nur eine Seuche, den [Erntewahn](../welt/kerne.md#der-erntewah
 | 2 | Es ist plötzlich wieder fit. | Etwas von der anderen Seite ist eingezogen. |
 | 3 | Es greift alles an, und die Nachbartiere kränkeln. | Das Ungeheuer zeigt sich. Was von drüben kommt, greift auf Tiere über, deren Aura auch schon dünn ist. |
 
-Die Seuchenverordnung wirkt trotzdem. Wer rechtzeitig schlachtet, verhindert, dass ein Ungeheuer entsteht. Alle Beteiligten handeln vernünftig und bekämpfen nur das Falsche.
+Die Verordnung wirkt trotzdem, deshalb bleibt die Hohlsucht eine Randerscheinung. Wer rechtzeitig schlachtet, verhindert, dass ein Ungeheuer entsteht. Alle Beteiligten handeln vernünftig und bekämpfen nur das Falsche.
 
 - **Auf den Farmen** entstehen die meisten Ungeheuer, weil dort am häufigsten geerntet wird.
 - **In den Revieren** sind sie selten, laufen aber frei herum.
@@ -80,5 +81,5 @@ Verrate nichts davon direkt, die Gruppe soll es sich selbst zusammensetzen. Mög
 - Ein neuer Farmer erzählt stolz, dass sein krankes Tier endlich wieder frisst.
 - Eine alte Hüterin sagt, in ihrer Familie habe es schon immer nur einen Trieb im Jahr gegeben, sonst komme „der Fremde“.
 - Eine Farm am Stadtrand hat einen Ausbruch nicht gemeldet, um ihre Herde zu retten.
-- Der Erntewahn trifft nie Tiere, die noch nie beerntet wurden, auch wenn sie daneben stehen.
+- Die Hohlsucht trifft nie Tiere, die noch nie beerntet wurden, auch wenn sie daneben stehen.
 - In einem alten Untersuchungsbericht ist die Stelle geschwärzt, an der der Erreger stehen müsste.

@@ -12,7 +12,7 @@ In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen T
 - **Herz für alles, was viel Kraft braucht und nie aussetzen darf.**
 - **Ein Zauberstab gewöhnt sich an seinen Besitzer,** wie ein Schuh, den man einläuft. Ein fremder Stab bockt am Anfang.
 
-Eine erfahrene Schmiedin hört am Klang, wie lange ein Kern noch hält, und tauscht ihn rechtzeitig aus.
+Eine erfahrene Schmiedin hört am Klang, wie lange ein Kern noch hält, und tauscht ihn rechtzeitig aus. Denn jeder Kern ist irgendwann leer wie eine Batterie. Deshalb braucht die magische Welt ständig neue.
 
 Nur **warum** das alles so ist, weiß niemand sicher. Auch Stahl wurde geschmiedet, lange bevor jemand seine Chemie verstand. An den Akademien streiten mehrere Theorien, und die meisten Werkstätten zucken mit den Schultern: Es funktioniert.
 
@@ -32,24 +32,11 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 
 Viele Hüter verachten die Farmen, weil dort zu oft geerntet wird. Die Farmen halten dagegen, dass sich ohne sie kaum jemand einen Kern leisten könnte.
 
-## Der Erntewahn
+## Was die Ernte mit den Tieren macht
 
-Jede Ernte schwächt das Tier ein wenig. Nach zu vielen kann es an einer gefürchteten Seuche erkranken. Ihr Verlauf ist gut bekannt:
+Verliert ein Greif von selbst eine Feder, taugt sie kaum als Kern. Wertvoll ist nur, was man dem Tier nimmt, solange es noch voller Kraft steckt. Mit genug Ruhe erholt sich das Tier davon. Nimmt man zu oft, wird es matt, und Federn und Wolle wachsen dünner nach.
 
-1. **Schwach:** Das Tier frisst schlecht und schläft viel.
-2. **Plötzlich fit:** Es frisst wieder und wirkt gesünder als zuvor.
-3. **Rasend:** Wenige Tage später greift es alles an, was sich bewegt. Kurz darauf kränkeln auch die Tiere neben ihm.
-
-Ganze Farmen sind so schon untergegangen. Deshalb gibt es eine **Seuchenverordnung:**
-
-- Nach einer festen Zahl von Ernten wird ein Farmtier geschlachtet, bevor die Seuche ausbrechen kann.
-- Erholt sich ein geschwächtes Tier plötzlich, wird es sofort getötet.
-- Bricht die Seuche trotzdem aus, wird die ganze Herde getötet.
-- Kontrolleure prüfen die Farmen regelmäßig.
-
-In den Revieren ist der Erntewahn selten, denn dort gibt es nur einen Trieb im Jahr. Bricht er doch aus, läuft das Tier frei herum, und die Hüter rufen Jäger zu Hilfe.
-
-Den Erreger sucht die Forschung bis heute.
+**Hohlsucht:** Ganz selten erkrankt ein ausgezehrtes Tier. Es wirkt erst wie leer, ist dann plötzlich wieder munter und greift wenige Tage später alles an. Im Volksmund heißt es, das Tier sei zum **Wechselbalg** geworden. Eine Verordnung begrenzt deshalb die Zahl der Ernten, und erkrankte Bestände werden getötet. Alle paar Jahre steht so ein Fall in der Zeitung, dann ist er wieder vergessen.
 
 ## Im Laden
 

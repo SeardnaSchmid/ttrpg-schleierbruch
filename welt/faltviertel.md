@@ -8,6 +8,12 @@ Von außen sieht man eine schmale Hofeinfahrt zwischen einem Spätkauf und einem
 
 Die Einfahrt ist Tag und Nacht offen. Zwischen Vorlesung und U-Bahn liegen drei Minuten, und deshalb trifft hier ständig die magische auf die mundane Welt.
 
+## Die Grenzsteine
+
+Was das Viertel offen hält, steht an seinem Rand: Hunderte Grenzsteine, jeder mit Rune und [Kern](kerne.md). Jeder hält nur ein kleines Stück Raum, zusammen halten sie das ganze Viertel. Es ist über Generationen gewachsen, Stein für Stein, und so groß wie ein paar Häuserblocks.
+
+Auch diese Kerne werden leer. Alle Bewohner zahlen deshalb eine Abgabe für neue. Lässt ein Stein nach, stürzt nichts ein, aber der Raum schrumpft dort: Eine Gasse ist plötzlich drei Schritte kürzer, oder eine Tür geht nicht mehr ganz auf.
+
 ## Was man hier sieht
 
 - **Die Hauptstraße:** Runenschmiede, Alchemisten und eine Bäckerei, deren Brötchen sich selbst warm halten. Auf den Gehwegen drängen sich Handwerker, Beamte und Studierende.
