@@ -36,4 +36,5 @@ Was in Welt und Abenteuern noch nicht entschieden ist. Offenes aus den Regeln st
 | 26.12.2026 | Was kann eine Zutat? | Sie ist nur [Treibstoff](../welt/kerne.md#das-handwerk), die Rune bestimmt die Wirkung. |
 | 26.12.2026 | Ist ein [Entgleister](entgrenzung.md#wie-ein-entgleister-ist) von der anderen Seite besessen? | Nein, er ist ein Mensch, der die Kontrolle verloren hat. Ab Phase 3 ist er nicht mehr zu retten. |
 | 26.12.2026 | Warum kommt niemand aus der Halle hinaus? | Der Entgleiste ist [Raumfalter](abenteuer/bahnhofshalle.md#was-er-kann) und hat die Ausgänge miteinander verbunden. |
+| 26.12.2026 | Warum entgleist jemand? | Seine Aura reißt, meist durch Überlastung und [Doping](entgrenzung.md#magisches-doping). |
 | 26.12.2026 | Wie erwachen die Figuren? | beim [Vorfall in der Bahnhofshalle](abenteuer/bahnhofshalle.md) |

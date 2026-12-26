@@ -4,7 +4,14 @@ Wer die Kontrolle ganz verliert, heißt im Alltag „Entgleister“. Das ist ab 
 
 ## Ursachen
 
-Wer zu viel Magie durch den eigenen Körper leitet, kann die Kontrolle über den Fluss verlieren. Auch beschädigte Artefakte, misslungene Experimente und verbotene Magie können diesen Zustand auslösen.
+Muss eine Aura zu viel auf einmal tragen, wird sie überreizt und bekommt Risse. Dann strömt die Kraft von der [anderen Seite](schleier.md#der-druckausgleich) ungehindert herein. Meist kommt das von jahrelanger Überlastung und [Doping](#magisches-doping). Auch beschädigte Artefakte, misslungene Experimente und verbotene Magie können diesen Zustand auslösen.
+
+### Magisches Doping
+
+Manche Begabte trinken einen alchemistischen Aufputschtrank, um mehr zu schaffen. Er liefert keine Kraft, sondern reißt die Aura weiter auf, sodass mehr hindurchströmt.
+
+- **Abhängig:** Ohne den Trank fühlt sich die Aura taub an, als wäre man kein Magier mehr. Also nimmt man mehr.
+- **Gefährlich:** Jede Dosis macht die Aura dünner. Irgendwann reißt sie.
 
 ## Phasen
 
@@ -18,7 +25,7 @@ Wer zu viel Magie durch den eigenen Körper leitet, kann die Kontrolle über den
 
 ## Wie ein Entgleister ist
 
-Er hat viel zu viel Macht und steht unter viel zu viel Druck. Sein Kopf hält das nicht aus: Er sieht überall Gefahr und glaubt, dass er sich verteidigt. Dabei zerstört er alles um sich herum. Besessen ist er nicht, er bleibt ein Mensch.
+Er hat viel zu viel Macht und steht unter viel zu viel Druck. Sein Kopf hält das nicht aus, und er rutscht in eine **Magierpsychose:** Er weiß nicht mehr, was echt ist, sieht überall Gefahr und glaubt, dass er sich verteidigt. Dabei zerstört er alles um sich herum. Besessen ist er nicht, er bleibt ein Mensch.
 
 - **Was er zaubert,** folgt den [Disziplinen](../regeln/fertigkeiten.md#magische-fertigkeiten) und den [festen Grenzen](../regeln/core-rules.md#feste-grenzen). Am stärksten ist, was er vorher schon konnte.
 - **Sein Körper** verändert sich oft durch Vitalurgie. Was wächst, passt zu seiner Angst, etwa Schuppen, ein dritter Arm oder Augen am ganzen Körper.

@@ -38,3 +38,4 @@ Die Spalte „Empfehlung“ ist nur ein Vorschlag. Sie gilt erst, wenn sie in de
 | Punkt | Art | Worum es geht | Empfehlung |
 | --- | --- | --- | --- |
 | [Stärke der Kerne](zaubern.md#magie-binden) | Entscheiden | Seit 26.12.2026: Wie stark ein Kern ist, hängt bisher nur daran, woher er kommt. Das ist zu grob, denn so sind alle Kerne gleicher Herkunft gleich gut. | Die Herkunft bestimmt nur, wie stark ein Kern höchstens sein kann. Wie stark er wirklich ist, hängt an seiner Qualität: Alter des Tieres, Zeitpunkt der Ernte und Menge. |
+| Aufputschtrank | Fehlt | Seit 26.12.2026: Dürfen auch Figuren sich magisch dopen, und was bringt und kostet das? | Mehr Magieströme für eine Szene, dafür steigt danach die Entgrenzung um eine Phase. |

@@ -10,10 +10,16 @@ Der erste Abend für die [Spätentdeckten](../../welt/spaetentdeckte.md). Die Gr
 
 | Wer | Will | Weiß | Sagt auf keinen Fall |
 | --- | --- | --- | --- |
-| **Der Entgleiste,** ein Raumfalter | dass die Angriffe aufhören | Alle sind hinter ihm her. Das stimmt nicht, aber er ist sich sicher. | dass er Angst hat |
+| **Der Entgleiste,** Raumfalter und Vitalurg | dass die Angriffe aufhören | Alle sind hinter ihm her. Das stimmt nicht, aber er ist sich sicher. | dass er sich seit Jahren dopt |
 | **Der Mann im schwarzen Mantel** von der [Wacht](../../welt/wacht.md) | ihn aufhalten, bis Hilfe kommt | Er ist zu schwach dafür. | was hier wirklich geschieht |
 | **AEGIS** | ihn ausschalten, bevor noch mehr Menschen sterben | Für ihn gibt es keinen Weg zurück. | dass sie ihn töten werden |
 | **Die Menschen in der Halle** | hinaus | Die Türen führen nicht mehr hinaus. | – |
+
+## Wie es so weit kam
+
+Er ist ein gewöhnlicher Raumfalter, der auch Vitalurgie gelernt hat. Jahrelang hat er mehrere Faltungen zugleich offen gehalten. Um das Pensum zu schaffen, trinkt er einen [Aufputschtrank](../entgrenzung.md#magisches-doping), und ohne den fühlt er sich längst nicht mehr wie ein Magier.
+
+Davon hat seine Aura Risse. Er hört Stimmen aus Zimmern, die es nicht gibt, und sieht Türen, wo Wände sind. Ob diese Halle echt ist, weiß er nicht mehr. An diesem Dienstag nimmt er auf der Bahnhofstoilette eine Dosis zu viel.
 
 ## Was er kann
 
@@ -22,7 +28,7 @@ Er hat viel zu viel Kraft und steht unter viel zu viel Druck. Er sieht überall 
 | Was die Gruppe sieht | Dahinter steckt |
 | --- | --- |
 | Wer hinausrennt, kommt auf der anderen Seite der Halle wieder herein. Ein Zug fährt aus und im selben Moment gegenüber wieder ein. | [Raumfaltung](../../regeln/fertigkeiten.md#raumfaltung): Er hat jeden Ausgang mit einem anderen verbunden, damit niemand mehr hereinkommt. |
-| Schuppen wachsen ihm den Hals hinauf, dann bricht ein dritter Arm aus seiner Schulter. Auf Händen, Schultern und Nacken öffnen sich Augen. | [Vitalurgie](../../regeln/fertigkeiten.md#vitalurgie): Er schützt sich und will alles im Blick behalten. Auch er kann nur auf das zaubern, was er [wahrnimmt](../../regeln/core-rules.md#feste-grenzen). |
+| Schuppen wachsen ihm den Hals hinauf, dann bricht ein dritter Arm aus seiner Schulter. Auf Händen, Schultern und Nacken öffnen sich Augen. | [Vitalurgie](../../regeln/fertigkeiten.md#vitalurgie): Er schützt sich und will sehen, was echt ist. Auch er kann nur auf das zaubern, was er [wahrnimmt](../../regeln/core-rules.md#feste-grenzen). |
 | Koffer, Bänke und Menschen fliegen durch die Luft. | [Telekinese](../../regeln/fertigkeiten.md#telekinese): Er stößt weg, was ihm zu nahe kommt. |
 
 - **Was ihn reizt:** Lärm, schnelle Bewegung und Blicke.
@@ -32,7 +38,7 @@ Er hat viel zu viel Kraft und steht unter viel zu viel Druck. Er sieht überall 
 
 ## Was ohne die Gruppe geschieht
 
-1. Das Licht flackert, und er fährt bei jedem Geräusch herum.
+1. Er kommt aus der Toilette. Das Licht flackert, und er fährt bei jedem Geräusch herum.
 2. Er schlägt um sich, und die Ausgänge führen zurück in die Halle.
 3. Seine Faltung greift auf die Türen im [geheimen Bahnhof](../../welt/haghorst.md#die-halle) unter dem Alexanderplatz über. Hinter der Tür zum Bäcker liegt plötzlich das Faltviertel. Das könnte bald die halbe Stadt sehen, und deshalb kommt AEGIS und nicht nur die Wacht.
 4. AEGIS bricht durch und tötet ihn.
@@ -48,7 +54,7 @@ Bleib dabei so alltäglich wie möglich. Die Bäckerin verkauft Brezen und nimmt
 
 ## 2. Die Hölle bricht los
 
-„Am Gleis steht ein Mann und dreht ruckartig den Kopf, als hätte ihn jemand gerufen. Eine Durchsage knackt. Er brüllt: ‚Hört auf!‘, und der Lautsprecher platzt. Dann platzen alle anderen.“
+„Am Gleis steht ein Mann und dreht ruckartig den Kopf, als hätte ihn jemand gerufen. Eine Durchsage knackt. Er tastet die Wand ab, als suche er dort eine Tür. Dann brüllt er: ‚Hört auf!‘, und der Lautsprecher platzt. Dann platzen alle anderen.“
 
 „Ein Rollkoffer rollt auf ihn zu. Er fährt herum, als hätte jemand auf ihn geschossen, und der Koffer fliegt mitsamt der Sitzbank durch die Glaswand.“
 
@@ -95,6 +101,8 @@ Verhandelt wird nicht. Der Entgleiste bleibt mitten in der Bewegung stehen und b
 Plötzlich ist alles sehr deutsch. Freundliche, müde Leute verteilen Decken und Tee und stellen Klapptische auf. Es heißt, es gebe Verdacht auf einen ansteckenden Erreger. Die Zeugen ziehen Nummern und stehen Schlange. Hinter einem Tisch sitzt der Mann im schwarzen Mantel und füllt [Formulare](../../welt/abkommen.md#erinnerungen-löschen) aus.
 
 Lass die Gruppe hier durchatmen und miteinander reden. Vor ihnen geht einer nach dem anderen zum Tisch und kommt gut gelaunt zurück. „Die Bäckerin geht an dir vorbei. Du hast sie unter ihrem Stand hervorgezogen, und sie erkennt dich nicht mehr.“
+
+**Eine Spur:** Auf der Toilette liegt ein leeres Fläschchen, das noch schwach schimmert. Wer es findet, ahnt: Das war kein Unfall.
 
 Hat sich eine Figur unsichtbar gemacht, fehlt beim Durchzählen ein Zeuge. Der Mann im Mantel findet sie in ihrer Ecke und holt sie behutsam zurück.
 
