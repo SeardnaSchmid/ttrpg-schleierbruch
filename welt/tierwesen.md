@@ -17,6 +17,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Gratbock](#der-gratbock)** | Steinbock, an dessen Bart jede Magie abprallt | auf Felsgraten im Hochgebirge | Barthaar | Hüter |
 | **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten und alten Stollen | Haut | Jäger |
 | **[Strudelwels](#der-strudelwels)** | riesiger Wels, der seine Beute in einen Strudel zieht | in tiefen Flüssen und Seen | Barteln | Jäger |
+| **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Pfotenhaar | Jäger |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -434,6 +435,38 @@ Er wird so lang wie ein Kleinbus und ist schlammbraun. Um sein breites Maul steh
 
 - **Uneingeweihte** erzählen von Nixen, die Schwimmer in die Tiefe ziehen.
 - **Begabte** Kinder lernen: Schwimm nie, wo die Unken schweigen. Wer andere in seinen Ärger hineinzieht, „macht den Wels“.
+
+### Der Schlossmarder
+
+Ein schlanker Marder, dem mit [Technomantie](../regeln/fertigkeiten.md#technomantie) jede elektrische Tür aufgeht.
+
+#### Aussehen
+
+Er ist dunkelbraun, mit hellem Kehlfleck und breiten, dicht behaarten Pfoten. Berührt er ein Gerät, flackert dessen Lämpchen.
+
+#### Lebensweise
+
+- **Jagd:** Er frisst vor allem Britzel. Weil die ihm einen Schlag versetzen würden, legt er eine Pfote auf den Sicherungskasten und schaltet das Haus ab. Dann wartet er, bis sie ihren Strom verbraucht haben.
+- **Nahrung:** Auch Tauben, Ratten und Pausenbrote.
+- **Flucht:** Aufzüge und Schiebetüren öffnen sich für ihn und schließen sich hinter ihm.
+- **Herkunft:** Vor hundert Jahren hat ihn niemand beschrieben. Forscher streiten, was er vorher getan hat.
+
+| Teil | Disziplin | Was er kann | Was es dem Schlossmarder nützt |
+| --- | --- | --- | --- |
+| **Pfoten** | [Technomantie](../regeln/fertigkeiten.md#technomantie) | steuern Geräte, solange sie sie berühren | Er entlädt seine Beute und kommt überall hinein und hinaus. |
+
+#### Zutaten vom Schlossmarder
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Pfotenhaar** | nein | Im Frühling, kurz vor dem Fellwechsel, fängt man ihn in einer Kastenfalle mit altem Vorhängeschloss. Elektrische Fallen öffnet er. Dann schert man die Haare zwischen den Zehen. | Handschuhe, die Kartenschlösser öffnen. Ohne Erlaubnis der [Wacht](wacht.md) sind sie verboten. |
+
+**Wer zu viel nimmt,** lässt ihn vor verschlossenen Türen verhungern.
+
+#### Geschichten und Alltag
+
+- **Uneingeweihte** ärgern sich über Marder im Motorraum und Aufzüge, die leer in den Keller fahren.
+- **Begabte** zünden bei Stromausfall eine Kerze an und wünschen dem Marder guten Appetit.
 
 ### Der Drache
 
