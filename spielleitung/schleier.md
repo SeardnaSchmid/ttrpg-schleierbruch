@@ -43,7 +43,7 @@ In jedem Kern steckt ein Stück Seele. Es gehört weiter zur anderen Seite, desh
 | Jäger | 5 oder mehr | selbst jagen oder sehr viel bezahlen |
 
 - **Beispiele:** Für eine Laterne, die immer leuchtet, genügt bei 1 Erfolg eine Gänsefeder von der Farm. Ein Besen mit 3 Erfolgen braucht eine Greifenfeder.
-- **Haltbarkeit:** Zähl nichts mit. Ein Kern lässt nach, wenn es zur Geschichte passt.
+- **Haltbarkeit:** Ein Kern hält Jahrzehnte. Zähl nichts mit: Leer ist einer nur, wenn es zur Geschichte passt, etwa in einem alten Erbstück.
 - **Am Tisch:** Die Gruppe erfährt die Werte von Händlern, Hütern und Runenschmieden.
 
 ## Warum das Handwerk recht hat
@@ -52,7 +52,7 @@ Die Regeln der Runenschmiede stimmen. Ihnen fehlt nur der Grund:
 
 | Die Magier wissen | Der Grund dahinter |
 | --- | --- |
-| Federn fliegen, Horn schützt, Wolle wärmt, ein Herz setzt nie aus. | Das Stück Seele erinnert sich, wofür das Tier diesen Teil gebraucht hat. |
+| Federn fliegen, Horn schützt, Wolle wärmt, Falthamster schaffen Platz, ein Herz setzt nie aus. | Das Stück Seele erinnert sich, wofür das Tier diesen Teil gebraucht hat. |
 | Ein Stab gewöhnt sich an seinen Besitzer. | Zwei Seelen lernen, miteinander auszukommen. |
 | Ein Kern hält nur eine bestimmte Zeit. | Das Stück Seele kehrt langsam auf die andere Seite zurück. |
 | Von selbst verlorene Federn taugen kaum als Kern. | Das Tier zieht seine Seele vorher zurück, wie ein Baum im Herbst die Kraft aus den Blättern. |
