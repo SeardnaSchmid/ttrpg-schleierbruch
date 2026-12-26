@@ -237,6 +237,11 @@ Wer eine falsche Melodie summt oder zu lange braucht, sollte schnell laufen kön
 
 **Wer zu viel nimmt:** Fehlen mehr als zwei Schwungfedern je Flügel, kommt der Greif nicht mehr vom Boden hoch und verhungert.
 
+#### Geschichten und Alltag
+
+- **Uneingeweihte** erzählen von Goldadern in Felswänden, an die noch nie jemand herangekommen ist.
+- **Begabte** summen bei Hochzeiten der Hüter die Greifenmelodie der Familie, weil Greife ein Leben lang zusammenbleiben.
+
 ### Das Einhorn
 
 Ein scheues Tierwesen, das keine Spuren hinterlässt.
@@ -259,8 +264,6 @@ Einhörner leben in kleinen Herden in alten Wäldern. Sie fressen Moos, Rinde un
 
 Ein Tier ohne Spuren kann niemand suchen. Die [Hüter](kerne.md#woher-die-kerne-kommen) setzen sich deshalb still in den Wald und warten, oft tagelang, bis ein Einhorn von selbst kommt. Dann holen sie ruhig und ohne hastige Bewegung die [Zutaten](#zutaten-vom-einhorn).
 
-Im Märchen kommt es nur zu Jungfrauen. Die Hüter sagen: Es kommt zu jedem, der lange genug still sitzt.
-
 #### Zutaten vom Einhorn
 
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
@@ -271,6 +274,11 @@ Im Märchen kommt es nur zu Jungfrauen. Die Hüter sagen: Es kommt zu jedem, der
 | **Tränen** | nein | Man kann sie nicht ernten. Wer eine bekommt, hat Glück gehabt. | Sie schließen kleine Wunden. |
 
 **Wer zu viel nimmt:** Wird das Horn zu kurz, verträgt das Einhorn seine giftige Nahrung nicht mehr und wird krank.
+
+#### Geschichten und Alltag
+
+- **Uneingeweihte** kennen es aus Märchen, in denen es nur zu Jungfrauen kommt.
+- **Hüter** sagen: Es kommt zu jedem, der lange genug still sitzt. Wer viel Geduld hat, kann deshalb „auf Einhörner warten“.
 
 ### Der Dämmerluchs
 
