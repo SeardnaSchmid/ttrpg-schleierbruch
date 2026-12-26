@@ -13,6 +13,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Einhorn](#das-einhorn)** | scheu und silbergrau, hinterlässt keine Spuren | in alten Wäldern | Schweifhaar, etwas Horn, Hufspäne | Hüter |
 | **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Stirnknoten, Ohrpinsel | Jäger |
 | **[Regenunke](#die-regenunke)** | daumengroß, ruft einen Tag vor dem Unwetter | in Tümpeln und Bächen | nichts | niemand |
+| **[Britzel](#der-britzel)** | mausgroßer Kabelnager, der Strom im Schwanz sammelt | in Hauswänden und Kellern | Schwanzquaste | Farmen |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -326,6 +327,19 @@ Eine daumengroße Kröte mit goldenen Augen, die mit [Chronomantie](../regeln/fe
 - **Zutaten:** keine. Die Augen verlieren ihre Kraft, sobald man das Tier aus dem Wasser nimmt.
 - **Uneingeweihte** kennen den Wetterfrosch und lachen darüber.
 - **Begabte** Bauern pflegen ihren Tümpel. Wer immer schwarzsieht, ist eine „alte Regenunke“.
+
+### Der Britzel
+
+Ein mausgroßer Nager mit abstehendem Fell, der mit [Galvanik](../regeln/fertigkeiten.md#galvanik) Strom sammelt.
+
+- **Lebensweise:** Er wohnt in Hauswänden und knabbert Kabel an. Der Strom wandert in die Schwanzquaste. Packt ihn eine Katze, bekommt sie einen Schlag.
+- **Nachbarn:** Sein Nest polstert er mit gestohlener Glimmerwolle.
+- **Uneingeweihte** schimpfen auf alte Leitungen.
+- **Begabte** sagen „Es britzelt“, wenn sich zwei verlieben.
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Schwanzquaste** | nein | Man lockt ihn mit einer Batterie und stutzt die Quaste, wenn sie knistert. Danach ist er wehrlos, bis sie nachwächst. | Ladegeräte ohne Steckdose |
 
 ### Der Drache
 
