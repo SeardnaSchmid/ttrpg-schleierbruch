@@ -11,7 +11,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Wolkenhuhn](#das-wolkenhuhn)** | flauschig und flügellos, steigt bei Gefahr auf | auf Wiesen und Farmen | Daunen, Eier | Farmen |
 | **[Greif](#der-greif)** | vorn Adler, hinten Löwe, legt sein Nest mit Gold aus | in Bergrevieren | Federn, etwas Krallenabrieb | Hüter |
 | **[Einhorn](#das-einhorn)** | scheu und silbergrau, hinterlässt keine Spuren | in alten Wäldern | Schweifhaar, etwas Horn, Hufspäne | Hüter |
-| **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Knoten unter der Stirn | Jäger |
+| **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Stirnknoten, Ohrpinsel | Jäger |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -29,15 +29,16 @@ Nach diesen Regeln ist jedes Wesen gebaut:
 4. **Eine Zutat kann dasselbe wie der Körperteil,** wenn sie überhaupt etwas Eigenes kann.
 5. **Nicht jede Zutat braucht einen Nutzen.** Aus Wolle werden Socken, ein Drachenherz ist einfach ein [Kern](kerne.md) voller Kraft.
 6. **Nimmt man einem Tier zu viel, kann es krank werden.**
-7. **Der Zeitpunkt der Ernte folgt dem Leben des Tieres,** etwa wenn es Eier legt oder etwas nicht mehr braucht.
-8. **Das Wesen des Tieres bestimmt, wer es nimmt:** zahme die Farmen, scheue die Hüter, gefährliche die Jäger.
+7. **Zu jeder Zutat steht dabei, wie man sie erntet.**
+8. **Der Zeitpunkt der Ernte folgt dem Leben des Tieres,** etwa wenn es Eier legt oder etwas nicht mehr braucht.
+9. **Das Wesen des Tieres bestimmt, wer es nimmt:** zahme die Farmen, scheue die Hüter, gefährliche die Jäger.
 
 **Geschichte**
 
-9. **Ein Tierwesen darf erfunden, aus einer Sage oder von einem echten Tier abgeleitet sein.** Ein Einhorn ist auch eine Art Pferd.
-10. **Es gibt zwei Blickwinkel:** Uneingeweihte erzählen eine Sage, Begabte haben Bräuche und Redensarten.
-11. **Ein Aufhänger fürs Spiel ist schön,** aber keine Pflicht.
-12. **Nicht zu genau.** Was sich am Tisch ergibt, bleibt offen.
+10. **Ein Tierwesen darf erfunden, aus einer Sage oder von einem echten Tier abgeleitet sein.** Ein Einhorn ist auch eine Art Pferd.
+11. **Es gibt zwei Blickwinkel:** Uneingeweihte erzählen eine Sage, Begabte haben Bräuche und Redensarten.
+12. **Ein Aufhänger fürs Spiel ist schön,** aber keine Pflicht.
+13. **Nicht zu genau.** Was sich am Tisch ergibt, bleibt offen.
 
 ## Der richtige Zeitpunkt
 
@@ -74,24 +75,16 @@ Unter dem Kinn sitzt die **Kehltasche**. Meist ist sie nur eine schlaffe Falte i
 | **Kehltasche** | [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) | macht Räume innen größer | ein sicheres Versteck mit Platz für Vorräte und Junge |
 | **Tasthaare** | [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) | spüren Hohlräume und gefalteten Raum | Er findet im Dunkeln die beste Stelle zum Graben und merkt, wenn ein Fuchs in der Nähe gräbt. |
 
-#### Ernte
+#### Zutaten
 
-Farmen ziehen die Haut einmal im Jahr nach dem Winter ab. Dann braucht der Kammerling seinen großen Bau nicht mehr und würde sie bald selbst abstreifen. Die Farbe verrät den Zeitpunkt:
+| Zutat | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- |
+| **Kehlhaut** | Einmal im Jahr nach dem Winter, wenn der Kammerling seinen großen Bau nicht mehr braucht. Einer hält ihn im Arm und krault ihm das Kinn, bis er die Tasche aufbläht. Dann löst man die alte Haut vom Rand her ab wie einen nassen Handschuh und trocknet sie im Dunkeln. | Als [Kern](kerne.md) steckt sie in allem, was innen größer ist als außen, von der Reisetasche bis zu den Grenzsteinen im [Faltviertel](faltviertel.md#die-grenzsteine). |
+| **Tasthaare** | Man kürzt sie alle paar Monate mit der Schere um die Hälfte. | **Spürstäbe**, die bei verborgenem Raum zittern. Die [Wacht](wacht.md) findet damit am Zoll geschmuggelte Falttaschen, und bei den Grenzsteinen prüft man, wo der Raum schrumpft. Einbrecher suchen damit Geheimfächer. |
 
-| Farbe | Bedeutung |
-| --- | --- |
-| blass | zu früh |
-| pflaumenfarben und schimmernd | reif |
-| fahl | zu spät |
+Ob die Kehlhaut reif ist, verrät ihre Farbe: Blass ist zu früh, pflaumenfarben und schimmernd ist reif, fahl ist zu spät.
 
-Wer zu früh oder zu oft zieht, macht das Tier matt.
-
-Die Tasthaare wachsen nach und werden nur gestutzt. Wer sie zu kurz schneidet, hat einen Kammerling, der beim Graben gegen Wände stößt und seinen Bau nicht mehr sauber falten kann.
-
-#### Was man daraus macht
-
-- **Kehlhaut:** Als [Kern](kerne.md) steckt sie in allem, was innen größer ist als außen, von der Reisetasche bis zu den Grenzsteinen im [Faltviertel](faltviertel.md#die-grenzsteine).
-- **Tasthaare:** Aus ihnen macht man **Spürstäbe**, die in der Nähe von verborgenem Raum zittern. Die [Wacht](wacht.md) findet damit am Zoll geschmuggelte Falttaschen, und bei den Grenzsteinen prüft man, wo der Raum schrumpft. Einbrecher suchen damit Geheimfächer.
+**Wer zu viel nimmt:** Zieht man die Haut zu früh oder zu oft, wird das Tier matt. Sind die Tasthaare zu kurz, stößt es beim Graben gegen Wände und kann seinen Bau nicht mehr sauber falten.
 
 #### Geschichten und Alltag
 
@@ -122,16 +115,14 @@ Er ist so groß wie ein Pony, träge und so zottelig, dass man seine Beine kaum 
 | **Wolle** | [Thermik](../regeln/fertigkeiten.md#thermik) | speichert Wärme | Er übersteht den Winter im Schlaf. |
 | **Ohrbüschel** | [Thermik](../regeln/fertigkeiten.md#thermik) | geben Hitze ab und bleiben kühl | Er überhitzt nicht, obwohl er im dicken Fell in der Sonne liegt. |
 
-#### Ernte
+#### Zutaten
 
-- **Wolle:** Geschoren wird im Spätherbst, wenn das Fell am hellsten glüht. Dann braucht der Glimmer es aber selbst für den Winter. Gute Farmen nehmen deshalb nur einen Teil und heizen den Stall. Wer alles nimmt, hat im Frühling matte Tiere.
-- **Ohrbüschel:** Man schneidet sie nach dem Sommer, danach wachsen sie nach. Wer sie im Sommer nimmt, zwingt das Tier in den Schatten, und es geht mit zu wenig Wärme in den Winter.
+| Zutat | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- |
+| **Wolle** | Im Spätherbst, wenn das Fell am hellsten glüht. Man schert in der Dämmerung, weil man dann sieht, welche Strähnen reif sind, und trägt dicke Handschuhe. Gute Farmen nehmen nur einen Teil und heizen danach den Stall. | **Ohne Rune** wärmt sie einen Winter lang: Decken, Socken, Handschuhe und Polster für Kranke und Neugeborene. **Mit Rune** wird sie zum [Kern](kerne.md) und hält Jahrzehnte: Öfen ohne Holz und Strom, warme Brotkörbe und Wege, auf denen kein Schnee liegen bleibt. |
+| **Ohrbüschel** | Nach dem Sommer mit der Schere, zwei Fingerbreit über dem Ohr. Man bewahrt sie in einer Blechdose auf, sonst wird es im ganzen Raum kühl. | Kühltaschen, Sommerhüte und Umschläge gegen Fieber |
 
-#### Was man daraus macht
-
-- **Wolle ohne Rune** wärmt einen Winter lang: Decken, Socken, Handschuhe und Polster für Kranke und Neugeborene.
-- **Wolle mit Rune** wird zum [Kern](kerne.md) und hält Jahrzehnte: Öfen ohne Holz und Strom, Kisten, in denen Essen warm bleibt, und Wege, auf denen kein Schnee liegen bleibt. Auch die Brotkörbe der Bäckerei im [Faltviertel](faltviertel.md) sind damit ausgekleidet.
-- **Ohrbüschel** kühlen: Kühltaschen, Sommerhüte und Umschläge gegen Fieber.
+**Wer zu viel nimmt:** Der Glimmer braucht die Wolle selbst für den Winter. Wer alles schert, hat im Frühling matte Tiere. Wer die Ohrbüschel schon im Sommer nimmt, zwingt das Tier in den Schatten, und es geht mit zu wenig Wärme in den Winter.
 
 Vor Uneingeweihten ist die Wolle heikel: Ein Schal, der im Dunkeln glüht, ist schwer zu erklären.
 
@@ -163,18 +154,16 @@ Es ist so groß wie ein Huhn, rund und flauschig und hat keine Flügel. Wenn es 
 | **Daunen** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | machen es leicht genug zum Schweben | Es entkommt Räubern nach oben. |
 | **Eier** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | bremsen sich im Fall selbst | Rollt eines aus dem Nest, landet es sanft und bleibt heil. |
 
-#### Ernte
+#### Zutaten
 
-- **Daunen:** Man nimmt sie kurz vor dem Wechsel. Wer zu viele nimmt, hat Tiere, die nicht mehr aufsteigen und leichte Beute sind.
-- **Eier:** Man sammelt sie im Frühling und lässt in jedem Nest welche liegen. Wer alle nimmt, hat im nächsten Jahr keine Küken.
+| Zutat | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- |
+| **Daunen** | Im Spätsommer kurz vor dem Wechsel. Nachts, wenn das Huhn schlafend in der Luft hängt, zieht man es an der Schnur herunter und kämmt die lockeren Daunen aus. Den Sack bindet man fest, sonst fliegt er davon. | Als [Kern](kerne.md) machen sie Dinge leicht, etwa Koffer, Möbel und Rucksäcke. Zum Fliegen reicht das nicht, dafür braucht man die Federn eines Greifs. |
+| **Eier** | Im Frühling. Man klettert zum Nest oder rüttelt am Ast und fängt die Eier auf, die langsam herabsinken. In jedem Nest bleiben zwei liegen. | Aus den **Schalen** werden Kletterhelme, Fallschutz und Verpackungen für Zerbrechliches. Mit dem **Inneren** backt man Kuchen, die so locker werden, dass man sie festhalten muss. |
+
+**Wer zu viel nimmt:** Ohne genug Daunen steigen die Tiere nicht mehr auf und sind leichte Beute. Ohne Eier gibt es im nächsten Jahr keine Küken.
 
 Auf der Farm trägt jedes Wolkenhuhn eine Schnur am Bein, sonst ist es beim ersten Schreck fort.
-
-#### Was man daraus macht
-
-- **Daunen:** Als [Kern](kerne.md) machen sie Dinge leicht, etwa Koffer, Möbel und Rucksäcke. Zum Fliegen reicht das nicht, dafür braucht man die Federn eines Greifs.
-- **Eierschalen:** Kletterhelme, Fallschutz und Verpackungen für Zerbrechliches
-- **Das Innere der Eier:** Kuchen, die so locker werden, dass man sie festhalten muss
 
 #### Geschichten und Alltag
 
@@ -233,16 +222,20 @@ Einmal im Jahr, kurz vor dem Federwechsel, kommen die Hüterfamilien mit Helfern
 1. **Locken:** Am Morgen legen sie auf einer Bergwiese Wild aus. Gejagt oder gehetzt wird kein Greif.
 2. **Warten:** Die Greife fressen und werden träge. Jetzt bleibt eine Stunde.
 3. **Singen:** Jede Familie hat eine eigene Melodie, die ihre Greife schon als Küken gehört haben. Wer sie summt, darf nahe heran.
-4. **Nehmen:** Ein Hüter zieht höchstens zwei Schwungfedern aus jedem Flügel. Mehr würde das Tier am Boden halten, und dann verhungert es. Dazu kommen eine Kopffeder und etwas Abrieb von den Krallen. Das Gold im Nest rührt niemand an.
+4. **Nehmen:** Jetzt holen die Hüter die [Zutaten](#zutaten-vom-greif). Das Gold im Nest rührt niemand an.
 5. **Feiern:** Abends gibt es Musik und Essen, und Runenschmiede kaufen die besten Federn direkt vom Feuer weg.
 
 Wer eine falsche Melodie summt oder zu lange braucht, sollte schnell laufen können.
 
-#### Was man daraus macht
+#### Zutaten vom Greif
 
-- **Schwungfedern:** Als [Kern](kerne.md) lassen sie Dinge fliegen, vor allem Besen. Eine Feder reicht für einen Besen. Weil es im Jahr nur wenige gibt, ist ein guter Besen teuer.
-- **Kopffedern:** Brillen und Augenbinden, die trübe Augen heilen
-- **Krallenabrieb:** Meißel und Messer, die Stein und Metall wie Ton schneiden
+| Zutat | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- |
+| **Schwungfedern** | Man streicht den Flügel auf und zieht die Feder mit einem Ruck in Wuchsrichtung heraus, höchstens zwei je Flügel. | Als [Kern](kerne.md) lassen sie Dinge fliegen, vor allem Besen. Eine Feder reicht für einen Besen. Weil es im Jahr nur wenige gibt, ist ein guter Besen teuer. |
+| **Kopffedern** | Man wartet, bis der Greif beim Summen den Kopf senkt, und zupft eine einzige. | Brillen und Augenbinden, die trübe Augen heilen |
+| **Krallenabrieb** | Ein zweiter Hüter feilt die Krallenspitzen, solange der Greif frisst, und fängt den Staub in einem Tuch auf. | Meißel und Messer, die Stein und Metall wie Ton schneiden |
+
+**Wer zu viel nimmt:** Fehlen mehr als zwei Schwungfedern je Flügel, kommt der Greif nicht mehr vom Boden hoch und verhungert.
 
 ### Das Einhorn
 
@@ -262,20 +255,22 @@ Einhörner leben in kleinen Herden in alten Wäldern. Sie fressen Moos, Rinde un
 | **Horn** | [Vitalurgie](../regeln/fertigkeiten.md#vitalurgie) | macht Gift unschädlich | Es kann fast alles fressen und aus jeder Quelle trinken. |
 | **Schweif** | [Illusion](../regeln/fertigkeiten.md#illusion) | schimmert und flimmert | Im Frühjahr wirbt der Hengst damit. Auf der Flucht sieht der Verfolger nicht genau, wo das Tier ist. |
 
-Seine Tränen schließen kleine Wunden.
-
 #### Der Trieb der Einhörner
 
-Ein Tier ohne Spuren kann niemand suchen. Die [Hüter](kerne.md#woher-die-kerne-kommen) setzen sich deshalb still in den Wald und warten, oft tagelang, bis ein Einhorn von selbst kommt. Dann kämmen sie ein paar Haare aus dem Schweif und feilen etwas vom Horn ab.
+Ein Tier ohne Spuren kann niemand suchen. Die [Hüter](kerne.md#woher-die-kerne-kommen) setzen sich deshalb still in den Wald und warten, oft tagelang, bis ein Einhorn von selbst kommt. Dann holen sie ruhig und ohne hastige Bewegung die [Zutaten](#zutaten-vom-einhorn).
 
 Im Märchen kommt es nur zu Jungfrauen. Die Hüter sagen: Es kommt zu jedem, der lange genug still sitzt.
 
-#### Was man daraus macht
+#### Zutaten vom Einhorn
 
-- **Horn:** Becher, die Gift unschädlich machen, und Filter für Brunnen
-- **Schweifhaar:** Mäntel, die im Wald kaum zu sehen sind
-- **Hufspäne:** Sohlen, die keine Spuren hinterlassen
-- **Tränen:** Man kann sie nicht ernten. Wer eine bekommt, hat Glück gehabt.
+| Zutat | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- |
+| **Schweifhaar** | Man kämmt den Schweif mit einem Holzkamm und behält, was darin hängen bleibt. | Mäntel, die im Wald kaum zu sehen sind |
+| **Horn** | Man streicht mit einer feinen Feile einige Male über die Spitze und fängt den Staub in einer Schale auf. | Becher, die Gift unschädlich machen, und Filter für Brunnen |
+| **Hufspäne** | Hebt das Einhorn von selbst den Fuß, schneidet man den Huf nach wie ein Hufschmied. | Sohlen, die keine Spuren hinterlassen |
+| **Tränen** | Man kann sie nicht ernten. Wer eine bekommt, hat Glück gehabt. | Sie schließen kleine Wunden. |
+
+**Wer zu viel nimmt:** Wird das Horn zu kurz, verträgt das Einhorn seine giftige Nahrung nicht mehr und wird krank.
 
 ### Der Dämmerluchs
 
@@ -283,7 +278,7 @@ Ein Tierwesen, das seine Beute mit [Telepathie](../regeln/fertigkeiten.md#telepa
 
 #### Aussehen
 
-Er ist so groß wie ein gewöhnlicher Luchs und hat graues Fell, das in der Dämmerung fast verschwindet. Unter der Stirn sitzt ein kleiner Knoten, der wie Perlmutt schimmert. Man sieht ihn erst, wenn das Tier tot ist.
+Er ist so groß wie ein gewöhnlicher Luchs und hat graues Fell, das in der Dämmerung fast verschwindet. Die Pinsel an seinen Ohren zittern ständig. Unter der Stirn sitzt ein kleiner Knoten, der wie Perlmutt schimmert. Man sieht ihn erst, wenn das Tier tot ist.
 
 #### Lebensweise
 
@@ -291,14 +286,27 @@ Er ist so groß wie ein gewöhnlicher Luchs und hat graues Fell, das in der Däm
 - **Nahrung:** Rehe, Hasen und manchmal ein Wolkenhuhn, das zu müde zum Aufsteigen ist.
 - **Menschen** greift er selten an. Wer ihm zu nahe kommt, spürt aber dieselbe Ruhe.
 
-#### Jagd auf den Dämmerluchs
+| Teil | Disziplin | Was er kann | Was es dem Dämmerluchs nützt |
+| --- | --- | --- | --- |
+| **Stirnknoten** | [Telepathie](../regeln/fertigkeiten.md#telepathie) | schickt Müdigkeit und Frieden in fremde Köpfe | Er legt seine Beute schlafen, und die Mutter beruhigt so ihre Jungen. |
+| **Ohrpinsel** | [Telepathie](../regeln/fertigkeiten.md#telepathie) | hören Gefühle, vor allem Angst | Er findet ein verstecktes Reh, auch wenn es sich nicht rührt. |
 
-Der Knoten wächst nicht nach, deshalb ist er Sache der Jäger. Gefährlich sind weniger die Krallen als der Wunsch, sich kurz hinzusetzen und die Augen zu schließen. Erfahrene Jäger gehen nie allein und kneifen sich gegenseitig.
+#### Zutaten
 
-#### Was man aus dem Knoten macht
+Beides gibt es nur vom toten Tier, deshalb ist er Sache der Jäger. Sie suchen ihn mittags, wenn er schläft, und schießen aus großer Entfernung. Gefährlich sind weniger die Krallen als der Wunsch, sich kurz hinzusetzen und die Augen zu schließen. Deshalb geht niemand allein.
 
-Als [Kern](kerne.md) steckt er in Dingen, die den Geist beruhigen, etwa in Amuletten gegen Angst und in Lampen, bei deren Licht man einschläft. Auch Aurapraxen kaufen ihn, um aufgewühlte Patienten zu beruhigen. Alchemisten brauen daraus Schlafmittel.
+| Zutat | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- |
+| **Stirnknoten** | Man löst ihn noch in der ersten Stunde mit einem schmalen Messer heraus. Er kommt sofort in eine Dose voll Wachs, sonst schläft der Träger auf dem Heimweg ein. | Als [Kern](kerne.md) steckt er in Amuletten gegen Angst und in Lampen, bei deren Licht man einschläft. Aurapraxen beruhigen damit Patienten, und Alchemisten brauen daraus Schlafmittel. |
+| **Ohrpinsel** | Man schneidet sie mit einem Stück Haut ab und lässt sie an der Luft trocknen. | Anhänger, mit denen Heiler merken, wie es einem Patienten wirklich geht. Ob die [Wacht](wacht.md) sie bei Verhören tragen darf, ist umstritten. |
+
+#### Geschichten und Alltag
+
+- **Unter Uneingeweihten** erzählen Wanderer von einer Lichtung, auf der sie sich nur kurz hingesetzt haben und erst am Morgen wieder aufgewacht sind.
+- **Unter Begabten** begrüßen sich Jäger mit einem Kneifen in den Arm. Wer nicht zuckt, wird nach Hause geschickt.
+- **Redensart:** Wer in der Vorlesung einschläft, „hat den Luchs gesehen“.
+- **Weglaufen hilft nicht,** denn er hört die Angst. Wer ruhig bleibt, wird müde.
 
 ### Der Drache
 
-Über Drachen weiß kaum jemand Genaues. Sie leben wild und sind sehr selten, und niemand kann sie halten. Nur Jäger wagen sich an sie heran. Ein Drachenherz kann eine Gruppe reich machen oder umbringen.
+Über Drachen weiß kaum jemand Genaues. Sie leben wild und sind sehr selten, und niemand kann sie halten. Nur Jäger wagen sich an sie heran. Ein Drachenherz kann eine Gruppe reich machen oder umbringen. Wie man Herz, Knochen und Schuppen gewinnt, wissen nur wenige, und die reden nicht darüber.
