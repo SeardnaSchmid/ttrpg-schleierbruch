@@ -11,6 +11,7 @@ In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen T
 - **Die Kehlhaut des [Kammerlings](kammerling.md) für alles, was innen größer ist als außen.**
 - **Die Wolle des [Glimmers](glimmer.md) für alles, was warm hält.**
 - **Die Daunen des [Wolkenhuhns](wolkenhuhn.md) für alles, was leicht sein soll.**
+- **Der Stirnknoten des [Dämmerluchses](daemmerluchs.md) für alles, was den Geist beruhigt.**
 - **Herz für alles, was viel Kraft braucht und nie aussetzen darf.**
 - **Ein Zauberstab gewöhnt sich an seinen Besitzer,** wie ein Schuh, den man einläuft. Ein fremder Stab bockt am Anfang.
 
@@ -26,7 +27,7 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 | --- | --- | --- | --- |
 | **Farmen** | zahme [Tierwesen](tierwesen.md), etwa Kammerlinge, Glimmer und Wolkenhühner | Kehlhaut, Wolle und Daunen für den Alltag | günstig |
 | **Hüter** | scheue Tiere, die im Stall eingehen, etwa Greife und Einhörner | Federn, Haar und etwas Horn | teuer |
-| **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Drachen | Herz, Knochen und Schuppen | sehr teuer |
+| **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Dämmerluchse und Drachen | Stirnknoten, Herz, Knochen und Schuppen | sehr teuer |
 
 - **Farmen** ernten bei ihren Herden mehrmals im Jahr. Die meisten Kerne stammen heute von Farmen.
 - **Hüter** betreuen verborgene Reviere, oft seit Generationen in derselben Familie. Einmal im Jahr treiben sie die Tiere zusammen, nehmen ihnen etwas ab und lassen sie wieder frei. Dieser **Trieb** ist zugleich ein Fest. Von „Ernte“ zu sprechen, gilt hier als respektlos.
