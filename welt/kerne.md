@@ -9,7 +9,7 @@ In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen T
 - **Die Federn des [Greifs](tierwesen.md#der-greif) für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
 - **Die Krallen des Greifs für alles, was Stein und Metall formt.**
 - **Das Horn des [Einhorns](tierwesen.md#das-einhorn) für alles, was reinigt und Gift abhält.**
-- **Die Kehlhaut des [Kammerlings](tierwesen.md#der-kammerling) für alles, was innen größer ist als außen.**
+- **Die Kehlhaut des [Kammerlings](tierwesen.md#der-kammerling) für alles, was innen größer ist als außen,** und seine Tasthaare für alles, was verborgenen Raum aufspürt.
 - **Die Wolle des [Glimmers](tierwesen.md#der-glimmer) für alles, was warm hält.**
 - **Die Daunen des [Wolkenhuhns](tierwesen.md#das-wolkenhuhn) für alles, was leicht sein soll.**
 - **Der Stirnknoten des [Dämmerluchses](tierwesen.md#der-dämmerluchs) für alles, was den Geist beruhigt.**

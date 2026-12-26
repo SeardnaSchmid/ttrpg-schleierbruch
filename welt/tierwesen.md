@@ -6,7 +6,7 @@ Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. 
 
 | Wesen | Kurz gesagt | Lebt | Was man gewinnt | Wer es nimmt |
 | --- | --- | --- | --- | --- |
-| **[Kammerling](#der-kammerling)** | katzengroßer Gräber, dessen Höhle innen riesig ist | in der Erde und auf Farmen | Haut der Kehltasche | Farmen |
+| **[Kammerling](#der-kammerling)** | katzengroßer Gräber, dessen Höhle innen riesig ist | in der Erde und auf Farmen | Haut der Kehltasche, Tasthaare | Farmen |
 | **[Glimmer](#der-glimmer)** | zottelig wie ein Pony, speichert den Sommer im Fell | auf sonnigen Hängen und Farmen | Wolle | Farmen |
 | **[Wolkenhuhn](#das-wolkenhuhn)** | flauschig und flügellos, steigt bei Gefahr auf | auf Wiesen und Farmen | Daunen | Farmen |
 | **[Greif](#der-greif)** | vorn Adler, hinten Löwe, legt sein Nest mit Gold aus | in Bergrevieren | Federn, etwas Krallenabrieb | Hüter |
@@ -24,7 +24,7 @@ Jedes neue Wesen beantwortet diese Fragen:
 
 1. **Woher kommt es?** Entweder aus einer alten Sage oder frei erfunden. Es ist immer eine eigene Art, nie ein gewöhnliches Tier mit Zauberkraft.
 2. **Wie lebt es?** Aussehen, Größe, Lebensraum, Nahrung und Zusammenleben.
-3. **Welche Magie hat es?** Jede Fähigkeit gehört zu einer [Disziplin](../regeln/fertigkeiten.md#magische-fertigkeiten) und zu einem Körperteil. Gewöhnliche Wesen haben eine, besondere so viele, wie zu ihnen passen.
+3. **Welche Magie hat es?** Jede Fähigkeit gehört zu einer [Disziplin](../regeln/fertigkeiten.md#magische-fertigkeiten) und zu einem Körperteil. Gewöhnliche Wesen beherrschen meist nur eine Disziplin, besondere so viele, wie zu ihnen passen.
 4. **Wozu braucht es sie?** Jede Fähigkeit hilft ihm beim Überleben, etwa bei Flucht, Jagd, Nestbau oder Partnersuche.
 5. **Was gewinnt man daraus?** Der Kern kann dasselbe wie der Körperteil, von dem er stammt.
 6. **Wer nimmt es, und wann?** Farm, Hüter oder Jäger, und woran man den richtigen Zeitpunkt erkennt.
@@ -65,6 +65,7 @@ Unter dem Kinn sitzt die **Kehltasche**. Meist ist sie nur eine schlaffe Falte i
 | Teil | Disziplin | Was er kann | Was es dem Kammerling nützt |
 | --- | --- | --- | --- |
 | **Kehltasche** | [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) | macht Räume innen größer | ein sicheres Versteck mit Platz für Vorräte und Junge |
+| **Tasthaare** | [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) | spüren Hohlräume und gefalteten Raum | Er findet im Dunkeln die beste Stelle zum Graben und merkt, wenn ein Fuchs in der Nähe gräbt. |
 
 #### Ernte
 
@@ -78,9 +79,12 @@ Farmen ziehen die Haut einmal im Jahr ab, kurz bevor der Kammerling sie selbst a
 
 Wer zu früh oder zu oft zieht, macht das Tier matt.
 
+Die Tasthaare wachsen nach und werden nur gestutzt. Wer sie zu kurz schneidet, hat einen Kammerling, der beim Graben gegen Wände stößt und seinen Bau nicht mehr sauber falten kann.
+
 #### Was man daraus macht
 
-Als [Kern](kerne.md) steckt die Haut in allem, was innen größer ist als außen, von der Reisetasche bis zu den Grenzsteinen im [Faltviertel](faltviertel.md#die-grenzsteine).
+- **Kehlhaut:** Als [Kern](kerne.md) steckt sie in allem, was innen größer ist als außen, von der Reisetasche bis zu den Grenzsteinen im [Faltviertel](faltviertel.md#die-grenzsteine).
+- **Tasthaare:** Aus ihnen macht man **Spürstäbe**, die in der Nähe von verborgenem Raum zittern. Die [Wacht](wacht.md) findet damit am Zoll geschmuggelte Falttaschen, und bei den Grenzsteinen prüft man, wo der Raum schrumpft. Einbrecher suchen damit Geheimfächer.
 
 #### Geschichten und Alltag
 
