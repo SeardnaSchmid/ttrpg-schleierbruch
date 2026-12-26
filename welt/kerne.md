@@ -8,6 +8,7 @@ In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen T
 
 - **Federn für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
 - **Horn für alles, was schützt.**
+- **Die Kehlhaut des [Kammerlings](kammerling.md) für alles, was innen größer ist als außen.**
 - **Wolle und Fell für alles, was warm hält.**
 - **Herz für alles, was viel Kraft braucht und nie aussetzen darf.**
 - **Ein Zauberstab gewöhnt sich an seinen Besitzer,** wie ein Schuh, den man einläuft. Ein fremder Stab bockt am Anfang.
@@ -22,7 +23,7 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 
 | Wer | Welche Tiere | Was sie liefern | Preis |
 | --- | --- | --- | --- |
-| **Farmen** | zahme Herdentiere, etwa magische Schafe und Gänse | Wolle, Fell und Federn für den Alltag | günstig |
+| **Farmen** | zahme [Tierwesen](tierwesen.md), etwa Kammerlinge, magische Schafe und Gänse | Kehlhaut, Wolle und Federn für den Alltag | günstig |
 | **Hüter** | scheue Tiere, die im Stall eingehen, etwa Greife und Einhörner | Federn, Haar und etwas Horn | teuer |
 | **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Drachen | Herz, Knochen und Schuppen | sehr teuer |
 
@@ -34,7 +35,7 @@ Viele Hüter verachten die Farmen, weil dort zu oft geerntet wird. Die Farmen ha
 
 ## Was die Ernte mit den Tieren macht
 
-Verliert ein Greif von selbst eine Feder, taugt sie kaum als Kern. Wertvoll ist nur, was man dem Tier nimmt, solange es noch voller Kraft steckt. Mit genug Ruhe erholt sich das Tier davon. Nimmt man zu oft, wird es matt, und Federn und Wolle wachsen dünner nach.
+Verliert ein Greif von selbst eine Feder, taugt sie kaum als Kern. Wertvoll ist nur, was man dem Tier [kurz vorher](tierwesen.md#der-richtige-zeitpunkt) nimmt, solange es noch voller Kraft steckt. Mit genug Ruhe erholt sich das Tier davon. Nimmt man zu oft, wird es matt, und Federn und Wolle wachsen dünner nach.
 
 **Hohlsucht:** Ganz selten erkrankt ein ausgezehrtes Tier. Es wirkt erst wie leer, ist dann plötzlich wieder munter und greift wenige Tage später alles an. Im Volksmund heißt es, das Tier sei zum **Wechselbalg** geworden. Eine Verordnung begrenzt deshalb die Zahl der Ernten, und erkrankte Bestände werden getötet. Alle paar Jahre steht so ein Fall in der Zeitung, dann ist er wieder vergessen.
 

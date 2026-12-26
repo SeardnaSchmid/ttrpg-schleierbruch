@@ -20,6 +20,11 @@ Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieh
 - [Magie in der Welt](magie.md): Namen, Spezialisten, Verwandeltes und verbotene Forschung.
 - [Kerne und ihre Herkunft](kerne.md): wie Begabte verzauberte Dinge bauen und woher das Material kommt.
 
+## Magische Tierwesen
+
+- [Magische Tierwesen](tierwesen.md): welche es gibt und wann man erntet.
+- [Der Kammerling](kammerling.md): macht aus kleinen Löchern große Höhlen.
+
 ## Gesellschaft
 
 - [Das Abkommen](abkommen.md): warum beide Seiten Frieden halten und was er kostet.
