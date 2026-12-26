@@ -8,6 +8,7 @@ Runenberg ist die älteste und angesehenste der sechs Schulen: ein gewaltiges Sc
 
 - **Der Name:** „Runa“ hieß im Althochdeutschen Geheimnis oder Flüstern.
 - **Das Versteck:** Uralte Runen verbergen das Schloss. Wanderer sehen von unten nur nackten Fels.
+- **Der Weg hinauf:** Eine Tür direkt ins Schloss gibt es nicht. Die alten Familien haben die Hexenverfolgung nie vergessen und trauen niemandem. Die nächste [Tür](haghorst.md#die-halle) endet am Rand der Region. Von dort ziehen [Tierwesen](tierwesen.md) die Kutschen hinauf. Das gilt für alle, auch für die Lehrkräfte.
 - **Der König:** Ein Begabter öffnete Ludwig II. einmal den Blick auf Runenberg. Danach versuchte er sein Leben lang, es nachzubauen. Schloss Neuschwanstein ist nur die Kopie.
 
 - **Wer dort ist:** vor allem Kinder der alten Zauberfamilien. Oft waren schon die Großeltern in derselben Schlafstube.

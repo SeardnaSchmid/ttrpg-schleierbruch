@@ -74,6 +74,15 @@ Scheu sind trotzdem nicht alle:
 
 Den Rest erklären sich die Leute selbst: Fällt der Strom aus, sind es die alten Leitungen. Reicht das nicht mehr, kommt die [Wildwacht](wacht.md#die-wildwacht).
 
+## Wie häufig sie sind
+
+Das hängt vom Futter ab, wie in der Natur:
+
+- **Kleine Tiere** wie Britzel und Regenunken gibt es viele. Sie sind Alltag.
+- **Kleine Raubtiere** wie den Schlossmarder gibt es selten, etwa einen je Stadtteil. So einer ist ein Fall für die Wildwacht.
+- **Große Jäger** wie der Greif brauchen ein riesiges Revier für sich. Einer über der Stadt wäre eine Sensation.
+- **Einen Drachen** sieht kaum jemand in seinem Leben.
+
 ## Die Tierwesen im Einzelnen
 
 ### Der Kammerling

@@ -6,7 +6,8 @@ Der Weg vom ersten Schweben einer Münze bis zum Abschluss. Den Alltag beschreib
 | --- | --- | --- |
 | [Grundstudium](#grundstudium) | Semester 1 und 2 | sicher zaubern, ohne aufzufallen |
 | [Hauptstudium](#hauptstudium) | Semester 3 bis 6 | eigenes Profil, am Ende die Bachelorarbeit |
-| [Master](#master) | 4 weitere Semester, freiwillig | Spezialisierung an der Universität |
+| [Master](#master) | 4 weitere Semester, freiwillig | Spezialisierung und Forschung |
+| [Berufsausbildung](#berufsausbildung) | nach dem Bachelor, freiwillig | Wacht, Wildwacht und andere Berufe |
 
 Der Studienplan sagt, was gelehrt wird, nicht, was möglich ist. Wer im ersten Semester an einem Zauber aus dem dritten Jahr herumprobiert, wird höchstens gefragt, warum der Vorhang brennt.
 
@@ -48,10 +49,14 @@ Wer die Zwischenprüfung besteht, wählt ein Hauptfach und jedes Semester zwei M
 
 ## Master
 
-Der Master findet an der Universität in der magischen Hauptstadt statt. Dort treffen die Schnellkursler zum ersten Mal auf Schulabsolventen, die ihren Bachelor schon an der Universität gemacht haben. Beide sitzen in denselben Seminaren und bewerben sich um dieselben Plätze.
+Den Master macht man auf Haghorst, zusammen mit dem Bachelor sind das fünf Jahre. Besonders stark ist die Akademie in Technomantie. Wer lieber an die Universität in der magischen Hauptstadt wechselt, trifft dort auf Schulabsolventen und bewirbt sich um dieselben Plätze.
 
 - **Schwerpunkt:** ein Fach, dafür gründlich.
 - **Praktikum:** ein Semester in Klinik, Werkstatt, Ministerium oder Forschung.
 - **Masterarbeit:** eigene Forschung, betreut und genehmigt. [Aktinik](magie.md#aktinik) wird nie genehmigt.
 
-**Chronomantie** gibt es nur hier. Nur einer von tausend Begabten beherrscht sie. Zeigt sie sich bei jemandem an der Akademie, bekommt die Person schon vorher Einzelunterricht an der Universität.
+**Chronomantie** gibt es nur an der Universität. Nur einer von tausend Begabten beherrscht sie. Zeigt sie sich bei jemandem an der Akademie, bekommt die Person dort schon vorher Einzelunterricht.
+
+## Berufsausbildung
+
+Wer nach dem Bachelor lieber arbeiten will, kann auf Haghorst auch einen Beruf lernen. Die [Wacht](wacht.md) und die [Wildwacht](wacht.md#die-wildwacht) bilden hier ihren Nachwuchs aus. Deshalb laufen auf dem Campus auch Anwärter in Uniform herum.

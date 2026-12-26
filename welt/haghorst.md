@@ -1,6 +1,6 @@
 # Die Akademie Haghorst
 
-Kinder aus magischen Familien besuchen [eigene Schulen](magische-schulen.md). Wer seine Begabung erst als Erwachsener entdeckt, studiert auf Haghorst, der einzigen Akademie für Spätentdeckte im deutschsprachigen Raum: drei Jahre Vollzeit bis zum Bachelor. Während des Semesters wohnt man auf dem Campus. Was man wann lernt, steht unter [Studium](studium.md). Wie viele hier studieren, steht unter [Magische Bevölkerung](bevoelkerung.md#schulen-und-akademie).
+Kinder aus magischen Familien besuchen [eigene Schulen](magische-schulen.md). Wer seine Begabung erst als Erwachsener entdeckt, studiert auf Haghorst, der einzigen Akademie für Spätentdeckte im deutschsprachigen Raum: drei Jahre Vollzeit bis zum Bachelor. Wer will, hängt den Master oder eine Berufsausbildung an. Während des Semesters wohnt man auf dem Campus. Was man wann lernt, steht unter [Studium](studium.md). Wie viele hier studieren, steht unter [Magische Bevölkerung](bevoelkerung.md#schulen-und-akademie).
 
 ## Eine Woche
 
