@@ -15,6 +15,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Regenunke](#die-regenunke)** | daumengroß, ruft einen Tag vor dem Unwetter | in Tümpeln und Bächen | nichts | niemand |
 | **[Britzel](#der-britzel)** | mausgroßer Kabelnager, der Strom im Schwanz sammelt | in Hauswänden und Kellern | Schwanzquaste | Farmen |
 | **[Gratbock](#der-gratbock)** | Steinbock, an dessen Bart jede Magie abprallt | auf Felsgraten im Hochgebirge | Barthaar | Hüter |
+| **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten und alten Stollen | Haut | Jäger |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -372,6 +373,37 @@ Er ist grau wie der Fels und trägt schwere, gebogene Hörner. Sein weißer Bart
 
 - **Uneingeweihte** tragen in den Alpen einen Gamsbart am Hut und halten ihn für Schmuck.
 - **Begabte** wissen, woher der Brauch kommt. Ein echter Gratbart am Hut hält Flüche fern, verdirbt dem Träger aber auch die eigenen Zauber.
+
+### Die Stollenotter
+
+Eine blinde Giftschlange, die mit [Auramantie](../regeln/fertigkeiten.md#auramantie) ihre Aura auslöscht.
+
+#### Aussehen
+
+Sie ist so lang wie ein Arm, dünn und mattschwarz. Wo Augen sein müssten, liegen zwei milchige Schuppen.
+
+#### Lebensweise
+
+- **Jagd:** Tierwesen spüren einander an der Aura, die Stollenotter spürt keiner. Sie gräbt nie selbst, denn das würde ein Kammerling mit seinen Tasthaaren merken. Sie kriecht durch fremde Gänge und wartet neben den Vorräten.
+- **Nahrung:** Mäuse, Kröten und junge Kammerlinge. Eine Mahlzeit reicht für Wochen.
+- **Winter:** Sie überwintert im Bau ihrer Beute und verlässt ihn, bevor er im Frühling schrumpft.
+
+| Teil | Disziplin | Was er kann | Was es der Stollenotter nützt |
+| --- | --- | --- | --- |
+| **Haut** | [Auramantie](../regeln/fertigkeiten.md#auramantie) | verbirgt jede magische Ausstrahlung | Ihre Beute bemerkt sie erst beim Biss. |
+
+#### Zutaten von der Stollenotter
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Haut** | nein | Zweimal im Jahr häutet sie sich. Kurz vorher wird sie träge. Dann hält ein Jäger den Kopf fest, und ein zweiter streift die lose Haut ab. | Futter für Mäntel und Koffer, deren Inhalt kein Spürzauber findet. Der Besitz muss bei der [Wacht](wacht.md) gemeldet werden. |
+
+**Wer zu früh zieht,** verletzt die neue Haut. Dann spürt die Beute das Tier, und es verhungert.
+
+#### Geschichten und Alltag
+
+- **Uneingeweihte** Bergleute klopften früher dreimal an den Stollen, bevor sie hineingingen. Warum, wusste keiner mehr.
+- **Begabte** Farmer halten Igel, weil die sich vor nichts fürchten. Wer heimlich lauscht, ist „eine Otter im Vorrat“.
 
 ### Der Drache
 
