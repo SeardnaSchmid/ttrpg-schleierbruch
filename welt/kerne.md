@@ -27,7 +27,7 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 | **Hüter** | scheue Tiere, die im Stall eingehen, etwa Greife und Einhörner | Federn, Haar und etwas Horn | teuer |
 | **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Drachen | Herz, Knochen und Schuppen | sehr teuer |
 
-- **Farmen** ernten bei ihren Herden mehrmals im Jahr. Nur Falthamster werden geschlachtet, denn Backen wachsen nicht nach. Von ihnen stammen heute die meisten Kerne.
+- **Farmen** ernten bei ihren Herden mehrmals im Jahr. Nur Falthamster werden geschlachtet, denn Backen wachsen nicht nach. Die meisten Kerne stammen heute von Farmen.
 - **Hüter** betreuen verborgene Reviere, oft seit Generationen in derselben Familie. Einmal im Jahr treiben sie die Tiere zusammen, nehmen ihnen etwas ab und lassen sie wieder frei. Dieser **Trieb** ist zugleich ein Fest. Von „Ernte“ zu sprechen, gilt hier als respektlos.
 - **Jäger** erlegen einzelne Tiere und verwerten alles. Ein Drachenherz kann eine Gruppe reich machen oder umbringen.
 
