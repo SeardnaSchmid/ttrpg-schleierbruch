@@ -21,6 +21,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Lockfuchs](#der-lockfuchs)** | ruft seine Beute mit vertrauter Stimme | auf Heiden und Wiesen | Stimmbänder | Jäger |
 | **[Diebshäher](#der-diebshäher)** | sieht, wer hier was versteckt hat | in Laubwäldern | blaue Flügelfeder | Hüter |
 | **[Murmler](#der-murmler)** | erschrickt immer mit der ganzen Kolonie | auf Bergwiesen | Nackenhaar | Hüter |
+| **[Seerind](#das-seerind)** | grast am Seegrund und atmet unter Wasser | in klaren Seen und an ihren Ufern | Milch | Farmen |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -527,6 +528,38 @@ Ein pummeliges Murmeltier, dessen Kolonie durch [Telepathie](../regeln/fertigkei
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
 | --- | --- | --- | --- |
 | **Nackenhaar** | nein | Im Frühling kämmt man zwei Tiere derselben Kolonie, bevor sie das Winterfell verlieren. Kahl gekämmte verpassen die Warnung. | Armbandpaare: Erschrickt einer, spürt es der andere. |
+
+### Das Seerind
+
+Ein schweres Rind, das mit [Vitalurgie](../regeln/fertigkeiten.md#vitalurgie) im Wasser Kiemen bekommt.
+
+#### Aussehen
+
+Es ist blaugrau, kurzbeinig und hat breite, gespreizte Hufe. Am Hals liegen weiche Falten. Taucht es unter, öffnen sie sich zu Kiemen.
+
+#### Lebensweise
+
+- **Nahrung:** Es wandert in Herden über den Seegrund und weidet Wasserpflanzen ab. Nachts schläft es am Ufer.
+- **Magie:** So erreicht es Weiden, die ihm kein anderes Tier streitig macht. An Land schließen sich die Falten wieder.
+- **Der Strudelwels** ist für ausgewachsene Tiere zu schwach, sie stemmen sich einfach in den Grund. Kälber zieht er mit. Deshalb bleiben sie im ersten Jahr im flachen Wasser.
+- **Kälber** können noch keine Kiemen bilden. Das lernt ihr Körper erst durch die Milch der Mutter.
+
+| Teil | Disziplin | Was er kann | Was es dem Seerind nützt |
+| --- | --- | --- | --- |
+| **Euter** | [Vitalurgie](../regeln/fertigkeiten.md#vitalurgie) | bildet Milch, die Kiemen wachsen lässt | Das Kalb kann der Herde ins tiefe Wasser folgen. |
+
+#### Zutaten vom Seerind
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Milch** | nein | Man melkt am Abend, wenn die Herde ans Ufer kommt, und erst, wenn das Kalb getrunken hat. | Frisch getrunken lässt sie Menschen etwa eine Stunde unter Wasser atmen. Käse daraus schmeckt nur nach See. |
+
+**Wer zu viel nimmt,** dessen Kälber ertrinken beim ersten Tauchgang.
+
+#### Geschichten und Alltag
+
+- **Uneingeweihte** erzählen von versunkenen Dörfern, in denen man noch die Kuhglocken hört.
+- **Begabte** Kinder trinken im Sommer einen Becher und besuchen die Herde. Wer die Zeit vergisst, dem hilft kein zweiter Becher, denn der steht am Ufer.
 
 ### Der Drache
 
