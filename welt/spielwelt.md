@@ -23,6 +23,7 @@ Ihr seid Spätentdeckte: Erwachsene, deren Begabung erst jetzt erwacht. Ihr zieh
 ## Gesellschaft
 
 - [Das Abkommen](abkommen.md): warum beide Seiten Frieden halten und was er kostet.
+- [Die Wacht](wacht.md): die Polizei der Begabten.
 - [AEGIS](aegis.md): wer kommt, wenn Magie außer Kontrolle gerät.
 - [Magische Bevölkerung](bevoelkerung.md): wie viele Begabte es gibt und wo sie leben.
 - [Arbeit und Versorgung](arbeitswelt.md): Berufe, Geld und Einsatzkräfte.

@@ -42,9 +42,9 @@ Wer einen dauerhaften Fluch trägt, geht in eine Aurapraxis. Dort wird die Aura 
 
 | Aufgabe | Stellen |
 | --- | ---: |
-| Magische Polizei | 500 |
+| [Wacht](wacht.md), Streifendienst | 500 |
 | Justiz und Vollzug | 250 |
-| Magische Ermittler | 180 |
+| Wacht, Ermittler | 180 |
 | Geheimhaltung und Aufklärung | 150 |
 | Artefakt- und Gefahrenabwehr | 150 |
 | Ausbildung und Verwaltung | 150 |

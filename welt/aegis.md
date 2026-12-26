@@ -7,8 +7,8 @@
 | Stufe | Lage | Zuständigkeit |
 | --- | --- | --- |
 | 0 | Unbeabsichtigte, harmlose Magie | Akademie und Betreuung |
-| 1 | Kleineres magisches Vergehen | Magische Polizei |
-| 2 | Gefährliche Straftat | Magische Ermittler |
+| 1 | Kleineres magisches Vergehen | [Die Wacht](wacht.md) |
+| 2 | Gefährliche Straftat | Ermittler der Wacht |
 | 3 | Akute Gefahr durch eine hochgefährliche Person oder Kreatur | Ein AEGIS-Team |
 | 4 | Unkontrollierbares magisches Ereignis | Mehrere AEGIS-Teams |
 | 5 | Existenzielle Bedrohung | Internationaler Krisenstab |
