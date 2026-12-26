@@ -5,6 +5,7 @@ Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. 
 | Wesen | Wo es lebt | Was es kann | Was man gewinnt |
 | --- | --- | --- | --- |
 | **[Kammerling](kammerling.md)** | in Erdhöhlen und auf Farmen | macht Räume innen größer | Haut der Kehltasche |
+| **[Glimmer](glimmer.md)** | auf Farmen und sonnigen Hängen | speichert Wärme | Wolle |
 | **Greif** | in den Revieren der Hüter | fliegen | Federn |
 | **Einhorn** | in den Revieren der Hüter | sich schützen | Haar und etwas Horn |
 | **Drache** | wild und sehr selten | weiß niemand genau | Herz, Knochen und Schuppen |

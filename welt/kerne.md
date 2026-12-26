@@ -9,7 +9,7 @@ In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen T
 - **Federn für alles, was fliegt.** Ein Besen mit Horn im Stiel ruckelt und sackt ab.
 - **Horn für alles, was schützt.**
 - **Die Kehlhaut des [Kammerlings](kammerling.md) für alles, was innen größer ist als außen.**
-- **Wolle und Fell für alles, was warm hält.**
+- **Die Wolle des [Glimmers](glimmer.md) für alles, was warm hält.**
 - **Herz für alles, was viel Kraft braucht und nie aussetzen darf.**
 - **Ein Zauberstab gewöhnt sich an seinen Besitzer,** wie ein Schuh, den man einläuft. Ein fremder Stab bockt am Anfang.
 
@@ -23,7 +23,7 @@ Wer einen Kern beschafft, hängt vom Tier ab. Manche lassen sich leicht halten u
 
 | Wer | Welche Tiere | Was sie liefern | Preis |
 | --- | --- | --- | --- |
-| **Farmen** | zahme [Tierwesen](tierwesen.md), etwa Kammerlinge, magische Schafe und Gänse | Kehlhaut, Wolle und Federn für den Alltag | günstig |
+| **Farmen** | zahme [Tierwesen](tierwesen.md), etwa Kammerlinge, Glimmer und magische Gänse | Kehlhaut, Wolle und Federn für den Alltag | günstig |
 | **Hüter** | scheue Tiere, die im Stall eingehen, etwa Greife und Einhörner | Federn, Haar und etwas Horn | teuer |
 | **Jäger** | gefährliche Tiere, die niemand halten kann, etwa Drachen | Herz, Knochen und Schuppen | sehr teuer |
 
