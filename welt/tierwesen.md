@@ -69,7 +69,7 @@ Menschen haben jahrhundertelang alles gejagt, was ihnen seltsam vorkam. In ihrer
 Scheu sind trotzdem nicht alle:
 
 - **Fluchttiere** wie das Einhorn verschwinden, bevor man sie sieht.
-- **Raubtiere** wie der Greif oder der Trugwels fliehen nicht. Sie leben abgelegen oder lauern gut versteckt.
+- **Raubtiere** wie der Greif, der Drache, der Dämmerluchs oder der Trugwels fliehen nicht. Sie leben abgelegen oder lauern gut versteckt.
 - **Stadttiere** wie der Schlossmarder haben sich an Menschen gewöhnt und werden manchmal frech.
 
 Den Rest erklären sich die Leute selbst: Fällt der Strom aus, sind es die alten Leitungen. Reicht das nicht mehr, kommt die [Wildwacht](wacht.md#die-wildwacht).
