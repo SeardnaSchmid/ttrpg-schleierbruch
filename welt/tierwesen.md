@@ -62,6 +62,10 @@ Unter dem Kinn sitzt die **Kehltasche**. Meist ist sie nur eine schlaffe Falte i
 - **Winter:** In der Höhle lagert er Vorräte und zieht seine Jungen groß. Ein Fuchs, der die Schnauze hineinsteckt, findet nur ein leeres Loch.
 - **Frühling:** Er wirft die Haut der Kehltasche ab, und die Höhle schrumpft langsam zusammen. Danach wächst eine neue Haut nach.
 
+| Teil | Disziplin | Was er kann | Was es dem Kammerling nützt |
+| --- | --- | --- | --- |
+| **Kehltasche** | [Raumfaltung](../regeln/fertigkeiten.md#raumfaltung) | macht Räume innen größer | ein sicheres Versteck mit Platz für Vorräte und Junge |
+
 #### Ernte
 
 Farmen ziehen die Haut einmal im Jahr ab, kurz bevor der Kammerling sie selbst abstreift. Die Farbe verrät den Zeitpunkt:
@@ -72,7 +76,18 @@ Farmen ziehen die Haut einmal im Jahr ab, kurz bevor der Kammerling sie selbst a
 | pflaumenfarben und schimmernd | reif |
 | fahl | zu spät |
 
+Wer zu früh oder zu oft zieht, macht das Tier matt.
+
+#### Was man daraus macht
+
 Als [Kern](kerne.md) steckt die Haut in allem, was innen größer ist als außen, von der Reisetasche bis zu den Grenzsteinen im [Faltviertel](faltviertel.md#die-grenzsteine).
+
+#### Geschichten und Alltag
+
+- **Unter Uneingeweihten** kennt man ihn nur aus Bauerngeschichten. Kartoffeln verschwinden aus dem Keller, und im Feld ist ein Loch, in dem ein Stock nie auf den Boden trifft. Dann heißt es: „Da wohnt ein Kämmerer.“
+- **Unter Begabten** bringt er dem Haus Glück. Wer einen Kammerling im Garten hat, dem geht im Winter nichts aus. Kinder bekommen gern Plüschkammerlinge.
+- **Redensart:** Wer alles hortet, der hat „Kammerlingsbacken“.
+- **Vorsicht im Frühling:** Ein verlassener Bau schrumpft langsam. Wer zu spät hineinkriecht, um die Vorräte zu holen, steckt plötzlich fest.
 
 ### Der Glimmer
 
