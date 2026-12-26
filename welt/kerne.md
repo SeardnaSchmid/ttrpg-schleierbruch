@@ -11,7 +11,7 @@ In jedes verzauberte Ding gehört ein **Kern:** ein Stück von einem magischen T
 - **Das Horn des [Einhorns](tierwesen.md#das-einhorn) für alles, was reinigt und Gift abhält.**
 - **Die Kehlhaut des [Kammerlings](tierwesen.md#der-kammerling) für alles, was innen größer ist als außen,** und seine Tasthaare für alles, was verborgenen Raum aufspürt.
 - **Die Wolle des [Glimmers](tierwesen.md#der-glimmer) für alles, was warm hält,** und seine Ohrbüschel für alles, was kühlt.
-- **Die Daunen des [Wolkenhuhns](tierwesen.md#das-wolkenhuhn) für alles, was leicht sein soll.**
+- **Die Daunen des [Wolkenhuhns](tierwesen.md#das-wolkenhuhn) für alles, was leicht sein soll,** und die Schalen seiner Eier für alles, was Stürze abfängt.
 - **Der Stirnknoten des [Dämmerluchses](tierwesen.md#der-dämmerluchs) für alles, was den Geist beruhigt.**
 - **Herz für alles, was viel Kraft braucht und nie aussetzen darf.**
 - **Ein Zauberstab gewöhnt sich an seinen Besitzer,** wie ein Schuh, den man einläuft. Ein fremder Stab bockt am Anfang.

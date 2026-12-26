@@ -8,7 +8,7 @@ Tierwesen sind keine gewöhnlichen Tiere mit Zauberkraft, sondern eigene Arten. 
 | --- | --- | --- | --- | --- |
 | **[Kammerling](#der-kammerling)** | katzengroßer Gräber, dessen Höhle innen riesig ist | in der Erde und auf Farmen | Haut der Kehltasche, Tasthaare | Farmen |
 | **[Glimmer](#der-glimmer)** | zottelig wie ein Pony, speichert den Sommer im Fell | auf sonnigen Hängen und Farmen | Wolle, Ohrbüschel | Farmen |
-| **[Wolkenhuhn](#das-wolkenhuhn)** | flauschig und flügellos, steigt bei Gefahr auf | auf Wiesen und Farmen | Daunen | Farmen |
+| **[Wolkenhuhn](#das-wolkenhuhn)** | flauschig und flügellos, steigt bei Gefahr auf | auf Wiesen und Farmen | Daunen, Eier | Farmen |
 | **[Greif](#der-greif)** | vorn Adler, hinten Löwe, legt sein Nest mit Gold aus | in Bergrevieren | Federn, etwas Krallenabrieb | Hüter |
 | **[Einhorn](#das-einhorn)** | scheu und silbergrau, hinterlässt keine Spuren | in alten Wäldern | Schweifhaar, etwas Horn, Hufspäne | Hüter |
 | **[Dämmerluchs](#der-dämmerluchs)** | macht seine Beute müde, bis sie sich hinlegt | in dichten Wäldern | Knoten unter der Stirn | Jäger |
@@ -145,18 +145,36 @@ Es ist so groß wie ein Huhn, rund und flauschig und hat keine Flügel. Wenn es 
 
 #### Lebensweise
 
-- **Am Boden** sucht es Körner, Samen und Insekten.
+- **Nahrung:** Am Boden sucht es Körner, Samen und Insekten.
 - **Bei Gefahr** steigt es lautlos auf, bis kein Fuchs mehr herankommt. Steuern kann es kaum, der Wind treibt es davon.
 - **Nachts** schläft es in der Luft, oft mehrere dicht aneinander.
+- **Nest:** Es brütet in Baumkronen und auf Felsvorsprüngen, wo kaum ein Räuber hinkommt.
 - **Im Spätsommer** wechselt es die Daunen und bleibt einige Tage am Boden.
+
+| Teil | Disziplin | Was er kann | Was es dem Wolkenhuhn nützt |
+| --- | --- | --- | --- |
+| **Daunen** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | machen es leicht genug zum Schweben | Es entkommt Räubern nach oben. |
+| **Eier** | [Telekinese](../regeln/fertigkeiten.md#telekinese) | bremsen sich im Fall selbst | Rollt eines aus dem Nest, landet es sanft und bleibt heil. |
 
 #### Ernte
 
-Man nimmt die Daunen kurz vor dem Wechsel. Wer zu viele nimmt, hat Tiere, die nicht mehr aufsteigen und leichte Beute sind. Auf der Farm trägt jedes Wolkenhuhn eine Schnur am Bein, sonst ist es beim ersten Schreck fort.
+- **Daunen:** Man nimmt sie kurz vor dem Wechsel. Wer zu viele nimmt, hat Tiere, die nicht mehr aufsteigen und leichte Beute sind.
+- **Eier:** Man sammelt sie im Frühling und lässt in jedem Nest welche liegen. Wer alle nimmt, hat im nächsten Jahr keine Küken.
 
-#### Was man aus den Daunen macht
+Auf der Farm trägt jedes Wolkenhuhn eine Schnur am Bein, sonst ist es beim ersten Schreck fort.
 
-Als [Kern](kerne.md) machen sie Dinge leicht, etwa Koffer, Möbel und Rucksäcke. Zum Fliegen reicht das nicht, dafür braucht man die Federn eines Greifs.
+#### Was man daraus macht
+
+- **Daunen:** Als [Kern](kerne.md) machen sie Dinge leicht, etwa Koffer, Möbel und Rucksäcke. Zum Fliegen reicht das nicht, dafür braucht man die Federn eines Greifs.
+- **Eierschalen:** Kletterhelme, Fallschutz und Verpackungen für Zerbrechliches
+- **Das Innere der Eier:** Kuchen, die so locker werden, dass man sie festhalten muss
+
+#### Geschichten und Alltag
+
+- **Unter Uneingeweihten** schwören manche, sie hätten eine Wolke gackern gehört.
+- **Unter Begabten** lassen Kinder Wolkenhühner an der Schnur steigen wie Drachen. Auf Hoffesten gewinnt das Huhn, das am höchsten kommt.
+- **Redensart:** Wer beim kleinsten Problem verschwindet, „macht das Wolkenhuhn“.
+- **Bei Sturm** reißen sich ganze Schwärme los. Dann sucht der halbe Hof mit Keschern auf den Dächern.
 
 ### Der Greif
 
