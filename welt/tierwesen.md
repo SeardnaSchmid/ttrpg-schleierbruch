@@ -18,7 +18,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Stollenotter](#die-stollenotter)** | armlange Schlange, die ihre Aura auslöscht | in Tierbauten, Stollen, Kellern und Tunneln | Haut | Jäger |
 | **[Trugwels](#der-trugwels)** | riesiger Wels, über dem tiefes Wasser flach aussieht | in Flüssen, Seen, Kanälen und Hafenbecken | Barteln | Jäger |
 | **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Pfotenhaar | Jäger |
-| **[Lockfuchs](#der-lockfuchs)** | ruft seine Beute mit vertrauter Stimme | auf Heiden und Wiesen, in Parks und Hinterhöfen | Stimmbänder | Jäger |
+| **[Lockvogel](#der-lockvogel)** | grauer Vogel, der seine Beute mit vertrauter Stimme ruft | auf Heiden, in Parks und auf Friedhöfen | Stimmbänder | Jäger |
 | **[Diebshäher](#der-diebshäher)** | sieht, wer hier was versteckt hat | in Laubwäldern | blaue Flügelfeder | Hüter |
 | **[Murmler](#der-murmler)** | erschrickt immer mit der ganzen Kolonie | auf Bergwiesen | Nackenhaar | Hüter |
 | **[Seerind](#das-seerind)** | grast am Seegrund und atmet unter Wasser | in klaren Seen und an ihren Ufern | Milch | Farmen |
@@ -479,36 +479,36 @@ Er ist dunkelbraun, mit hellem Kehlfleck und breiten, dicht behaarten Pfoten. Be
 - **Uneingeweihte** ärgern sich über Marder im Motorraum und Aufzüge, die leer in den Keller fahren.
 - **Begabte** zünden bei Stromausfall eine Kerze an und wünschen dem Marder guten Appetit.
 
-### Der Lockfuchs
+### Der Lockvogel
 
-Ein magerer Fuchs, der mit [Illusion](../regeln/fertigkeiten.md#illusion) jede Stimme nachmacht.
+Ein grauer Raubvogel, der mit [Illusion](../regeln/fertigkeiten.md#illusion) jede Stimme nachmacht.
 
 #### Aussehen
 
-Er ist sandfarben, hochbeinig und hat auffallend große Ohren. Beim Rufen bewegt er das Maul nicht.
+Er ist so groß wie eine Amsel, grau und unscheinbar, mit einem kleinen Hakenschnabel. Beim Rufen bleibt der Schnabel zu.
 
 #### Lebensweise
 
-- **Jagd:** Ein Wolkenhuhn in der Luft erreicht er nicht. Also liegt er im hohen Gras und piept wie ein verirrtes Küken, bis die Henne herunterkommt.
-- **In der Stadt** wohnt er in Parks, auf Friedhöfen und in Hinterhöfen und lockt Tauben, Ratten und Katzen an. Weil er dort ständig Menschen hört, kann er viele ihrer Stimmen.
-- **Lernen:** Er kann nur Stimmen, die er selbst gehört hat. Junge Füchse liegen deshalb nächtelang neben den Herden und lauschen.
+- **Fundorte:** Heiden und Waldränder, in der Stadt Parks, Friedhöfe und Hinterhöfe.
+- **Jagd:** Er sitzt still in einer Hecke und piept wie ein hungriges Küken oder eine Maus. Kommen kleine Vögel, Mäuse oder große Insekten nachsehen, packt er zu.
+- **Lernen:** Er kann nur Stimmen, die er selbst gehört hat. Junge Vögel sitzen deshalb nächtelang still da und lauschen.
 - **Zusammenleben:** Paare rufen einander mit der ersten Stimme, die sie gemeinsam gelernt haben.
-- **Menschen** jagt er nicht. Er probiert aber gern neue Stimmen aus, auch ihre.
+- **Menschen** jagt er nicht. Er probiert aber gern neue Stimmen aus, und in der Stadt hört er ständig ihre.
 
-| Teil | Disziplin | Was er kann | Was es dem Lockfuchs nützt |
+| Teil | Disziplin | Was er kann | Was es dem Lockvogel nützt |
 | --- | --- | --- | --- |
 | **Stimmbänder** | [Illusion](../regeln/fertigkeiten.md#illusion) | geben jeden gehörten Klang wieder, auch aus einer anderen Richtung | Die Beute kommt von selbst und sucht an der falschen Stelle. |
 
-#### Zutaten vom Lockfuchs
+#### Zutaten vom Lockvogel
 
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
 | --- | --- | --- | --- |
-| **Stimmbänder** | **ja** | Gejagt wird im Winter, wenn keine Jungen im Bau sind. Der Jäger verstopft sich die Ohren, schneidet die Stimmbänder heraus und spannt sie feucht auf einen Rahmen. | Flöten und Puppen, die mit fremder Stimme sprechen |
+| **Stimmbänder** | **ja** | Gejagt wird im Winter, wenn keine Jungen im Nest sind. Der Jäger verstopft sich die Ohren und fängt ihn mit einem Netz. Dann schneidet er die Stimmbänder heraus und spannt sie feucht auf einen Rahmen. | Flöten und Puppen, die mit fremder Stimme sprechen |
 
 #### Geschichten und Alltag
 
-- **Uneingeweihte** hören nachts auf der Heide ein Kind weinen und finden niemanden.
-- **Begabte** Hirten vereinbaren ein geheimes Wort. Wer ruft und es nicht kennt, bekommt keine Antwort.
+- **Uneingeweihte** hören nachts im Park ein Kind weinen und finden niemanden. Das Wort „Lockvogel“ benutzen sie, ohne zu wissen, woher es kommt.
+- **Begabte** Familien vereinbaren ein geheimes Wort. Wer ruft und es nicht kennt, bekommt keine Antwort.
 
 ### Der Diebshäher
 
