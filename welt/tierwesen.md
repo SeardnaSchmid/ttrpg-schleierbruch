@@ -20,6 +20,7 @@ Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, a
 | **[Schlossmarder](#der-schlossmarder)** | schaltet den Strom ab, bevor er zuschlägt | in Tiefgaragen und auf Dachböden | Pfotenhaar | Jäger |
 | **[Lockfuchs](#der-lockfuchs)** | ruft seine Beute mit vertrauter Stimme | auf Heiden und Wiesen | Stimmbänder | Jäger |
 | **[Diebshäher](#der-diebshäher)** | sieht, wer hier was versteckt hat | in Laubwäldern | blaue Flügelfeder | Hüter |
+| **[Murmler](#der-murmler)** | erschrickt immer mit der ganzen Kolonie | auf Bergwiesen | Nackenhaar | Hüter |
 | **[Drache](#der-drache)** | selten, gefährlich und kaum erforscht | wild | Herz, Knochen und Schuppen | Jäger |
 
 ## Regeln für Tierwesen
@@ -512,6 +513,20 @@ Ein bunter Rabenvogel, der mit [Chronomantie](../regeln/fertigkeiten.md#chronoma
 | Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
 | --- | --- | --- | --- |
 | **Blaue Feder** | nein | Man lockt ihn im Sommer vor der Mauser mit Nüssen und zieht eine je Flügel. Fehlen alle, findet er im Winter nichts. | Ermittler der [Wacht](wacht.md) sehen damit die letzte Stunde eines Ortes. |
+
+### Der Murmler
+
+Ein pummeliges Murmeltier, dessen Kolonie durch [Telepathie](../regeln/fertigkeiten.md#telepathie) jeden Schreck teilt.
+
+- **Lebensweise:** Murmler fressen Kräuter und schlafen den Winter durch. Sieht einer den Greif, sind im selben Moment alle im Bau, ganz ohne Pfiff.
+- **Magie:** Sie sitzt im Nackenfell, das sich bei allen zugleich sträubt.
+- **Nachbarn:** Gratböcke grasen gern neben ihnen und fliehen mit.
+- **Uneingeweihte** wundern sich über leere Wiesen.
+- **Begabte** nennen Panik im Hörsaal „gemurmelt“.
+
+| Zutat | Muss das Tier sterben? | Wie man sie erntet | Was man daraus macht |
+| --- | --- | --- | --- |
+| **Nackenhaar** | nein | Im Frühling kämmt man zwei Tiere derselben Kolonie, bevor sie das Winterfell verlieren. Kahl gekämmte verpassen die Warnung. | Armbandpaare: Erschrickt einer, spürt es der andere. |
 
 ### Der Drache
 
