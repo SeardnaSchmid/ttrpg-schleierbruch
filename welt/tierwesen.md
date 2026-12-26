@@ -1,6 +1,6 @@
 # Magische Tierwesen
 
-Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, andere gleichen nichts, was man kennt. Uneingeweihte halten sie für Märchen. Was man aus ihnen gewinnt, steht unter [Kerne und ihre Herkunft](kerne.md).
+Tierwesen sind Tiere, die zaubern können. Manche ähneln gewöhnlichen Arten, andere gleichen nichts, was man kennt. Uneingeweihte halten sie für Märchen. Begabte sagen, es habe sie schon immer gegeben. Was man aus ihnen gewinnt, steht unter [Kerne und ihre Herkunft](kerne.md).
 
 ## Übersicht
 

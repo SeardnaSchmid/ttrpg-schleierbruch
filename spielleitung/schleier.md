@@ -58,6 +58,16 @@ Die Regeln der Runenschmiede stimmen. Ihnen fehlt nur der Grund:
 | Von selbst verlorene Federn taugen kaum als Kern. | Das Tier zieht seine Seele vorher zurück, wie ein Baum im Herbst die Kraft aus den Blättern. |
 | Nach zu vielen Ernten droht die Hohlsucht. | Es ist keine Krankheit. Aus dem Tier wird ein [Ungeheuer](#woher-die-ungeheuer-kommen). |
 
+## Woher die Tierwesen kommen
+
+An manchen Orten ist der Schleier von Natur aus dünner. Wer dort lebt, spürt ständig den Druck von der anderen Seite.
+
+1. **Zufall:** In so einer Gegend kam ab und zu ein gewöhnliches Tier zur Welt, dessen Aura etwas durchlässiger war.
+2. **Vorteil:** Es konnte die Kraft nutzen, überlebte öfter und bekam mehr Junge.
+3. **Linie:** Über viele Generationen wurde daraus eine eigene Art. Der [Britzel](../welt/tierwesen.md#der-britzel) stammt von einer Maus ab, der [Gratbock](../welt/tierwesen.md#der-gratbock) von einem Steinbock.
+
+Das Tier bleibt dabei es selbst und nutzt nur die Kraft. Bei einem Ungeheuer ist es umgekehrt: Dort zieht etwas in das Tier ein.
+
 ## Woher die Ungeheuer kommen
 
 Nimmt man einem Tier zu oft etwas, wächst seine Seele nicht schnell genug nach. Meist wird es davon nur matt. In seltenen Fällen kommt es zur [Hohlsucht](../welt/kerne.md#was-die-ernte-mit-den-tieren-macht). Sie gilt als Krankheit, doch das alte Wort „Wechselbalg“ trifft es genau:
